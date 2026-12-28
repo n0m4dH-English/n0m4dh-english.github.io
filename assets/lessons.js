@@ -1571,5 +1571,1709 @@ window.NHE_LESSONS = {
     ],
     "production": "Haz una presentación oral de 45–60 segundos: saluda, preséntate, explica qué estudias, describe tu ordenador y una aplicación que usas. Formula una pregunta a tu interlocutora y despídete. No necesitas grabarte.",
     "takeaway": "Identity + communication + computer vocabulary"
+  },
+  "B1.02.G01": {
+    "objective": [
+      "I can describe regular habits.",
+      "ai can diskráib réguiula hábits",
+      "Describir hábitos usando el presente simple."
+    ],
+    "visual": [
+      [
+        "I / You / We / They → work",
+        "ai / iú / uí / dei — uérk",
+        "Yo, tú, nosotras, ellas → trabajar"
+      ],
+      [
+        "He / She / It → works",
+        "hí / shi / it — uérks",
+        "Él, ella, ello → trabaja"
+      ],
+      [
+        "Every day → habit",
+        "évri déi — hábit",
+        "Cada día → hábito"
+      ]
+    ],
+    "pattern": "En afirmaciones usamos el verbo base con I, you, we y they. Con he, she e it añadimos -s o -es; consonante + y cambia a -ies. En negativas, don't o doesn't van seguidos del verbo base.",
+    "pairs": [
+      [
+        "I study → She studies",
+        "ai stádi — shi stádiz",
+        "Yo estudio → Ella estudia"
+      ],
+      [
+        "We go → He goes",
+        "uí góu — hí góuz",
+        "Nosotras vamos → Él va"
+      ],
+      [
+        "She doesn't work.",
+        "shi dázant uérk",
+        "Ella no trabaja."
+      ]
+    ],
+    "examples": [
+      [
+        "I study English every day.",
+        "ai stádi ínglish évri déi",
+        "Estudio inglés cada día."
+      ],
+      [
+        "She reads in the evening.",
+        "shi ríds in di ívning",
+        "Ella lee por la tarde-noche."
+      ],
+      [
+        "He goes to bed late.",
+        "hí góuz tu bed léit",
+        "Él se acuesta tarde."
+      ],
+      [
+        "They don't work on Sundays.",
+        "dei dóunt uérk on sándeis",
+        "No trabajan los domingos."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "She ___ English every day.",
+          "shi ... ínglish évri déi",
+          "Ella estudia inglés cada día."
+        ],
+        "options": [
+          [
+            "study",
+            "stádi",
+            "estudiar"
+          ],
+          [
+            "studies",
+            "stádiz",
+            "estudia"
+          ],
+          [
+            "studying",
+            "stádiing",
+            "estudiando"
+          ]
+        ],
+        "answer": 1,
+        "hint": "She exige la tercera persona: studies."
+      },
+      {
+        "stem": [
+          "We ___ at home.",
+          "uí ... at hóum",
+          "Trabajamos en casa."
+        ],
+        "options": [
+          [
+            "works",
+            "uérks",
+            "trabaja"
+          ],
+          [
+            "working",
+            "uérking",
+            "trabajando"
+          ],
+          [
+            "work",
+            "uérk",
+            "trabajamos"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Con we usamos el verbo base."
+      },
+      {
+        "stem": [
+          "He doesn't ___ on Sundays.",
+          "hí dázant ... on sándeis",
+          "Él no trabaja los domingos."
+        ],
+        "options": [
+          [
+            "work",
+            "uérk",
+            "trabajar"
+          ],
+          [
+            "works",
+            "uérks",
+            "trabaja"
+          ],
+          [
+            "working",
+            "uérking",
+            "trabajando"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Después de doesn't, el verbo recupera su forma base."
+      }
+    ],
+    "production": "Cuenta tres hábitos tuyos y un hábito de otra persona. Incluye una oración negativa.",
+    "takeaway": "Regular habit → present simple; he / she / it → -s."
+  },
+  "B1.02.G02": {
+    "objective": [
+      "I can say how often I do something.",
+      "ai can séi háu ófan ai du sámzing",
+      "Decir con qué frecuencia hago algo."
+    ],
+    "visual": [
+      [
+        "Always → usually → often",
+        "ólueiz — iúshuali — ófan",
+        "Siempre → normalmente → a menudo"
+      ],
+      [
+        "Sometimes → rarely",
+        "sámtaimz — réali",
+        "A veces → rara vez"
+      ],
+      [
+        "Never",
+        "néva",
+        "Nunca"
+      ]
+    ],
+    "pattern": "Los adverbios de frecuencia suelen ir antes del verbo principal y después de be. Sometimes también puede abrir la frase. La escala es orientativa, no una medida exacta.",
+    "pairs": [
+      [
+        "I usually read.",
+        "ai iúshuali ríd",
+        "Normalmente leo."
+      ],
+      [
+        "She is always ready.",
+        "shi iz ólueiz rédi",
+        "Ella siempre está preparada."
+      ],
+      [
+        "Sometimes I cook.",
+        "sámtaimz ai kuk",
+        "A veces cocino."
+      ]
+    ],
+    "examples": [
+      [
+        "I often listen to podcasts.",
+        "ai ófan lísan tu pódkasts",
+        "A menudo escucho pódcast."
+      ],
+      [
+        "We sometimes study together.",
+        "uí sámtaimz stádi tugéda",
+        "A veces estudiamos juntas."
+      ],
+      [
+        "He is rarely late.",
+        "hí iz réali léit",
+        "Rara vez llega tarde."
+      ],
+      [
+        "I never skip breakfast.",
+        "ai néva skip brékfast",
+        "Nunca me salto el desayuno."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I ___ read before bed.",
+          "ai ... ríd bifó bed",
+          "Normalmente leo antes de acostarme."
+        ],
+        "options": [
+          [
+            "never",
+            "néva",
+            "nunca"
+          ],
+          [
+            "usually",
+            "iúshuali",
+            "normalmente"
+          ],
+          [
+            "rarely",
+            "réali",
+            "rara vez"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Usually equivale a normalmente."
+      },
+      {
+        "stem": [
+          "She ___ ready.",
+          "shi ... rédi",
+          "Ella siempre está lista."
+        ],
+        "options": [
+          [
+            "always is",
+            "ólueiz iz",
+            "orden incorrecto"
+          ],
+          [
+            "is always",
+            "iz ólueiz",
+            "siempre está"
+          ],
+          [
+            "is never",
+            "iz néva",
+            "nunca está"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Con be colocamos el adverbio después del verbo."
+      },
+      {
+        "stem": [
+          "Which means nunca?",
+          "uich míns núnca",
+          "¿Cuál significa nunca?"
+        ],
+        "options": [
+          [
+            "often",
+            "ófan",
+            "a menudo"
+          ],
+          [
+            "sometimes",
+            "sámtaimz",
+            "a veces"
+          ],
+          [
+            "never",
+            "néva",
+            "nunca"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Never expresa frecuencia cero."
+      }
+    ],
+    "production": "Describe tres actividades usando usually, sometimes y never.",
+    "takeaway": "Frequency → before main verbs; after be."
+  },
+  "B1.02.G03": {
+    "objective": [
+      "I can describe my daily routine in order.",
+      "ai can diskráib mai déili rutín in óda",
+      "Describir mi rutina diaria en orden."
+    ],
+    "visual": [
+      [
+        "Morning → get up",
+        "mórning — get ap",
+        "Mañana → levantarse"
+      ],
+      [
+        "Afternoon → work / study",
+        "áftanún — uérk / stádi",
+        "Tarde → trabajar / estudiar"
+      ],
+      [
+        "Evening → relax / go to bed",
+        "ívning — riláks / góu tu bed",
+        "Tarde-noche → relajarse / acostarse"
+      ]
+    ],
+    "pattern": "Organiza la rutina como una línea temporal. First, then, after that y finally conectan cada actividad. Para hábitos, usa presente simple.",
+    "pairs": [
+      [
+        "First, I get up.",
+        "ferst, ai get ap",
+        "Primero, me levanto."
+      ],
+      [
+        "Then I have breakfast.",
+        "den ai hav brékfast",
+        "Después, desayuno."
+      ],
+      [
+        "Finally, I go to bed.",
+        "fáinalli, ai góu tu bed",
+        "Finalmente, me acuesto."
+      ]
+    ],
+    "examples": [
+      [
+        "I wake up at eight.",
+        "ai uéik ap at éit",
+        "Me despierto a las ocho."
+      ],
+      [
+        "Then I have a shower.",
+        "den ai hav a sháua",
+        "Después me ducho."
+      ],
+      [
+        "I study in the afternoon.",
+        "ai stádi in di áftanún",
+        "Estudio por la tarde."
+      ],
+      [
+        "After that, I relax.",
+        "áfta dat, ai riláks",
+        "Después de eso, me relajo."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I get up. ___ I have breakfast.",
+          "ai get ap. ... ai hav brékfast",
+          "Me levanto. Después desayuno."
+        ],
+        "options": [
+          [
+            "Then",
+            "den",
+            "después"
+          ],
+          [
+            "Yesterday",
+            "iéstadéi",
+            "ayer"
+          ],
+          [
+            "Never",
+            "néva",
+            "nunca"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Then introduce la siguiente acción."
+      },
+      {
+        "stem": [
+          "I ___ at night.",
+          "ai ... at náit",
+          "Me acuesto por la noche."
+        ],
+        "options": [
+          [
+            "have lunch",
+            "hav lanch",
+            "almuerzo"
+          ],
+          [
+            "go to bed",
+            "góu tu bed",
+            "me acuesto"
+          ],
+          [
+            "get up",
+            "get ap",
+            "me levanto"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Go to bed significa acostarse."
+      },
+      {
+        "stem": [
+          "Choose the last step.",
+          "chúz de last step",
+          "Elige el último paso."
+        ],
+        "options": [
+          [
+            "First",
+            "ferst",
+            "primero"
+          ],
+          [
+            "Then",
+            "den",
+            "después"
+          ],
+          [
+            "Finally",
+            "fáinalli",
+            "finalmente"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Finally indica el cierre de la secuencia."
+      }
+    ],
+    "production": "Describe tu jornada en cuatro frases conectadas. No necesitas una rutina perfecta: utiliza tu día real.",
+    "takeaway": "First → then → after that → finally."
+  },
+  "B1.02.G04": {
+    "objective": [
+      "I can describe what is happening now.",
+      "ai can diskráib uot iz hápening náu",
+      "Describir lo que está ocurriendo ahora."
+    ],
+    "visual": [
+      [
+        "Subject → be",
+        "sábchekt — bí",
+        "Sujeto → am / is / are"
+      ],
+      [
+        "Verb → -ing",
+        "verb — ing",
+        "Verbo → forma en -ing"
+      ],
+      [
+        "Now → action in progress",
+        "náu — ákshon in próugres",
+        "Ahora → acción en curso"
+      ]
+    ],
+    "pattern": "El presente continuo se forma con am, is o are + verbo en -ing. Si el verbo termina en e muda, normalmente desaparece (make → making). Si termina en vocal breve acentuada + consonante, puede duplicarse (run → running).",
+    "pairs": [
+      [
+        "I am reading.",
+        "ai am ríding",
+        "Estoy leyendo."
+      ],
+      [
+        "She is writing.",
+        "shi iz ráiting",
+        "Ella está escribiendo."
+      ],
+      [
+        "They are running.",
+        "dei ar ráning",
+        "Ellas están corriendo."
+      ]
+    ],
+    "examples": [
+      [
+        "I'm studying now.",
+        "aim stádiing náu",
+        "Estoy estudiando ahora."
+      ],
+      [
+        "She's making dinner.",
+        "shiz méiking dína",
+        "Ella está preparando la cena."
+      ],
+      [
+        "We're waiting for the bus.",
+        "uír uéiting fo de bas",
+        "Estamos esperando el autobús."
+      ],
+      [
+        "He isn't working today.",
+        "hí ízant uérking tudéi",
+        "Él no está trabajando hoy."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I ___ reading now.",
+          "ai ... ríding náu",
+          "Estoy leyendo ahora."
+        ],
+        "options": [
+          [
+            "am",
+            "am",
+            "estoy"
+          ],
+          [
+            "is",
+            "iz",
+            "está"
+          ],
+          [
+            "are",
+            "ar",
+            "están"
+          ]
+        ],
+        "answer": 0,
+        "hint": "I va con am."
+      },
+      {
+        "stem": [
+          "She is ___ dinner.",
+          "shi iz ... dína",
+          "Ella está preparando la cena."
+        ],
+        "options": [
+          [
+            "make",
+            "méik",
+            "preparar"
+          ],
+          [
+            "makes",
+            "méiks",
+            "prepara"
+          ],
+          [
+            "making",
+            "méiking",
+            "preparando"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Después de is va verbo en -ing."
+      },
+      {
+        "stem": [
+          "They ___ waiting.",
+          "dei ... uéiting",
+          "Ellas están esperando."
+        ],
+        "options": [
+          [
+            "is",
+            "iz",
+            "está"
+          ],
+          [
+            "are",
+            "ar",
+            "están"
+          ],
+          [
+            "am",
+            "am",
+            "estoy"
+          ]
+        ],
+        "answer": 1,
+        "hint": "They va con are."
+      }
+    ],
+    "production": "Mira a tu alrededor. Describe tres acciones que estén ocurriendo ahora, reales o imaginarias.",
+    "takeaway": "Subject + am / is / are + verb-ing."
+  },
+  "B1.02.G05": {
+    "objective": [
+      "I can distinguish habits from actions in progress.",
+      "ai can distínguish hábits from ákshons in próugres",
+      "Distinguir hábitos de acciones en curso."
+    ],
+    "visual": [
+      [
+        "Every day → I read.",
+        "évri déi — ai ríd",
+        "Cada día → leo."
+      ],
+      [
+        "Right now → I'm reading.",
+        "ráit náu — aim ríding",
+        "Ahora mismo → estoy leyendo."
+      ],
+      [
+        "Usually ↔ today",
+        "iúshuali — tudéi",
+        "Normalmente ↔ hoy (situación temporal)"
+      ]
+    ],
+    "pattern": "Usa presente simple para rutinas y hechos generales; presente continuo para acciones en curso y situaciones temporales. Algunos verbos de estado, como know o like, normalmente se usan en presente simple incluso ahora.",
+    "pairs": [
+      [
+        "I work at home.",
+        "ai uérk at hóum",
+        "Trabajo en casa."
+      ],
+      [
+        "I'm working at home today.",
+        "aim uérking at hóum tudéi",
+        "Hoy estoy trabajando en casa."
+      ],
+      [
+        "I know the answer.",
+        "ai nóu di ánsa",
+        "Sé la respuesta."
+      ]
+    ],
+    "examples": [
+      [
+        "She usually walks to work.",
+        "shi iúshuali uóks tu uérk",
+        "Ella suele caminar al trabajo."
+      ],
+      [
+        "Today she's taking the bus.",
+        "tudéi shiz téiking de bas",
+        "Hoy está cogiendo el autobús."
+      ],
+      [
+        "I read every evening.",
+        "ai ríd évri ívning",
+        "Leo todas las tardes-noches."
+      ],
+      [
+        "I'm reading a new book at the moment.",
+        "aim ríding a niú buk at de móument",
+        "Estoy leyendo un libro nuevo en este momento."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Every morning, she ___ coffee.",
+          "évri mórning, shi ... kófi",
+          "Cada mañana toma café."
+        ],
+        "options": [
+          [
+            "drinks",
+            "drinks",
+            "bebe"
+          ],
+          [
+            "is drinking",
+            "iz drínking",
+            "está bebiendo"
+          ],
+          [
+            "drink",
+            "drink",
+            "beber"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Every morning indica un hábito; she → drinks."
+      },
+      {
+        "stem": [
+          "Look! They ___ now.",
+          "luk! dei ... náu",
+          "¡Mira! Están corriendo ahora."
+        ],
+        "options": [
+          [
+            "run",
+            "ran",
+            "corren"
+          ],
+          [
+            "runs",
+            "rans",
+            "corre"
+          ],
+          [
+            "are running",
+            "ar ráning",
+            "están corriendo"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Look y now señalan una acción en curso."
+      },
+      {
+        "stem": [
+          "I ___ this word.",
+          "ai ... dis uérd",
+          "Conozco esta palabra."
+        ],
+        "options": [
+          [
+            "am knowing",
+            "am nóuing",
+            "forma no habitual"
+          ],
+          [
+            "know",
+            "nóu",
+            "conozco"
+          ],
+          [
+            "knows",
+            "nóuz",
+            "conoce"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Know es un verbo de estado y suele ir en presente simple."
+      }
+    ],
+    "production": "Contrasta dos hábitos con dos actividades de hoy: I usually… but today I'm…",
+    "takeaway": "Habit → simple. Action in progress → continuous."
+  },
+  "B1.02.G06": {
+    "objective": [
+      "I can say when an activity happens.",
+      "ai can séi uen an aktíviti hápens",
+      "Indicar cuándo ocurre una actividad."
+    ],
+    "visual": [
+      [
+        "At → exact time",
+        "at — egzákt táim",
+        "At → hora concreta"
+      ],
+      [
+        "On → day / date",
+        "on — déi / déit",
+        "On → día / fecha"
+      ],
+      [
+        "In → part of the day / month",
+        "in — part ov de déi / manz",
+        "In → parte del día / mes"
+      ]
+    ],
+    "pattern": "At se usa con horas y con night; on con días o fechas; in con meses, años y morning/afternoon/evening. En inglés británico es común at the weekend. Every, next, last, this y today no necesitan preposición.",
+    "pairs": [
+      [
+        "At nine",
+        "at náin",
+        "A las nueve"
+      ],
+      [
+        "On Monday",
+        "on mándei",
+        "El lunes"
+      ],
+      [
+        "In the morning",
+        "in de mórning",
+        "Por la mañana"
+      ],
+      [
+        "At night",
+        "at náit",
+        "Por la noche"
+      ]
+    ],
+    "examples": [
+      [
+        "I start at nine o'clock.",
+        "ai start at náin oclók",
+        "Empiezo a las nueve en punto."
+      ],
+      [
+        "We meet on Fridays.",
+        "uí mít on fráideis",
+        "Nos reunimos los viernes."
+      ],
+      [
+        "I study in the evening.",
+        "ai stádi in di ívning",
+        "Estudio por la tarde-noche."
+      ],
+      [
+        "I'm free next Monday.",
+        "aim frí nekst mándei",
+        "Estoy libre el próximo lunes."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "The meeting starts ___ ten.",
+          "de míting starts ... ten",
+          "La reunión empieza a las diez."
+        ],
+        "options": [
+          [
+            "in",
+            "in",
+            "en"
+          ],
+          [
+            "on",
+            "on",
+            "el"
+          ],
+          [
+            "at",
+            "at",
+            "a"
+          ]
+        ],
+        "answer": 2,
+        "hint": "At acompaña la hora exacta."
+      },
+      {
+        "stem": [
+          "We study ___ Tuesday.",
+          "uí stádi ... tiúzdei",
+          "Estudiamos el martes."
+        ],
+        "options": [
+          [
+            "on",
+            "on",
+            "el"
+          ],
+          [
+            "at",
+            "at",
+            "a"
+          ],
+          [
+            "in",
+            "in",
+            "en"
+          ]
+        ],
+        "answer": 0,
+        "hint": "On acompaña los días de la semana."
+      },
+      {
+        "stem": [
+          "I read ___ the evening.",
+          "ai ríd ... di ívning",
+          "Leo por la tarde-noche."
+        ],
+        "options": [
+          [
+            "on",
+            "on",
+            "el"
+          ],
+          [
+            "in",
+            "in",
+            "por"
+          ],
+          [
+            "at",
+            "at",
+            "a"
+          ]
+        ],
+        "answer": 1,
+        "hint": "In the evening expresa una parte del día."
+      }
+    ],
+    "production": "Di cuándo haces tres actividades, usando una vez at, on e in.",
+    "takeaway": "At → time. On → day. In → period."
+  },
+  "B1.02.G07": {
+    "objective": [
+      "I can make a simple arrangement in English.",
+      "ai can méik a símpl arréinchment in ínglish",
+      "Acordar un plan sencillo en inglés."
+    ],
+    "visual": [
+      [
+        "Ask → Are you free?",
+        "ask — ar iú frí",
+        "Preguntar → ¿Estás libre?"
+      ],
+      [
+        "Suggest → Let's meet.",
+        "sachést — lets mít",
+        "Proponer → Quedemos."
+      ],
+      [
+        "Confirm → See you then.",
+        "canfém — sí iú den",
+        "Confirmar → Nos vemos entonces."
+      ]
+    ],
+    "pattern": "Para organizar un plan: pregunta por disponibilidad, propone una hora y confirma. Let's + verbo base es una propuesta compartida; How about + sustantivo o verbo en -ing ofrece una alternativa.",
+    "pairs": [
+      [
+        "Are you free tomorrow?",
+        "ar iú frí tumórou",
+        "¿Estás libre mañana?"
+      ],
+      [
+        "Let's meet at three.",
+        "lets mít at zrí",
+        "Quedemos a las tres."
+      ],
+      [
+        "How about Monday?",
+        "háu abáut mándei",
+        "¿Qué tal el lunes?"
+      ],
+      [
+        "That works for me.",
+        "dat uérks fo mí",
+        "Me viene bien."
+      ]
+    ],
+    "examples": [
+      [
+        "Are you free on Friday?",
+        "ar iú frí on fráidei",
+        "¿Estás libre el viernes?"
+      ],
+      [
+        "How about meeting at five?",
+        "háu abáut míting at fáiv",
+        "¿Qué tal si quedamos a las cinco?"
+      ],
+      [
+        "Sorry, I'm busy then.",
+        "sóri, aim bízi den",
+        "Lo siento, estoy ocupada entonces."
+      ],
+      [
+        "Let's meet at six instead.",
+        "lets mít at siks instéd",
+        "Quedemos a las seis en su lugar."
+      ],
+      [
+        "Great, see you then.",
+        "gréit, sí iú den",
+        "Genial, nos vemos entonces."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "___ you free tomorrow?",
+          "... iú frí tumórou",
+          "¿Estás libre mañana?"
+        ],
+        "options": [
+          [
+            "Do",
+            "du",
+            "auxiliar"
+          ],
+          [
+            "Are",
+            "ar",
+            "estás"
+          ],
+          [
+            "Is",
+            "iz",
+            "está"
+          ]
+        ],
+        "answer": 1,
+        "hint": "La disponibilidad usa be: Are you free?"
+      },
+      {
+        "stem": [
+          "Let's ___ at four.",
+          "lets ... at fó",
+          "Quedemos a las cuatro."
+        ],
+        "options": [
+          [
+            "meeting",
+            "míting",
+            "reuniéndonos"
+          ],
+          [
+            "meets",
+            "míts",
+            "se reúne"
+          ],
+          [
+            "meet",
+            "mít",
+            "quedar"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Let's va seguido del verbo base."
+      },
+      {
+        "stem": [
+          "How about ___ at six?",
+          "háu abáut ... at siks",
+          "¿Qué tal si quedamos a las seis?"
+        ],
+        "options": [
+          [
+            "meeting",
+            "míting",
+            "quedar"
+          ],
+          [
+            "meet",
+            "mít",
+            "quedar (base)"
+          ],
+          [
+            "meets",
+            "míts",
+            "se reúne"
+          ]
+        ],
+        "answer": 0,
+        "hint": "How about + verbo en -ing."
+      }
+    ],
+    "production": "Simula un diálogo de cuatro intervenciones: preguntar, proponer, aceptar o cambiar la hora y confirmar.",
+    "takeaway": "Ask → suggest → confirm."
+  },
+  "B1.02.C01": {
+    "objective": [
+      "I can describe users and accounts in English.",
+      "ai can diskráib iúzas and acáunts in ínglish",
+      "Describir usuarios y cuentas de forma sencilla."
+    ],
+    "visual": [
+      [
+        "User → person",
+        "iúza — pérson",
+        "Usuario → persona"
+      ],
+      [
+        "Account → digital identity",
+        "acáunt — díchital aidéntiti",
+        "Cuenta → identidad digital"
+      ],
+      [
+        "Username + password",
+        "iúzanéim an pásuéd",
+        "Nombre de usuario + contraseña"
+      ]
+    ],
+    "pattern": "User identifica a quien utiliza un sistema; account es la cuenta que permite acceder a servicios. Username es el identificador de la cuenta; password es un dato secreto. No compartas contraseñas reales en los ejercicios.",
+    "pairs": [
+      [
+        "A user has an account.",
+        "a iúza haz an acáunt",
+        "Una persona usuaria tiene una cuenta."
+      ],
+      [
+        "I log in to my account.",
+        "ai log in tu mai acáunt",
+        "Inicio sesión en mi cuenta."
+      ],
+      [
+        "I log out when I finish.",
+        "ai log áut uen ai fínish",
+        "Cierro sesión cuando termino."
+      ]
+    ],
+    "examples": [
+      [
+        "I use a different password for each account.",
+        "ai iúz a dífrent pásuéd fo ích acáunt",
+        "Uso una contraseña diferente para cada cuenta."
+      ],
+      [
+        "The username identifies the user.",
+        "de iúzanéim aidéntifaiz de iúza",
+        "El nombre de usuario identifica a la persona usuaria."
+      ],
+      [
+        "She's logging in now.",
+        "shiz lóging in náu",
+        "Ella está iniciando sesión ahora."
+      ],
+      [
+        "We never share passwords.",
+        "uí néva sher pásuédz",
+        "Nunca compartimos contraseñas."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "A ___ is a person who uses a system.",
+          "a ... iz a pérson hú iúziz a sístem",
+          "Una persona que utiliza un sistema."
+        ],
+        "options": [
+          [
+            "password",
+            "pásuéd",
+            "contraseña"
+          ],
+          [
+            "user",
+            "iúza",
+            "persona usuaria"
+          ],
+          [
+            "account",
+            "acáunt",
+            "cuenta"
+          ]
+        ],
+        "answer": 1,
+        "hint": "User es quien utiliza el sistema."
+      },
+      {
+        "stem": [
+          "I ___ to my account every morning.",
+          "ai ... tu mai acáunt évri mórning",
+          "Inicio sesión en mi cuenta todas las mañanas."
+        ],
+        "options": [
+          [
+            "log in",
+            "log in",
+            "iniciar sesión"
+          ],
+          [
+            "log out",
+            "log áut",
+            "cerrar sesión"
+          ],
+          [
+            "turn off",
+            "tern of",
+            "apagar"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Log in significa iniciar sesión."
+      },
+      {
+        "stem": [
+          "She ___ in now.",
+          "shi ... in náu",
+          "Está iniciando sesión ahora."
+        ],
+        "options": [
+          [
+            "log",
+            "log",
+            "iniciar"
+          ],
+          [
+            "logs",
+            "logs",
+            "inicia"
+          ],
+          [
+            "is logging",
+            "iz lóging",
+            "está iniciando"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Now señala una acción en curso: is logging."
+      }
+    ],
+    "production": "Describe con tres frases una cuenta ficticia, cuándo inicias sesión y qué hábito de protección sigues. No escribas datos reales.",
+    "takeaway": "User → account → sign in / sign out."
+  },
+  "B1.02.C02": {
+    "objective": [
+      "I can describe files and folders.",
+      "ai can diskráib fáils and fóuldas",
+      "Describir archivos y carpetas."
+    ],
+    "visual": [
+      [
+        "Folder → a container",
+        "fóulda — a cantéina",
+        "Carpeta → contenedor"
+      ],
+      [
+        "File → a document or data",
+        "fáil — a dókiument or déita",
+        "Archivo → documento o datos"
+      ],
+      [
+        "Subfolder → inside a folder",
+        "sábfóulda — insáid a fóulda",
+        "Subcarpeta → dentro de una carpeta"
+      ]
+    ],
+    "pattern": "Un file es una unidad de información guardada; una folder organiza archivos y otras carpetas. File name es el nombre y file extension indica el tipo de archivo en muchos sistemas. Inside, in y within expresan ubicación.",
+    "pairs": [
+      [
+        "The file is in the folder.",
+        "de fáil iz in de fóulda",
+        "El archivo está en la carpeta."
+      ],
+      [
+        "A folder can contain other folders.",
+        "a fóulda can cantéin áda fóuldas",
+        "Una carpeta puede contener otras carpetas."
+      ],
+      [
+        "The file extension is .pdf.",
+        "de fáil iksténshon iz dot pí dí ef",
+        "La extensión del archivo es .pdf."
+      ]
+    ],
+    "examples": [
+      [
+        "I save my notes in a folder.",
+        "ai séiv mai nóuts in a fóulda",
+        "Guardo mis apuntes en una carpeta."
+      ],
+      [
+        "She creates a new file every day.",
+        "shi kriéits a niú fáil évri déi",
+        "Ella crea un archivo nuevo cada día."
+      ],
+      [
+        "The report is inside the project folder.",
+        "de ripót iz insáid de próchekt fóulda",
+        "El informe está dentro de la carpeta del proyecto."
+      ],
+      [
+        "I'm organising my files now.",
+        "aim órganaizing mai fáils náu",
+        "Estoy organizando mis archivos ahora."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "A ___ contains files.",
+          "a ... cantéinz fáils",
+          "Una carpeta contiene archivos."
+        ],
+        "options": [
+          [
+            "password",
+            "pásuéd",
+            "contraseña"
+          ],
+          [
+            "file",
+            "fáil",
+            "archivo"
+          ],
+          [
+            "folder",
+            "fóulda",
+            "carpeta"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Folder es el contenedor."
+      },
+      {
+        "stem": [
+          "The notes are ___ the folder.",
+          "de nóuts ar ... de fóulda",
+          "Los apuntes están dentro de la carpeta."
+        ],
+        "options": [
+          [
+            "inside",
+            "insáid",
+            "dentro de"
+          ],
+          [
+            "above",
+            "abáv",
+            "encima de"
+          ],
+          [
+            "outside",
+            "áutsáid",
+            "fuera de"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Inside indica que están dentro."
+      },
+      {
+        "stem": [
+          "I'm ___ my files now.",
+          "aim ... mai fáils náu",
+          "Estoy organizando mis archivos ahora."
+        ],
+        "options": [
+          [
+            "organise",
+            "órganaiz",
+            "organizar"
+          ],
+          [
+            "organising",
+            "órganaizing",
+            "organizando"
+          ],
+          [
+            "organises",
+            "órganaiziz",
+            "organiza"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Presente continuo: am + organising."
+      }
+    ],
+    "production": "Imagina una carpeta de estudio con dos subcarpetas y tres archivos. Describe dónde están, en inglés.",
+    "takeaway": "Folder → subfolder → file."
+  },
+  "B1.02.C03": {
+    "objective": [
+      "I can describe everyday computer tasks.",
+      "ai can diskráib évridei compiúta tasks",
+      "Describir tareas informáticas habituales."
+    ],
+    "visual": [
+      [
+        "Open → edit → save",
+        "óupen — édit — séiv",
+        "Abrir → editar → guardar"
+      ],
+      [
+        "Check → update → back up",
+        "chek — apdéit — bak ap",
+        "Comprobar → actualizar → hacer copia de seguridad"
+      ],
+      [
+        "Close → log out",
+        "clóuz — log áut",
+        "Cerrar → cerrar sesión"
+      ]
+    ],
+    "pattern": "Los verbos de acción describen tareas digitales. Usa presente simple para hábitos y presente continuo para lo que haces ahora. Back up es un verbo separado; backup es el sustantivo. Los ejemplos se centran en tareas normales de mantenimiento y estudio.",
+    "pairs": [
+      [
+        "I open a file.",
+        "ai óupen a fáil",
+        "Abro un archivo."
+      ],
+      [
+        "I save my work.",
+        "ai séiv mai uérk",
+        "Guardo mi trabajo."
+      ],
+      [
+        "I'm checking the updates.",
+        "aim chéking di apdéits",
+        "Estoy comprobando las actualizaciones."
+      ]
+    ],
+    "examples": [
+      [
+        "I check my emails in the morning.",
+        "ai chek mai ímeils in de mórning",
+        "Reviso mis correos por la mañana."
+      ],
+      [
+        "She updates her software regularly.",
+        "shi apdéits he sóftuer réguiulali",
+        "Ella actualiza su software con regularidad."
+      ],
+      [
+        "We're backing up our files.",
+        "uír báking ap áua fáils",
+        "Estamos haciendo una copia de seguridad de nuestros archivos."
+      ],
+      [
+        "I always save my work before I close the file.",
+        "ai ólueiz séiv mai uérk bifó ai clóuz de fáil",
+        "Siempre guardo mi trabajo antes de cerrar el archivo."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I ___ my work before closing the file.",
+          "ai ... mai uérk bifó clóuzing de fáil",
+          "Guardo mi trabajo antes de cerrar el archivo."
+        ],
+        "options": [
+          [
+            "delete",
+            "dilít",
+            "borrar"
+          ],
+          [
+            "save",
+            "séiv",
+            "guardar"
+          ],
+          [
+            "lose",
+            "lúz",
+            "perder"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Save significa guardar."
+      },
+      {
+        "stem": [
+          "We ___ up our files at the moment.",
+          "uí ... ap áua fáils at de móument",
+          "Estamos haciendo una copia de seguridad ahora."
+        ],
+        "options": [
+          [
+            "back",
+            "bak",
+            "hacemos una copia"
+          ],
+          [
+            "backs",
+            "baks",
+            "hace una copia"
+          ],
+          [
+            "are backing",
+            "ar báking",
+            "estamos haciendo una copia"
+          ]
+        ],
+        "answer": 2,
+        "hint": "At the moment indica una acción en curso."
+      },
+      {
+        "stem": [
+          "She ___ checks for updates.",
+          "shi ... cheks fo apdéits",
+          "Ella normalmente comprueba si hay actualizaciones."
+        ],
+        "options": [
+          [
+            "usually",
+            "iúshuali",
+            "normalmente"
+          ],
+          [
+            "yesterday",
+            "iéstadéi",
+            "ayer"
+          ],
+          [
+            "never",
+            "néva",
+            "nunca"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Usually expresa un hábito frecuente."
+      }
+    ],
+    "production": "Describe tres tareas digitales que haces habitualmente y una que estás realizando ahora.",
+    "takeaway": "Open → edit → save. Check → update → back up."
+  },
+  "B1.02.CP": {
+    "objective": [
+      "I can describe my day and my computer tasks.",
+      "ai can diskráib mai déi and mai compiúta tasks",
+      "Integrar hábitos, acciones en curso, horarios y tareas informáticas."
+    ],
+    "visual": [
+      [
+        "Habit → present simple",
+        "hábit — prézent símpl",
+        "Hábito → presente simple"
+      ],
+      [
+        "Now → present continuous",
+        "náu — prézent cantíniuas",
+        "Ahora → presente continuo"
+      ],
+      [
+        "Time → arrangement → tasks",
+        "táim — arréinchment — tasks",
+        "Horario → plan → tareas"
+      ]
+    ],
+    "pattern": "Combina lo estudiado: verbo base o tercera persona para hábitos; be + -ing para acciones en curso; frecuencia y horarios para situarlas; fórmulas para acordar un plan; vocabulario técnico para describir tu actividad.",
+    "pairs": [
+      [
+        "I usually study in the morning.",
+        "ai iúshuali stádi in de mórning",
+        "Normalmente estudio por la mañana."
+      ],
+      [
+        "I'm organising my files now.",
+        "aim órganaizing mai fáils náu",
+        "Estoy organizando mis archivos ahora."
+      ],
+      [
+        "Let's meet at five.",
+        "lets mít at fáiv",
+        "Quedemos a las cinco."
+      ]
+    ],
+    "examples": [
+      [
+        "I get up at eight and then I have breakfast.",
+        "ai get ap at éit an den ai hav brékfast",
+        "Me levanto a las ocho y después desayuno."
+      ],
+      [
+        "I usually log in to my study account in the afternoon.",
+        "ai iúshuali log in tu mai stádi acáunt in di áftanún",
+        "Normalmente inicio sesión en mi cuenta de estudio por la tarde."
+      ],
+      [
+        "I'm reading a report at the moment.",
+        "aim ríding a ripót at de móument",
+        "Estoy leyendo un informe en este momento."
+      ],
+      [
+        "I save my notes in a project folder.",
+        "ai séiv mai nóuts in a próchekt fóulda",
+        "Guardo mis apuntes en una carpeta de proyecto."
+      ],
+      [
+        "Are you free on Friday? Let's meet at three.",
+        "ar iú frí on fráidei? lets mít at zrí",
+        "¿Estás libre el viernes? Quedemos a las tres."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "My friend ___ English every day.",
+          "mai frend ... ínglish évri déi",
+          "Mi amiga estudia inglés cada día."
+        ],
+        "options": [
+          [
+            "study",
+            "stádi",
+            "estudia (base)"
+          ],
+          [
+            "studies",
+            "stádiz",
+            "estudia"
+          ],
+          [
+            "is study",
+            "iz stádi",
+            "forma incorrecta"
+          ]
+        ],
+        "answer": 1,
+        "hint": "My friend equivale a he/she: studies."
+      },
+      {
+        "stem": [
+          "I ___ study at night.",
+          "ai ... stádi at náit",
+          "Normalmente estudio por la noche."
+        ],
+        "options": [
+          [
+            "never",
+            "néva",
+            "nunca"
+          ],
+          [
+            "rarely",
+            "réali",
+            "rara vez"
+          ],
+          [
+            "usually",
+            "iúshuali",
+            "normalmente"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Usually significa normalmente."
+      },
+      {
+        "stem": [
+          "Right now, we ___ a file.",
+          "ráit náu, uí ... a fáil",
+          "Ahora mismo estamos guardando un archivo."
+        ],
+        "options": [
+          [
+            "are saving",
+            "ar séiving",
+            "estamos guardando"
+          ],
+          [
+            "saves",
+            "séivz",
+            "guarda"
+          ],
+          [
+            "save",
+            "séiv",
+            "guardamos"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Right now → presente continuo."
+      },
+      {
+        "stem": [
+          "The meeting is ___ Friday.",
+          "de míting iz ... fráidei",
+          "La reunión es el viernes."
+        ],
+        "options": [
+          [
+            "at",
+            "at",
+            "a"
+          ],
+          [
+            "on",
+            "on",
+            "el"
+          ],
+          [
+            "in",
+            "in",
+            "en"
+          ]
+        ],
+        "answer": 1,
+        "hint": "On acompaña los días."
+      },
+      {
+        "stem": [
+          "Let's ___ at five.",
+          "lets ... at fáiv",
+          "Quedemos a las cinco."
+        ],
+        "options": [
+          [
+            "meeting",
+            "míting",
+            "reuniéndonos"
+          ],
+          [
+            "meets",
+            "míts",
+            "se reúne"
+          ],
+          [
+            "meet",
+            "mít",
+            "quedar"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Let's + verbo base."
+      },
+      {
+        "stem": [
+          "I keep my notes in a ___.",
+          "ai kíp mai nóuts in a ...",
+          "Guardo mis apuntes en una carpeta."
+        ],
+        "options": [
+          [
+            "folder",
+            "fóulda",
+            "carpeta"
+          ],
+          [
+            "password",
+            "pásuéd",
+            "contraseña"
+          ],
+          [
+            "username",
+            "iúzanéim",
+            "nombre de usuario"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Folder es el contenedor de archivos."
+      }
+    ],
+    "production": "Habla durante un minuto: describe dos hábitos, una actividad en curso, cuándo estudias, una tarea digital y una propuesta de reunión. Puedes escribir primero cinco frases. Comprueba si has usado presente simple, continuo, un adverbio de frecuencia y una expresión temporal.",
+    "takeaway": "My routine + what I'm doing now + my digital tasks."
   }
 };

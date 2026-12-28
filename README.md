@@ -6,7 +6,8 @@ n0m4dH English · General & Cybersecurity English.
 - Plantilla didáctica y web inicial: validadas por la usuaria.
 - B1: 12 módulos, 120 microunidades planificadas (84 generales y 36 técnicas).
 - Module 01 — Identity & Communication: 10 microunidades y checkpoint disponibles.
-- Módulos 02–12: pendientes de desarrollo.
+- Module 02 — Daily Life & Routines: 10 microunidades y checkpoint disponibles.
+- Módulos 03–12: pendientes de desarrollo.
 - B1+, B2, B2+ y C1: planificados.
 
 ## Sitio estático
@@ -14,9 +15,9 @@ Abrir `index.html` o publicar la raíz de la rama `main` mediante GitHub Pages. 
 
 - `assets/curriculum.js`: índice curricular.
 - `assets/app.js`: navegación, motor de lecciones, progreso local y síntesis de voz.
-- `assets/lessons.js`: contenidos del módulo 01 y checkpoint (G01 se conserva como piloto original).
+- `assets/lessons.js`: contenidos de los módulos 01 y 02 y sus checkpoints (G01 se conserva como piloto original).
 - `assets/style.css`: paleta y diseño adaptable.
-- `favicon.svg`: marca tipográfica provisional.
+- `favicon.png`: emblema NHE aprobado.
 
 ## Paleta
 #0D1321 · #1D2D44 · #3E5C76 · #748CAB · #F0EBD8.
