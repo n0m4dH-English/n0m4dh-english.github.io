@@ -6678,5 +6678,1694 @@ window.NHE_LESSONS = {
     ],
     "production": "Dibuja una tabla de inventario ficticia con cuatro tipos de recursos, cantidades, ubicaciones y una capacidad de almacenamiento. Explica qué tienes y qué falta. Después simula una compra de dos recursos adicionales: pregunta el precio y pide el recibo. Comprueba que has usado a/an/the, some/any, how much/how many y a few/a little.",
     "takeaway": "Identify → quantify → describe → purchase."
+  },
+  "B1.05.G01": {
+    "objective": [
+      "I can talk about finished actions in the past.",
+      "ai can tók abáut fínisht ákshons in de past",
+      "Narrar acciones terminadas usando verbos regulares."
+    ],
+    "visual": [
+      [
+        "Yesterday → I worked",
+        "yéstadéi — ai uérkt",
+        "Ayer → trabajé"
+      ],
+      [
+        "Last night → I studied",
+        "last náit — ai stádid",
+        "Anoche → estudié"
+      ],
+      [
+        "Last week → I visited",
+        "last uík — ai vízitid",
+        "La semana pasada → visité"
+      ]
+    ],
+    "pattern": "El pasado simple sitúa una acción en un tiempo pasado y terminado. Los verbos regulares añaden -ed a la forma base (work → worked); si terminan en e, solo -d (live → lived). Con consonante + y, cambia y por i (study → studied). Algunos duplican la consonante final (stop → stopped). La forma es igual para todas las personas. La terminación -ed se pronuncia /t/, /d/ o /ɪd/ según el último sonido: worked (t), studied (d), visited (id).",
+    "pairs": [
+      [
+        "Work → worked",
+        "uérk — uérkt",
+        "Trabajar → trabajó"
+      ],
+      [
+        "Study → studied",
+        "stádi — stádid",
+        "Estudiar → estudió"
+      ],
+      [
+        "Visit → visited",
+        "vízit — vízitid",
+        "Visitar → visitó"
+      ]
+    ],
+    "examples": [
+      [
+        "I worked at home yesterday.",
+        "ai uérkt at hóum yéstadéi",
+        "Ayer trabajé en casa."
+      ],
+      [
+        "She studied English last night.",
+        "shi stádid ínglish last náit",
+        "Anoche estudió inglés."
+      ],
+      [
+        "We visited a museum last Saturday.",
+        "ui vízitid a miuzíam last sátadei",
+        "Visitamos un museo el sábado pasado."
+      ],
+      [
+        "They stopped for a cup of tea.",
+        "dei stopt fo a cap ov tí",
+        "Pararon para tomar una taza de té."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I ___ English yesterday.",
+          "ai ... ínglish yéstadéi",
+          "Ayer estudié inglés."
+        ],
+        "options": [
+          [
+            "studyed",
+            "stádi-ed",
+            "forma incorrecta"
+          ],
+          [
+            "studied",
+            "stádid",
+            "estudié"
+          ],
+          [
+            "studies",
+            "stádiz",
+            "estudia"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Con consonante + y, study cambia a studied."
+      },
+      {
+        "stem": [
+          "She ___ the door last night.",
+          "shi ... de dó last náit",
+          "Anoche abrió la puerta."
+        ],
+        "options": [
+          [
+            "opened",
+            "óupend",
+            "abrió"
+          ],
+          [
+            "opens",
+            "óupens",
+            "abre"
+          ],
+          [
+            "open",
+            "óupen",
+            "abrir"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Last night señala pasado terminado."
+      },
+      {
+        "stem": [
+          "They ___ near the station.",
+          "dei ... nía de stéishon",
+          "Pararon cerca de la estación."
+        ],
+        "options": [
+          [
+            "stoped",
+            "stop-ed",
+            "forma incorrecta"
+          ],
+          [
+            "stops",
+            "stops",
+            "para"
+          ],
+          [
+            "stopped",
+            "stopt",
+            "pararon"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Stop duplica p antes de -ed."
+      }
+    ],
+    "production": "Piensa en tres acciones que realizaste ayer. Dibuja una línea temporal de mañana, tarde y noche. Cuenta las acciones en inglés usando tres verbos regulares.",
+    "takeaway": "Past action → verb + -ed."
+  },
+  "B1.05.G02": {
+    "objective": [
+      "I can use common irregular verbs in the past.",
+      "ai can iúz cómon iréguiular verbs in de past",
+      "Usar verbos irregulares frecuentes en pasado simple."
+    ],
+    "visual": [
+      [
+        "Go → went",
+        "góu — uent",
+        "Ir → fue"
+      ],
+      [
+        "See → saw",
+        "sí — só",
+        "Ver → vio"
+      ],
+      [
+        "Have → had",
+        "hav — had",
+        "Tener → tuvo"
+      ]
+    ],
+    "pattern": "Los verbos irregulares no forman el pasado añadiendo -ed. Hay que aprender la forma de pasado de cada uno. Go cambia a went; see a saw; have a had. Otros frecuentes son get → got, buy → bought y make → made. El verbo be tiene dos formas: was (I/he/she/it) y were (you/we/they).",
+    "pairs": [
+      [
+        "Buy → bought",
+        "bái — bót",
+        "Comprar → compró"
+      ],
+      [
+        "Make → made",
+        "méik — méid",
+        "Hacer → hizo"
+      ],
+      [
+        "Get → got",
+        "get — got",
+        "Conseguir / llegar → consiguió / llegó"
+      ]
+    ],
+    "examples": [
+      [
+        "I went to the library yesterday.",
+        "ai uent tu de láibrari yéstadéi",
+        "Ayer fui a la biblioteca."
+      ],
+      [
+        "She saw an old friend.",
+        "shi só an óuld frend",
+        "Vio a una vieja amiga."
+      ],
+      [
+        "We had lunch at one o'clock.",
+        "ui had lanch at uan oclók",
+        "Comimos a la una."
+      ],
+      [
+        "They bought a new laptop.",
+        "dei bót a niú láptop",
+        "Compraron un portátil nuevo."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I ___ to London last year.",
+          "ai ... tu lándon last yía",
+          "Fui a Londres el año pasado."
+        ],
+        "options": [
+          [
+            "go",
+            "góu",
+            "ir"
+          ],
+          [
+            "goes",
+            "góuz",
+            "va"
+          ],
+          [
+            "went",
+            "uent",
+            "fui"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Go tiene el pasado irregular went."
+      },
+      {
+        "stem": [
+          "She ___ a new coat yesterday.",
+          "shi ... a niú cóut yéstadéi",
+          "Ayer compró un abrigo nuevo."
+        ],
+        "options": [
+          [
+            "buyed",
+            "bái-ed",
+            "forma incorrecta"
+          ],
+          [
+            "bought",
+            "bót",
+            "compró"
+          ],
+          [
+            "buys",
+            "báis",
+            "compra"
+          ]
+        ],
+        "answer": 1,
+        "hint": "El pasado de buy es bought."
+      },
+      {
+        "stem": [
+          "We ___ breakfast at eight.",
+          "ui ... brékfast at éit",
+          "Desayunamos a las ocho."
+        ],
+        "options": [
+          [
+            "had",
+            "had",
+            "tomamos"
+          ],
+          [
+            "has",
+            "haz",
+            "tiene"
+          ],
+          [
+            "haved",
+            "hav-ed",
+            "forma incorrecta"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Have cambia a had."
+      }
+    ],
+    "production": "Cuenta cuatro cosas que hiciste en un día pasado. Intenta usar went, saw, had y bought sin consultar la lista.",
+    "takeaway": "Learn the pair → go / went."
+  },
+  "B1.05.G03": {
+    "objective": [
+      "I can say what did not happen in the past.",
+      "ai can séi uot did not hápen in de past",
+      "Construir negativas en pasado simple."
+    ],
+    "visual": [
+      [
+        "Positive → I worked",
+        "pózitiv — ai uérkt",
+        "Afirmativa → trabajé"
+      ],
+      [
+        "Negative → I did not work",
+        "négativ — ai did not uérk",
+        "Negativa → no trabajé"
+      ],
+      [
+        "Contraction → I didn't work",
+        "contrákshon — ai dídent uérk",
+        "Contracción → no trabajé"
+      ]
+    ],
+    "pattern": "Con la mayoría de los verbos, la negativa del pasado simple se forma con sujeto + did not (didn't) + verbo base. Did ya expresa pasado, así que no añadimos -ed ni usamos la forma irregular. Excepción: con be usamos was not (wasn't) o were not (weren't), sin did.",
+    "pairs": [
+      [
+        "She went → She didn't go",
+        "shi uent — shi dídent góu",
+        "Fue → no fue"
+      ],
+      [
+        "They worked → They didn't work",
+        "dei uérkt — dei dídent uérk",
+        "Trabajaron → no trabajaron"
+      ],
+      [
+        "He was there → He wasn't there",
+        "hi uoz der — hi uózent der",
+        "Estaba allí → no estaba allí"
+      ]
+    ],
+    "examples": [
+      [
+        "I didn't watch television last night.",
+        "ai dídent uóch télevishon last náit",
+        "Anoche no vi la televisión."
+      ],
+      [
+        "She didn't buy a ticket.",
+        "shi dídent bái a tíkit",
+        "No compró una entrada."
+      ],
+      [
+        "We didn't have enough time.",
+        "ui dídent hav ináf táim",
+        "No tuvimos suficiente tiempo."
+      ],
+      [
+        "They weren't at home yesterday.",
+        "dei uérent at hóum yéstadéi",
+        "Ayer no estaban en casa."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I didn't ___ the film.",
+          "ai dídent ... de film",
+          "No vi la película."
+        ],
+        "options": [
+          [
+            "see",
+            "sí",
+            "ver"
+          ],
+          [
+            "saw",
+            "só",
+            "vi"
+          ],
+          [
+            "seen",
+            "sín",
+            "visto"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Después de didn't, usa see."
+      },
+      {
+        "stem": [
+          "She ___ at home last night.",
+          "shi ... at hóum last náit",
+          "Anoche no estaba en casa."
+        ],
+        "options": [
+          [
+            "didn't was",
+            "dídent uoz",
+            "forma incorrecta"
+          ],
+          [
+            "weren't",
+            "uérent",
+            "no estaban"
+          ],
+          [
+            "wasn't",
+            "uózent",
+            "no estaba"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Con she y be, usa wasn't."
+      },
+      {
+        "stem": [
+          "They didn't ___ the report.",
+          "dei dídent ... de ripót",
+          "No terminaron el informe."
+        ],
+        "options": [
+          [
+            "finished",
+            "fínisht",
+            "terminaron"
+          ],
+          [
+            "finish",
+            "fínish",
+            "terminar"
+          ],
+          [
+            "finishes",
+            "fínishiz",
+            "termina"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Did ya marca el pasado; finish se queda en forma base."
+      }
+    ],
+    "production": "Escoge tres acciones que no hiciste ayer y exprésalas con didn't. Añade una frase sobre un lugar en el que no estabas usando wasn't.",
+    "takeaway": "Didn't + base verb."
+  },
+  "B1.05.G04": {
+    "objective": [
+      "I can ask about past events.",
+      "ai can ask abáut past ivénts",
+      "Formular preguntas sobre acontecimientos pasados."
+    ],
+    "visual": [
+      [
+        "Statement → You worked",
+        "stéitment — iú uérkt",
+        "Afirmación → trabajaste"
+      ],
+      [
+        "Question → Did you work?",
+        "cuéschon — did iú uérk",
+        "Pregunta → ¿trabajaste?"
+      ],
+      [
+        "WH-question → Where did you work?",
+        "dábol iu éich cuéschon — uer did iú uérk",
+        "Pregunta abierta → ¿dónde trabajaste?"
+      ]
+    ],
+    "pattern": "Las preguntas del pasado simple siguen Did + sujeto + verbo base? Si queremos información, anteponemos where, when, what o why. Las respuestas breves son Yes, I did / No, I didn't. Con be invertimos was/were y el sujeto: Were you at home? Las preguntas en que who es el sujeto se verán más adelante; por ejemplo, Who called?",
+    "pairs": [
+      [
+        "Did she call?",
+        "did shi cól",
+        "¿Llamó?"
+      ],
+      [
+        "When did they arrive?",
+        "uen did dei arráiv",
+        "¿Cuándo llegaron?"
+      ],
+      [
+        "Were you tired?",
+        "uer iú táiad",
+        "¿Estabas cansada?"
+      ]
+    ],
+    "examples": [
+      [
+        "Did you enjoy the trip?",
+        "did iú enyói de trip",
+        "¿Disfrutaste del viaje?"
+      ],
+      [
+        "Where did you go yesterday?",
+        "uer did iú góu yéstadéi",
+        "¿Adónde fuiste ayer?"
+      ],
+      [
+        "What did she buy?",
+        "uot did shi bái",
+        "¿Qué compró?"
+      ],
+      [
+        "Was the shop open?",
+        "uoz de shop óupen",
+        "¿Estaba abierta la tienda?"
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Where did you ___ yesterday?",
+          "uer did iú ... yéstadéi",
+          "¿Adónde fuiste ayer?"
+        ],
+        "options": [
+          [
+            "went",
+            "uent",
+            "fui"
+          ],
+          [
+            "gone",
+            "gon",
+            "ido"
+          ],
+          [
+            "go",
+            "góu",
+            "ir"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Did exige el verbo base."
+      },
+      {
+        "stem": [
+          "___ they arrive on time?",
+          "... dei arráiv on táim",
+          "¿Llegaron a tiempo?"
+        ],
+        "options": [
+          [
+            "Did",
+            "did",
+            "auxiliar de pasado"
+          ],
+          [
+            "Do",
+            "du",
+            "auxiliar de presente"
+          ],
+          [
+            "Were",
+            "uer",
+            "estaban"
+          ]
+        ],
+        "answer": 0,
+        "hint": "El auxiliar para arrive en pasado es did."
+      },
+      {
+        "stem": [
+          "___ you at the library yesterday?",
+          "... iú at de láibrari yéstadéi",
+          "¿Estuviste ayer en la biblioteca?"
+        ],
+        "options": [
+          [
+            "Did",
+            "did",
+            "auxiliar de pasado"
+          ],
+          [
+            "Were",
+            "uer",
+            "estabas"
+          ],
+          [
+            "Was",
+            "uoz",
+            "estaba"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Con you y be en pasado usamos were."
+      }
+    ],
+    "production": "Entrevista imaginariamente a una amiga sobre ayer: pregunta dónde fue, qué hizo y si disfrutó. Responde con frases breves o completas.",
+    "takeaway": "Question word → did → subject → base verb."
+  },
+  "B1.05.G05": {
+    "objective": [
+      "I can describe actions that were in progress in the past.",
+      "ai can diskráib ákshons dat uer in próugres in de past",
+      "Describir acciones que estaban desarrollándose en el pasado."
+    ],
+    "visual": [
+      [
+        "Past moment → 8 p.m.",
+        "past móument — éit pí em",
+        "Momento pasado → ocho de la tarde"
+      ],
+      [
+        "I was studying → action in progress",
+        "ai uoz stádiing — ákshon in próugres",
+        "Estaba estudiando → acción en curso"
+      ],
+      [
+        "They were working → plural",
+        "dei uer uérking — plúral",
+        "Estaban trabajando → plural"
+      ]
+    ],
+    "pattern": "El past continuous construye una acción en desarrollo en un momento del pasado: sujeto + was/were + verbo terminado en -ing. Was acompaña a I/he/she/it y were a you/we/they. Para negar: wasn't/weren't + -ing. Para preguntar: Was/Were + sujeto + -ing?",
+    "pairs": [
+      [
+        "I was reading.",
+        "ai uoz ríding",
+        "Estaba leyendo."
+      ],
+      [
+        "We were walking.",
+        "ui uer uóking",
+        "Estábamos caminando."
+      ],
+      [
+        "She wasn't sleeping.",
+        "shi uózent slíping",
+        "No estaba durmiendo."
+      ]
+    ],
+    "examples": [
+      [
+        "At nine last night, I was reading.",
+        "at náin last náit, ai uoz ríding",
+        "Anoche a las nueve estaba leyendo."
+      ],
+      [
+        "They were waiting for the bus.",
+        "dei uer uéiting fo de bas",
+        "Estaban esperando el autobús."
+      ],
+      [
+        "He wasn't listening to music.",
+        "hi uózent lísening tu miúzik",
+        "No estaba escuchando música."
+      ],
+      [
+        "Were you working this morning?",
+        "uer iú uérking dis móning",
+        "¿Estabas trabajando esta mañana?"
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I ___ studying at six yesterday.",
+          "ai ... stádiing at siks yéstadéi",
+          "Ayer a las seis estaba estudiando."
+        ],
+        "options": [
+          [
+            "were",
+            "uer",
+            "estaban"
+          ],
+          [
+            "was",
+            "uoz",
+            "estaba"
+          ],
+          [
+            "did",
+            "did",
+            "auxiliar de pasado"
+          ]
+        ],
+        "answer": 1,
+        "hint": "I requiere was."
+      },
+      {
+        "stem": [
+          "They were ___ for the bus.",
+          "dei uer ... fo de bas",
+          "Estaban esperando el autobús."
+        ],
+        "options": [
+          [
+            "wait",
+            "uéit",
+            "esperar"
+          ],
+          [
+            "waited",
+            "uéitid",
+            "esperaron"
+          ],
+          [
+            "waiting",
+            "uéiting",
+            "esperando"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Past continuous usa verbo en -ing."
+      },
+      {
+        "stem": [
+          "___ she cooking at seven?",
+          "... shi cúking at séven",
+          "¿Estaba cocinando a las siete?"
+        ],
+        "options": [
+          [
+            "Was",
+            "uoz",
+            "estaba"
+          ],
+          [
+            "Were",
+            "uer",
+            "estaban"
+          ],
+          [
+            "Did",
+            "did",
+            "auxiliar de pasado"
+          ]
+        ],
+        "answer": 0,
+        "hint": "En preguntas con she, was va delante del sujeto."
+      }
+    ],
+    "production": "Imagina que observas tres escenas de ayer a las seis: tú leyendo, una amiga cocinando y dos personas caminando. Describe qué estaban haciendo.",
+    "takeaway": "Past moment → was/were + -ing."
+  },
+  "B1.05.G06": {
+    "objective": [
+      "I can connect past actions using when and while.",
+      "ai can conékt past ákshons iúzing uen an uáil",
+      "Relacionar acciones pasadas con when y while."
+    ],
+    "visual": [
+      [
+        "Background → I was reading",
+        "bákgraund — ai uoz ríding",
+        "Contexto → estaba leyendo"
+      ],
+      [
+        "Interruption → the phone rang",
+        "interápshon — de fóun rang",
+        "Interrupción → sonó el teléfono"
+      ],
+      [
+        "Two ongoing actions → while",
+        "tú óngóuing ákshons — uáil",
+        "Dos acciones en curso → mientras"
+      ]
+    ],
+    "pattern": "When significa cuando y puede señalar el momento de un acontecimiento. While significa mientras y destaca la duración o simultaneidad. Un patrón muy común combina una acción en curso (past continuous) con una acción puntual (past simple). También pueden coexistir dos acciones en curso. No son reglas absolutas: la elección depende del significado.",
+    "pairs": [
+      [
+        "I was reading when the phone rang.",
+        "ai uoz ríding uen de fóun rang",
+        "Estaba leyendo cuando sonó el teléfono."
+      ],
+      [
+        "While I was reading, the sun came out.",
+        "uáil ai uoz ríding, de san kéim áut",
+        "Mientras leía, salió el sol."
+      ],
+      [
+        "She was cooking while I was studying.",
+        "shi uoz cúking uáil ai uoz stádiing",
+        "Ella estaba cocinando mientras yo estudiaba."
+      ]
+    ],
+    "examples": [
+      [
+        "We were walking when it started to rain.",
+        "ui uer uóking uen it stártid tu réin",
+        "Estábamos caminando cuando empezó a llover."
+      ],
+      [
+        "When I arrived, they were having lunch.",
+        "uen ai arráivd, dei uer háving lanch",
+        "Cuando llegué, estaban comiendo."
+      ],
+      [
+        "While I was waiting, I read a book.",
+        "uáil ai uoz uéiting, ai red a buk",
+        "Mientras esperaba, leí un libro."
+      ],
+      [
+        "He was listening while she was speaking.",
+        "hi uoz lísening uáil shi uoz spíking",
+        "Él escuchaba mientras ella hablaba."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I was sleeping when the alarm ___.",
+          "ai uoz slíping uen di alám ...",
+          "Estaba durmiendo cuando sonó la alarma."
+        ],
+        "options": [
+          [
+            "ring",
+            "ring",
+            "sonar"
+          ],
+          [
+            "rang",
+            "rang",
+            "sonó"
+          ],
+          [
+            "rings",
+            "rings",
+            "suena"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Rang es el pasado simple de ring."
+      },
+      {
+        "stem": [
+          "___ I was waiting, she sent a message.",
+          "... ai uoz uéiting, shi sent a mésich",
+          "Mientras esperaba, ella envió un mensaje."
+        ],
+        "options": [
+          [
+            "While",
+            "uáil",
+            "mientras"
+          ],
+          [
+            "Because",
+            "bicóz",
+            "porque"
+          ],
+          [
+            "So",
+            "sóu",
+            "así que"
+          ]
+        ],
+        "answer": 0,
+        "hint": "While expresa el contexto en curso."
+      },
+      {
+        "stem": [
+          "They ___ when I arrived.",
+          "dei ... uen ai arráivd",
+          "Estaban hablando cuando llegué."
+        ],
+        "options": [
+          [
+            "was talking",
+            "uoz tóking",
+            "estaba hablando"
+          ],
+          [
+            "talk",
+            "tók",
+            "hablar"
+          ],
+          [
+            "were talking",
+            "uer tóking",
+            "estaban hablando"
+          ]
+        ],
+        "answer": 2,
+        "hint": "They requiere were + -ing."
+      }
+    ],
+    "production": "Dibuja una línea larga para una actividad en curso y un punto para un hecho inesperado. Cuenta la escena con when. Después usa while para dos acciones simultáneas.",
+    "takeaway": "Background + when + event; while + ongoing action."
+  },
+  "B1.05.G07": {
+    "objective": [
+      "I can tell a short story in the past.",
+      "ai can tel a shot stóri in de past",
+      "Narrar una historia breve siguiendo un orden temporal."
+    ],
+    "visual": [
+      [
+        "First → beginning",
+        "ferst — bigíning",
+        "Primero → inicio"
+      ],
+      [
+        "Then / After that → events",
+        "den / áfta dat — ivénts",
+        "Luego / después de eso → acontecimientos"
+      ],
+      [
+        "Finally → ending",
+        "fáinali — énding",
+        "Finalmente → desenlace"
+      ]
+    ],
+    "pattern": "Una narración sencilla tiene contexto, acciones ordenadas y desenlace. Sitúa el momento (last Saturday, yesterday), usa past simple para acciones terminadas y past continuous para el contexto en curso. Los conectores first, then, after that y finally ayudan a seguir el orden sin repetir siempre and.",
+    "pairs": [
+      [
+        "First, I left home.",
+        "ferst, ai left hóum",
+        "Primero salí de casa."
+      ],
+      [
+        "Then, I met a friend.",
+        "den, ai met a frend",
+        "Luego quedé con una amiga."
+      ],
+      [
+        "Finally, we went home.",
+        "fáinali, ui uent hóum",
+        "Finalmente volvimos a casa."
+      ]
+    ],
+    "examples": [
+      [
+        "Last Saturday, I went for a walk.",
+        "last sátadei, ai uent fo a uók",
+        "El sábado pasado salí a pasear."
+      ],
+      [
+        "The sun was shining when I left home.",
+        "de san uoz sháining uen ai left hóum",
+        "El sol brillaba cuando salí de casa."
+      ],
+      [
+        "After that, I had lunch with a friend.",
+        "áfta dat, ai had lanch uiz a frend",
+        "Después comí con una amiga."
+      ],
+      [
+        "Finally, I took the bus home.",
+        "fáinali, ai tuk de bas hóum",
+        "Finalmente cogí el autobús para volver a casa."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "___, I left home. Then, I caught the bus.",
+          "..., ai left hóum. den, ai cot de bas",
+          "Primero salí de casa. Luego cogí el autobús."
+        ],
+        "options": [
+          [
+            "Finally",
+            "fáinali",
+            "finalmente"
+          ],
+          [
+            "Tomorrow",
+            "tumórou",
+            "mañana"
+          ],
+          [
+            "First",
+            "ferst",
+            "primero"
+          ]
+        ],
+        "answer": 2,
+        "hint": "First introduce el primer paso."
+      },
+      {
+        "stem": [
+          "The sun ___ when we arrived.",
+          "de san ... uen ui arráivd",
+          "El sol brillaba cuando llegamos."
+        ],
+        "options": [
+          [
+            "shines",
+            "sháins",
+            "brilla"
+          ],
+          [
+            "was shining",
+            "uoz sháining",
+            "estaba brillando"
+          ],
+          [
+            "shine",
+            "sháin",
+            "brillar"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Usa past continuous para el contexto."
+      },
+      {
+        "stem": [
+          "___, we went home and the day ended.",
+          "..., ui uent hóum an de déi éndid",
+          "Finalmente volvimos a casa y el día terminó."
+        ],
+        "options": [
+          [
+            "Finally",
+            "fáinali",
+            "finalmente"
+          ],
+          [
+            "While",
+            "uáil",
+            "mientras"
+          ],
+          [
+            "Because",
+            "bicóz",
+            "porque"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Finally presenta el desenlace."
+      }
+    ],
+    "production": "Cuenta una experiencia real o inventada en cinco frases. Sitúa el día, describe una acción en curso y cuenta tres acontecimientos en orden usando first, then y finally.",
+    "takeaway": "Context → sequence → ending."
+  },
+  "B1.05.C01": {
+    "objective": [
+      "I can describe past system events.",
+      "ai can diskráib past sístem ivénts",
+      "Describir acontecimientos de un sistema en pasado."
+    ],
+    "visual": [
+      [
+        "Startup → system started",
+        "stártap — sístem stártid",
+        "Inicio → el sistema arrancó"
+      ],
+      [
+        "Update → software updated",
+        "ápdeit — sóftuer apdéitid",
+        "Actualización → el software se actualizó"
+      ],
+      [
+        "Shutdown → system shut down",
+        "shátdaun — sístem shat dáun",
+        "Apagado → el sistema se apagó"
+      ]
+    ],
+    "pattern": "Un system event es un acontecimiento observable de un sistema, por ejemplo, un arranque, una actualización o un cierre. Un log registra determinados eventos; su contenido depende del sistema. Timestamp significa marca temporal. Usa past simple para contar qué ocurrió y cuándo. Un evento no implica por sí mismo un incidente de seguridad.",
+    "pairs": [
+      [
+        "The system started.",
+        "de sístem stártid",
+        "El sistema arrancó."
+      ],
+      [
+        "The application crashed.",
+        "di aplikéishon crasht",
+        "La aplicación falló y se cerró."
+      ],
+      [
+        "The log recorded an event.",
+        "de log ricórdid an ivént",
+        "El registro anotó un acontecimiento."
+      ]
+    ],
+    "examples": [
+      [
+        "The computer restarted yesterday.",
+        "de compiúta ristártid yéstadéi",
+        "El ordenador se reinició ayer."
+      ],
+      [
+        "The application stopped responding.",
+        "di aplikéishon stopt rispónding",
+        "La aplicación dejó de responder."
+      ],
+      [
+        "The backup finished at ten.",
+        "de bákap fínisht at ten",
+        "La copia de seguridad terminó a las diez."
+      ],
+      [
+        "The system shut down normally.",
+        "de sístem shat dáun nómali",
+        "El sistema se apagó con normalidad."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "The computer ___ yesterday.",
+          "de compiúta ... yéstadéi",
+          "El ordenador se reinició ayer."
+        ],
+        "options": [
+          [
+            "restarted",
+            "ristártid",
+            "se reinició"
+          ],
+          [
+            "restarts",
+            "ristárts",
+            "se reinicia"
+          ],
+          [
+            "restart",
+            "ristárt",
+            "reiniciar"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Yesterday requiere pasado simple: restarted."
+      },
+      {
+        "stem": [
+          "A ___ records system events.",
+          "a ... ricóds sístem ivénts",
+          "Un registro anota acontecimientos del sistema."
+        ],
+        "options": [
+          [
+            "keyboard",
+            "kíbód",
+            "teclado"
+          ],
+          [
+            "cable",
+            "kéibol",
+            "cable"
+          ],
+          [
+            "log",
+            "log",
+            "registro"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Log es un registro de eventos."
+      },
+      {
+        "stem": [
+          "The system ___ down normally.",
+          "de sístem ... dáun nómali",
+          "El sistema se apagó con normalidad."
+        ],
+        "options": [
+          [
+            "shutted",
+            "shátid",
+            "forma incorrecta"
+          ],
+          [
+            "shut",
+            "shat",
+            "se apagó"
+          ],
+          [
+            "shuts",
+            "shats",
+            "se apaga"
+          ]
+        ],
+        "answer": 1,
+        "hint": "El pasado de shut es shut."
+      }
+    ],
+    "production": "Imagina que un ordenador arrancó a las nueve, terminó una actualización a las diez y se apagó al mediodía. Dibuja la línea temporal y narra esos tres eventos en inglés.",
+    "takeaway": "Event → time → past action."
+  },
+  "B1.05.C02": {
+    "objective": [
+      "I can recognise common security event vocabulary.",
+      "ai can récognaiz cómon sikiúriti ivént vocábiulari",
+      "Identificar vocabulario habitual de eventos de seguridad."
+    ],
+    "visual": [
+      [
+        "Sign-in → successful / failed",
+        "sáin in — saksésfol / féild",
+        "Inicio de sesión → correcto / fallido"
+      ],
+      [
+        "Alert → needs review",
+        "alért — nids riviú",
+        "Alerta → necesita revisión"
+      ],
+      [
+        "Incident → adverse security impact or threat",
+        "ínsident — ádvers sikiúriti ímpakt or zret",
+        "Incidente → impacto adverso o amenaza para la seguridad"
+      ]
+    ],
+    "pattern": "Un security event es un hecho relevante para la seguridad. Una alert es una notificación que requiere atención o revisión; no demuestra por sí sola que haya ocurrido un ataque. Un incident es un acontecimiento que compromete o amenaza la seguridad, lo que requiere valorar su impacto y respuesta. Failed sign-in significa inicio de sesión fallido; puede deberse a un error legítimo.",
+    "pairs": [
+      [
+        "Failed sign-in",
+        "féild sáin in",
+        "Inicio de sesión fallido"
+      ],
+      [
+        "Security alert",
+        "sikiúriti alért",
+        "Alerta de seguridad"
+      ],
+      [
+        "Suspicious activity",
+        "saspíshes actíviti",
+        "Actividad sospechosa"
+      ]
+    ],
+    "examples": [
+      [
+        "The user entered the wrong password.",
+        "de iúsa éntad de rong pásuéd",
+        "La persona usuaria introdujo una contraseña incorrecta."
+      ],
+      [
+        "The sign-in failed.",
+        "de sáin in féild",
+        "El inicio de sesión falló."
+      ],
+      [
+        "The system generated a security alert.",
+        "de sístem yéneréitid a sikiúriti alért",
+        "El sistema generó una alerta de seguridad."
+      ],
+      [
+        "The analyst reviewed the alert.",
+        "di ánalist riviúd di alért",
+        "La analista revisó la alerta."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "The sign-in ___ because the password was incorrect.",
+          "de sáin in ... bicóz de pásuéd uoz incorékt",
+          "El inicio de sesión falló porque la contraseña era incorrecta."
+        ],
+        "options": [
+          [
+            "finished successfully",
+            "fínisht saksésfali",
+            "terminó correctamente"
+          ],
+          [
+            "opened",
+            "óupend",
+            "se abrió"
+          ],
+          [
+            "failed",
+            "féild",
+            "falló"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Failed indica que no se completó correctamente."
+      },
+      {
+        "stem": [
+          "A security ___ is a notification that needs review.",
+          "a sikiúriti ... iz a notifikéishon dat nids riviú",
+          "Una alerta de seguridad es una notificación que necesita revisión."
+        ],
+        "options": [
+          [
+            "alert",
+            "alért",
+            "alerta"
+          ],
+          [
+            "folder",
+            "fóulda",
+            "carpeta"
+          ],
+          [
+            "keyboard",
+            "kíbód",
+            "teclado"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Alert es una notificación de seguridad."
+      },
+      {
+        "stem": [
+          "The analyst ___ the alert yesterday.",
+          "di ánalist ... di alért yéstadéi",
+          "La analista revisó la alerta ayer."
+        ],
+        "options": [
+          [
+            "reviews",
+            "riviús",
+            "revisa"
+          ],
+          [
+            "reviewed",
+            "riviúd",
+            "revisó"
+          ],
+          [
+            "review",
+            "riviú",
+            "revisar"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Reviewed es el pasado regular."
+      }
+    ],
+    "production": "Clasifica tres situaciones imaginarias: un inicio de sesión fallido, una alerta y una revisión que confirma que no hubo incidente. Describe cada una con una frase en inglés sin inferir un ataque.",
+    "takeaway": "Event → alert → review → conclusion."
+  },
+  "B1.05.C03": {
+    "objective": [
+      "I can describe a fictitious security incident in chronological order.",
+      "ai can diskráib a fictíshes sikiúriti ínsident in cronolóyical óda",
+      "Describir cronológicamente un incidente de seguridad ficticio."
+    ],
+    "visual": [
+      [
+        "Detection → the team received a report",
+        "ditékshon — de tím risívd a ripót",
+        "Detección → el equipo recibió un aviso"
+      ],
+      [
+        "Review → the team confirmed the incident",
+        "riviú — de tím conférmd di ínsident",
+        "Revisión → el equipo confirmó el incidente"
+      ],
+      [
+        "Response → the team restored the service",
+        "rispóns — de tím ristód de sérvis",
+        "Respuesta → el equipo restauró el servicio"
+      ]
+    ],
+    "pattern": "Una descripción de incidente debe distinguir los hechos confirmados de lo que todavía se desconoce. Ordena el relato cronológicamente: qué ocurrió, cómo se detectó, qué impacto se confirmó y qué respuesta se registró. Usa past simple para acontecimientos terminados, past continuous para el contexto y expresiones como the cause was unknown si no se conocía la causa. Trabajaremos con un caso ficticio, sin datos reales.",
+    "pairs": [
+      [
+        "The team received a report.",
+        "de tím risívd a ripót",
+        "El equipo recibió un aviso."
+      ],
+      [
+        "The service was unavailable.",
+        "de sérvis uoz anavéilabol",
+        "El servicio no estaba disponible."
+      ],
+      [
+        "The cause was unknown.",
+        "de cóz uoz annóun",
+        "Se desconocía la causa."
+      ]
+    ],
+    "examples": [
+      [
+        "The team was monitoring the system when an alert appeared.",
+        "de tím uoz mónitoring de sístem uen an alért apíad",
+        "El equipo estaba supervisando el sistema cuando apareció una alerta."
+      ],
+      [
+        "The analyst confirmed unauthorised access.",
+        "di ánalist conférmd anózoraizd ákses",
+        "La analista confirmó un acceso no autorizado."
+      ],
+      [
+        "The team documented the incident.",
+        "de tím dókiuméntid di ínsident",
+        "El equipo documentó el incidente."
+      ],
+      [
+        "The service returned to normal later.",
+        "de sérvis ritérnd tu nómol léita",
+        "El servicio volvió a la normalidad más tarde."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "The team was monitoring the system when an alert ___.",
+          "de tím uoz mónitoring de sístem uen an alért ...",
+          "El equipo supervisaba el sistema cuando apareció una alerta."
+        ],
+        "options": [
+          [
+            "appear",
+            "apía",
+            "aparecer"
+          ],
+          [
+            "appeared",
+            "apíad",
+            "apareció"
+          ],
+          [
+            "appears",
+            "apías",
+            "aparece"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Appeared es el pasado simple de appear."
+      },
+      {
+        "stem": [
+          "The cause was ___. We had no evidence about it.",
+          "de cóz uoz ... . ui had nóu évidens abáut it",
+          "La causa era desconocida. No teníamos pruebas al respecto."
+        ],
+        "options": [
+          [
+            "confirmed",
+            "conférmd",
+            "confirmada"
+          ],
+          [
+            "obvious",
+            "óbvias",
+            "evidente"
+          ],
+          [
+            "unknown",
+            "annóun",
+            "desconocida"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Unknown indica que no se conocía la causa."
+      },
+      {
+        "stem": [
+          "The team ___ the incident in a report.",
+          "de tím ... di ínsident in a ripót",
+          "El equipo documentó el incidente en un informe."
+        ],
+        "options": [
+          [
+            "documented",
+            "dókiuméntid",
+            "documentó"
+          ],
+          [
+            "documents",
+            "dókiuments",
+            "documenta"
+          ],
+          [
+            "document",
+            "dókiument",
+            "documentar"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Documented expresa una acción terminada."
+      }
+    ],
+    "production": "Redacta cuatro frases de un incidente inventado: el equipo recibió un aviso, confirmó un acceso no autorizado, documentó lo ocurrido y el servicio volvió a funcionar. Añade que la causa era desconocida si no está indicada. No añadas detalles técnicos que no consten en el relato.",
+    "takeaway": "Detection → confirmed facts → response → outcome."
+  },
+  "B1.05.CP": {
+    "objective": [
+      "I can tell a past story and describe a security incident.",
+      "ai can tel a past stóri an diskráib a sikiúriti ínsident",
+      "Narrar una experiencia e informar sobre un incidente ficticio."
+    ],
+    "visual": [
+      [
+        "Finished event → past simple",
+        "fínisht ivént — past símpl",
+        "Acontecimiento terminado → pasado simple"
+      ],
+      [
+        "Background → past continuous",
+        "bákgraund — past contíniuas",
+        "Contexto → pasado continuo"
+      ],
+      [
+        "First → then → finally",
+        "ferst — den — fáinali",
+        "Primero → luego → finalmente"
+      ]
+    ],
+    "pattern": "Ordena las acciones en una línea temporal. Elige past simple para acontecimientos terminados y past continuous para el contexto que estaba desarrollándose. Usa did/didn't con verbo base para preguntar o negar, y when/while para relacionar acciones. En un incidente, separa hechos confirmados y desconocidos.",
+    "pairs": [
+      [
+        "I went home after work.",
+        "ai uent hóum áfta uérk",
+        "Volví a casa después del trabajo."
+      ],
+      [
+        "I didn't see the message.",
+        "ai dídent sí de mésich",
+        "No vi el mensaje."
+      ],
+      [
+        "The team was reviewing the logs when an alert appeared.",
+        "de tím uoz riviúing de logs uen an alért apíad",
+        "El equipo revisaba los registros cuando apareció una alerta."
+      ]
+    ],
+    "examples": [
+      [
+        "Yesterday, I visited a friend.",
+        "yéstadéi, ai vízitid a frend",
+        "Ayer visité a una amiga."
+      ],
+      [
+        "We were talking when the phone rang.",
+        "ui uer tóking uen de fóun rang",
+        "Estábamos hablando cuando sonó el teléfono."
+      ],
+      [
+        "The system recorded a failed sign-in.",
+        "de sístem ricórdid a féild sáin in",
+        "El sistema registró un inicio de sesión fallido."
+      ],
+      [
+        "Did the analyst review the alert?",
+        "did di ánalist riviú di alért",
+        "¿Revisó la analista la alerta?"
+      ],
+      [
+        "Finally, the team documented its findings.",
+        "fáinali, de tím dókiuméntid its fáindings",
+        "Finalmente, el equipo documentó sus hallazgos."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I ___ my friend yesterday.",
+          "ai ... mai frend yéstadéi",
+          "Ayer visité a mi amiga."
+        ],
+        "options": [
+          [
+            "visit",
+            "vízit",
+            "visitar"
+          ],
+          [
+            "visited",
+            "vízitid",
+            "visité"
+          ],
+          [
+            "visits",
+            "vízits",
+            "visita"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Visited es el pasado regular."
+      },
+      {
+        "stem": [
+          "We ___ to the library last week.",
+          "ui ... tu de láibrari last uík",
+          "Fuimos a la biblioteca la semana pasada."
+        ],
+        "options": [
+          [
+            "went",
+            "uent",
+            "fuimos"
+          ],
+          [
+            "go",
+            "góu",
+            "ir"
+          ],
+          [
+            "gone",
+            "gon",
+            "ido"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Went es el pasado de go."
+      },
+      {
+        "stem": [
+          "The team didn't ___ the report.",
+          "de tím dídent ... de ripót",
+          "El equipo no terminó el informe."
+        ],
+        "options": [
+          [
+            "finished",
+            "fínisht",
+            "terminó"
+          ],
+          [
+            "finishes",
+            "fínishiz",
+            "termina"
+          ],
+          [
+            "finish",
+            "fínish",
+            "terminar"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Después de didn't, usa el verbo base."
+      },
+      {
+        "stem": [
+          "When did the alert ___?",
+          "uen did di alért ...",
+          "¿Cuándo apareció la alerta?"
+        ],
+        "options": [
+          [
+            "appeared",
+            "apíad",
+            "apareció"
+          ],
+          [
+            "appear",
+            "apía",
+            "aparecer"
+          ],
+          [
+            "appears",
+            "apías",
+            "aparece"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Did + sujeto + verbo base."
+      },
+      {
+        "stem": [
+          "We ___ when the phone rang.",
+          "ui ... uen de fóun rang",
+          "Estábamos estudiando cuando sonó el teléfono."
+        ],
+        "options": [
+          [
+            "were studying",
+            "uer stádiing",
+            "estábamos estudiando"
+          ],
+          [
+            "was studying",
+            "uoz stádiing",
+            "estaba estudiando"
+          ],
+          [
+            "study",
+            "stádi",
+            "estudiar"
+          ]
+        ],
+        "answer": 0,
+        "hint": "We requiere were + -ing."
+      },
+      {
+        "stem": [
+          "The analyst reviewed the alert. No incident was confirmed. What do we know?",
+          "di ánalist riviúd di alért. nóu ínsident uoz conférmd. uot du ui nóu",
+          "La analista revisó la alerta. No se confirmó ningún incidente. ¿Qué sabemos?"
+        ],
+        "options": [
+          [
+            "An attack was confirmed.",
+            "an aták uoz conférmd",
+            "Se confirmó un ataque."
+          ],
+          [
+            "The cause was identified.",
+            "de cóz uoz aidéntifaid",
+            "Se identificó la causa."
+          ],
+          [
+            "An alert was reviewed.",
+            "an alért uoz riviúd",
+            "Se revisó una alerta."
+          ]
+        ],
+        "answer": 2,
+        "hint": "Solo se afirma lo que consta en el relato."
+      }
+    ],
+    "production": "Primero narra en cinco frases una experiencia personal inventada o real, usando first, then, finally y when o while. Después describe en cuatro frases un caso ficticio: mientras se supervisaba el sistema apareció una alerta, se revisó, se confirmó un incidente y se documentó. Formula además una pregunta con did y una negativa con didn't. No presupongas la causa.",
+    "takeaway": "Set the scene → tell the events → explain the outcome."
   }
 };
