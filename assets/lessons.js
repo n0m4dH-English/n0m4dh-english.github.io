@@ -3275,5 +3275,1719 @@ window.NHE_LESSONS = {
     ],
     "production": "Habla durante un minuto: describe dos hábitos, una actividad en curso, cuándo estudias, una tarea digital y una propuesta de reunión. Puedes escribir primero cinco frases. Comprueba si has usado presente simple, continuo, un adverbio de frecuencia y una expresión temporal.",
     "takeaway": "My routine + what I'm doing now + my digital tasks."
+  },
+  "B1.03.G01": {
+    "objective": [
+      "I can describe what exists in a place.",
+      "ai can diskráib uot igzísts in a pléis",
+      "Describir qué hay en un lugar."
+    ],
+    "visual": [
+      [
+        "There is → one object",
+        "der iz — uan óbchekt",
+        "Hay → un objeto"
+      ],
+      [
+        "There are → several objects",
+        "der ar — sévral óbchekts",
+        "Hay → varios objetos"
+      ],
+      [
+        "Is there? / Are there?",
+        "iz der / ar der",
+        "¿Hay? (singular / plural)"
+      ]
+    ],
+    "pattern": "Usa there is con un sustantivo singular o no contable; there are con plurales. El negativo es there isn't / there aren't. Para preguntar, invierte be: Is there...? / Are there...?",
+    "pairs": [
+      [
+        "There is a desk.",
+        "der iz a desk",
+        "Hay un escritorio."
+      ],
+      [
+        "There are two chairs.",
+        "der ar tú chers",
+        "Hay dos sillas."
+      ],
+      [
+        "There isn't a window.",
+        "der ízant a uíndou",
+        "No hay ninguna ventana."
+      ]
+    ],
+    "examples": [
+      [
+        "There is a lamp on the desk.",
+        "der iz a lamp on de desk",
+        "Hay una lámpara en el escritorio."
+      ],
+      [
+        "There are three rooms.",
+        "der ar zrí rúms",
+        "Hay tres habitaciones."
+      ],
+      [
+        "Is there a bathroom?",
+        "iz der a bázrúm",
+        "¿Hay un baño?"
+      ],
+      [
+        "There aren't any chairs.",
+        "der arnt éni chers",
+        "No hay sillas."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "There ___ a book.",
+          "der ... a buk",
+          "Hay un libro."
+        ],
+        "options": [
+          [
+            "are",
+            "ar",
+            "hay"
+          ],
+          [
+            "is",
+            "iz",
+            "hay"
+          ],
+          [
+            "am",
+            "am",
+            "soy"
+          ]
+        ],
+        "answer": 1,
+        "hint": "A book es singular."
+      },
+      {
+        "stem": [
+          "There ___ two windows.",
+          "der ... tú uíndouz",
+          "Hay dos ventanas."
+        ],
+        "options": [
+          [
+            "is",
+            "iz",
+            "hay"
+          ],
+          [
+            "isn't",
+            "ízant",
+            "no hay"
+          ],
+          [
+            "are",
+            "ar",
+            "hay"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Two windows es plural."
+      },
+      {
+        "stem": [
+          "___ there a lift?",
+          "... der a lift",
+          "¿Hay un ascensor?"
+        ],
+        "options": [
+          [
+            "Is",
+            "iz",
+            "hay"
+          ],
+          [
+            "Are",
+            "ar",
+            "hay"
+          ],
+          [
+            "Am",
+            "am",
+            "soy"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Pregunta singular: Is there...?"
+      }
+    ],
+    "production": "Describe tres cosas que hay en tu habitación y una que no hay.",
+    "takeaway": "One → there is. Many → there are."
+  },
+  "B1.03.G02": {
+    "objective": [
+      "I can describe where objects are.",
+      "ai can diskráib uer óbchekts ar",
+      "Describir dónde están los objetos."
+    ],
+    "visual": [
+      [
+        "In → inside a box",
+        "in — insáid a boks",
+        "En → dentro de una caja"
+      ],
+      [
+        "On → on a surface",
+        "on — on a sérfis",
+        "Sobre → en una superficie"
+      ],
+      [
+        "Under → below an object",
+        "ánda — bilóu an óbchekt",
+        "Debajo de un objeto"
+      ],
+      [
+        "Next to ↔ between",
+        "nekst tu — bituín",
+        "Al lado de ↔ entre"
+      ]
+    ],
+    "pattern": "In expresa interior, on contacto con una superficie y under posición inferior. Next to significa al lado; between sitúa algo entre dos elementos. Behind indica detrás e in front of, delante.",
+    "pairs": [
+      [
+        "The book is in the box.",
+        "de buk iz in de boks",
+        "El libro está dentro de la caja."
+      ],
+      [
+        "The book is on the box.",
+        "de buk iz on de boks",
+        "El libro está encima de la caja."
+      ],
+      [
+        "The book is under the box.",
+        "de buk iz ánda de boks",
+        "El libro está debajo de la caja."
+      ]
+    ],
+    "examples": [
+      [
+        "The keys are on the table.",
+        "de kís ar on de téibl",
+        "Las llaves están sobre la mesa."
+      ],
+      [
+        "My bag is under the chair.",
+        "mai bag iz ánda de cher",
+        "Mi bolso está debajo de la silla."
+      ],
+      [
+        "The lamp is next to the window.",
+        "de lamp iz nekst tu de uíndou",
+        "La lámpara está al lado de la ventana."
+      ],
+      [
+        "The desk is between two shelves.",
+        "de desk iz bituín tú shelvz",
+        "El escritorio está entre dos estantes."
+      ],
+      [
+        "The garden is behind the house.",
+        "de gáden iz biháind de háus",
+        "El jardín está detrás de la casa."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "The phone is ___ the box. It is inside.",
+          "de fóun iz ... de boks. it iz insáid",
+          "El teléfono está dentro de la caja."
+        ],
+        "options": [
+          [
+            "on",
+            "on",
+            "sobre"
+          ],
+          [
+            "in",
+            "in",
+            "dentro de"
+          ],
+          [
+            "under",
+            "ánda",
+            "debajo de"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Inside indica interior."
+      },
+      {
+        "stem": [
+          "The chair is ___ the desk and the door.",
+          "de cher iz ... de desk an de dor",
+          "La silla está entre el escritorio y la puerta."
+        ],
+        "options": [
+          [
+            "behind",
+            "biháind",
+            "detrás de"
+          ],
+          [
+            "under",
+            "ánda",
+            "debajo de"
+          ],
+          [
+            "between",
+            "bituín",
+            "entre"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Between une dos referencias."
+      },
+      {
+        "stem": [
+          "The lamp is ___ the bed.",
+          "de lamp iz ... de bed",
+          "La lámpara está al lado de la cama."
+        ],
+        "options": [
+          [
+            "next to",
+            "nekst tu",
+            "al lado de"
+          ],
+          [
+            "in",
+            "in",
+            "dentro de"
+          ],
+          [
+            "under",
+            "ánda",
+            "debajo de"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Next to indica proximidad."
+      }
+    ],
+    "production": "Coloca tres objetos en posiciones diferentes y descríbelos con in, on, under o next to.",
+    "takeaway": "Object + be + preposition + reference."
+  },
+  "B1.03.G03": {
+    "objective": [
+      "I can describe movement from one place to another.",
+      "ai can diskráib múvment from uan pléis tu anáda",
+      "Describir desplazamientos de un lugar a otro."
+    ],
+    "visual": [
+      [
+        "Outside → into → inside",
+        "áutsáid — íntu — insáid",
+        "Fuera → hacia dentro → dentro"
+      ],
+      [
+        "Inside → out of → outside",
+        "insáid — áut ov — áutsáid",
+        "Dentro → hacia fuera → fuera"
+      ],
+      [
+        "From → to",
+        "from — tu",
+        "Desde → hacia"
+      ],
+      [
+        "Across ↔ along",
+        "acrós — alóng",
+        "De un lado al otro ↔ siguiendo una línea"
+      ]
+    ],
+    "pattern": "To indica destino; from indica origen. Into expresa entrada; out of indica salida. Across cruza una superficie o vía; along sigue su longitud.",
+    "pairs": [
+      [
+        "Walk into the room.",
+        "uók íntu de rúm",
+        "Entra andando en la habitación."
+      ],
+      [
+        "Walk out of the room.",
+        "uók áut ov de rúm",
+        "Sal andando de la habitación."
+      ],
+      [
+        "Walk across the street.",
+        "uók acrós de strít",
+        "Cruza la calle andando."
+      ]
+    ],
+    "examples": [
+      [
+        "I go from home to work.",
+        "ai góu from hóum tu uérk",
+        "Voy de casa al trabajo."
+      ],
+      [
+        "She walks into the shop.",
+        "shi uóks íntu de shop",
+        "Ella entra andando en la tienda."
+      ],
+      [
+        "We walk along the river.",
+        "uí uók alóng de ríva",
+        "Caminamos a lo largo del río."
+      ],
+      [
+        "They come out of the building.",
+        "dei cam áut ov de bílding",
+        "Salen del edificio."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "She walks ___ the room. Now she is inside.",
+          "shi uóks ... de rúm. náu shi iz insáid",
+          "Ella entra en la habitación."
+        ],
+        "options": [
+          [
+            "out of",
+            "áut ov",
+            "fuera de"
+          ],
+          [
+            "into",
+            "íntu",
+            "hacia dentro"
+          ],
+          [
+            "from",
+            "from",
+            "desde"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Into expresa entrada."
+      },
+      {
+        "stem": [
+          "We travel ___ Madrid to Valencia.",
+          "uí trável ... madríd tu valénsia",
+          "Viajamos de Madrid a Valencia."
+        ],
+        "options": [
+          [
+            "from",
+            "from",
+            "desde"
+          ],
+          [
+            "across",
+            "acrós",
+            "a través de"
+          ],
+          [
+            "into",
+            "íntu",
+            "hacia dentro"
+          ]
+        ],
+        "answer": 0,
+        "hint": "From indica origen."
+      },
+      {
+        "stem": [
+          "Walk ___ the river path.",
+          "uók ... de ríva paz",
+          "Camina a lo largo del sendero del río."
+        ],
+        "options": [
+          [
+            "out of",
+            "áut ov",
+            "fuera de"
+          ],
+          [
+            "into",
+            "íntu",
+            "hacia dentro"
+          ],
+          [
+            "along",
+            "alóng",
+            "a lo largo de"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Along indica seguir un camino."
+      }
+    ],
+    "production": "Imagina un trayecto corto de casa a una tienda. Describe origen, destino y dos movimientos.",
+    "takeaway": "From → movement → to."
+  },
+  "B1.03.G04": {
+    "objective": [
+      "I can give simple directions.",
+      "ai can giv símpl dirékshons",
+      "Dar indicaciones sencillas para llegar a un lugar."
+    ],
+    "visual": [
+      [
+        "↑ Go straight ahead",
+        "góu stréit ahéd",
+        "Sigue todo recto"
+      ],
+      [
+        "← Turn left",
+        "tern left",
+        "Gira a la izquierda"
+      ],
+      [
+        "→ Turn right",
+        "tern ráit",
+        "Gira a la derecha"
+      ]
+    ],
+    "pattern": "Para dar indicaciones, usa el imperativo (verbo base sin sujeto). Añade referencias como at the corner o past the shop. Encadena pasos con first, then y finally.",
+    "pairs": [
+      [
+        "Go straight ahead.",
+        "góu stréit ahéd",
+        "Sigue todo recto."
+      ],
+      [
+        "Turn left at the corner.",
+        "tern left at de kóna",
+        "Gira a la izquierda en la esquina."
+      ],
+      [
+        "Cross the road.",
+        "crós de róud",
+        "Cruza la calle."
+      ]
+    ],
+    "examples": [
+      [
+        "Go straight ahead for two minutes.",
+        "góu stréit ahéd fo tú mínits",
+        "Sigue recto durante dos minutos."
+      ],
+      [
+        "Turn right at the traffic lights.",
+        "tern ráit at de tráfik láits",
+        "Gira a la derecha en el semáforo."
+      ],
+      [
+        "Go past the supermarket.",
+        "góu past de súpamaakit",
+        "Pasa de largo el supermercado."
+      ],
+      [
+        "The library is on your left.",
+        "de láibrari iz on ior left",
+        "La biblioteca está a tu izquierda."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Turn ___. ←",
+          "tern ...",
+          "Gira a la izquierda."
+        ],
+        "options": [
+          [
+            "right",
+            "ráit",
+            "derecha"
+          ],
+          [
+            "left",
+            "left",
+            "izquierda"
+          ],
+          [
+            "straight",
+            "stréit",
+            "recto"
+          ]
+        ],
+        "answer": 1,
+        "hint": "La flecha apunta hacia la izquierda."
+      },
+      {
+        "stem": [
+          "___ straight ahead.",
+          "... stréit ahéd",
+          "Sigue todo recto."
+        ],
+        "options": [
+          [
+            "Goes",
+            "góuz",
+            "va"
+          ],
+          [
+            "Going",
+            "góuing",
+            "yendo"
+          ],
+          [
+            "Go",
+            "góu",
+            "ve"
+          ]
+        ],
+        "answer": 2,
+        "hint": "El imperativo utiliza el verbo base."
+      },
+      {
+        "stem": [
+          "Go ___ the post office, then turn right.",
+          "góu ... de póust ófis, den tern ráit",
+          "Pasa de largo la oficina de correos y gira a la derecha."
+        ],
+        "options": [
+          [
+            "past",
+            "past",
+            "más allá de"
+          ],
+          [
+            "inside",
+            "insáid",
+            "dentro de"
+          ],
+          [
+            "under",
+            "ánda",
+            "debajo de"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Go past significa pasar de largo."
+      }
+    ],
+    "production": "Dibuja un cruce y una tienda. Da tres indicaciones para llegar desde el cruce hasta la tienda.",
+    "takeaway": "Go → turn → cross → destination."
+  },
+  "B1.03.G05": {
+    "objective": [
+      "I can point to objects near and far away.",
+      "ai can póint tu óbchekts nía an far auéi",
+      "Señalar objetos próximos y lejanos."
+    ],
+    "visual": [
+      [
+        "Near + one → this",
+        "nía plas uan — dis",
+        "Cerca + uno → este/a"
+      ],
+      [
+        "Far + one → that",
+        "far plas uan — dat",
+        "Lejos + uno → aquel/la"
+      ],
+      [
+        "Near + many → these",
+        "nía plas méni — dís",
+        "Cerca + varios → estos/as"
+      ],
+      [
+        "Far + many → those",
+        "far plas méni — dóuz",
+        "Lejos + varios → aquellos/as"
+      ]
+    ],
+    "pattern": "This y these señalan algo cercano; that y those, algo más lejano. This y that son singulares; these y those, plurales. Pueden acompañar un nombre o funcionar solos.",
+    "pairs": [
+      [
+        "This book → these books",
+        "dis buk — dís buks",
+        "Este libro → estos libros"
+      ],
+      [
+        "That chair → those chairs",
+        "dat cher — dóuz chers",
+        "Aquella silla → aquellas sillas"
+      ],
+      [
+        "This is mine. Those are yours.",
+        "dis iz máin. dóuz ar iórs",
+        "Esto es mío. Aquellos son tuyos."
+      ]
+    ],
+    "examples": [
+      [
+        "This is my desk.",
+        "dis iz mai desk",
+        "Este es mi escritorio."
+      ],
+      [
+        "That building is old.",
+        "dat bílding iz óuld",
+        "Aquel edificio es antiguo."
+      ],
+      [
+        "These keys are mine.",
+        "dís kís ar máin",
+        "Estas llaves son mías."
+      ],
+      [
+        "Those houses are beautiful.",
+        "dóuz háusiz ar biútiful",
+        "Aquellas casas son bonitas."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "___ is my phone. I'm holding it.",
+          "... iz mai fóun. aim hóulding it",
+          "Este es mi teléfono. Lo tengo en la mano."
+        ],
+        "options": [
+          [
+            "Those",
+            "dóuz",
+            "aquellos"
+          ],
+          [
+            "This",
+            "dis",
+            "este"
+          ],
+          [
+            "These",
+            "dís",
+            "estos"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Un objeto cercano: this."
+      },
+      {
+        "stem": [
+          "Look at ___ buildings over there.",
+          "luk at ... bíldings óuva der",
+          "Mira aquellos edificios de allí."
+        ],
+        "options": [
+          [
+            "that",
+            "dat",
+            "aquel"
+          ],
+          [
+            "this",
+            "dis",
+            "este"
+          ],
+          [
+            "those",
+            "dóuz",
+            "aquellos"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Varios objetos lejanos: those."
+      },
+      {
+        "stem": [
+          "___ books here are new.",
+          "... buks hía ar niú",
+          "Estos libros de aquí son nuevos."
+        ],
+        "options": [
+          [
+            "These",
+            "dís",
+            "estos"
+          ],
+          [
+            "That",
+            "dat",
+            "aquel"
+          ],
+          [
+            "This",
+            "dis",
+            "este"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Plural cercano: these."
+      }
+    ],
+    "production": "Señala dos objetos cercanos y dos alejados. Utiliza this, that, these y those en cuatro frases.",
+    "takeaway": "Near → this / these. Far → that / those."
+  },
+  "B1.03.G06": {
+    "objective": [
+      "I can describe a place clearly.",
+      "ai can diskráib a pléis clíali",
+      "Describir un lugar con claridad."
+    ],
+    "visual": [
+      [
+        "Place → size",
+        "pléis — sáiz",
+        "Lugar → tamaño"
+      ],
+      [
+        "Things → position",
+        "zings — pozíshon",
+        "Cosas → posición"
+      ],
+      [
+        "Atmosphere → adjectives",
+        "átmosfia — ádchektivs",
+        "Ambiente → adjetivos"
+      ]
+    ],
+    "pattern": "Empieza con el lugar y una característica general. Usa there is / there are para lo que contiene y preposiciones para situar objetos. Los adjetivos suelen ir antes del sustantivo o después de be.",
+    "pairs": [
+      [
+        "A quiet room",
+        "a kuáiet rúm",
+        "Una habitación tranquila"
+      ],
+      [
+        "The room is bright.",
+        "de rúm iz bráit",
+        "La habitación es luminosa."
+      ],
+      [
+        "There is a large window.",
+        "der iz a larch uíndou",
+        "Hay una ventana grande."
+      ]
+    ],
+    "examples": [
+      [
+        "My study is small and quiet.",
+        "mai stádi iz smól an kuáiet",
+        "Mi despacho es pequeño y tranquilo."
+      ],
+      [
+        "There is a comfortable chair.",
+        "der iz a cámftabl cher",
+        "Hay una silla cómoda."
+      ],
+      [
+        "The bookshelves are next to the door.",
+        "de búkshelvz ar nekst tu de dor",
+        "Las estanterías están al lado de la puerta."
+      ],
+      [
+        "The room is bright and tidy.",
+        "de rúm iz bráit an táidi",
+        "La habitación es luminosa y ordenada."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "It is a ___ room. There is very little noise.",
+          "it iz a ... rúm. der iz véri lítl nóiz",
+          "Es una habitación tranquila. Hay muy poco ruido."
+        ],
+        "options": [
+          [
+            "noisy",
+            "nóizi",
+            "ruidosa"
+          ],
+          [
+            "quiet",
+            "kuáiet",
+            "tranquila"
+          ],
+          [
+            "dark",
+            "dark",
+            "oscura"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Little noise equivale a quiet."
+      },
+      {
+        "stem": [
+          "There ___ two large windows.",
+          "der ... tú larch uíndouz",
+          "Hay dos ventanas grandes."
+        ],
+        "options": [
+          [
+            "is",
+            "iz",
+            "hay"
+          ],
+          [
+            "am",
+            "am",
+            "soy"
+          ],
+          [
+            "are",
+            "ar",
+            "hay"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Two windows es plural."
+      },
+      {
+        "stem": [
+          "The desk is ___ the wall.",
+          "de desk iz ... de uól",
+          "El escritorio está junto a la pared."
+        ],
+        "options": [
+          [
+            "next to",
+            "nekst tu",
+            "junto a"
+          ],
+          [
+            "across",
+            "acrós",
+            "a través de"
+          ],
+          [
+            "out of",
+            "áut ov",
+            "fuera de"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Next to expresa proximidad."
+      }
+    ],
+    "production": "Describe tu espacio ideal de estudio en cuatro frases: tamaño, ambiente, dos objetos y sus posiciones.",
+    "takeaway": "Place → description → objects → location."
+  },
+  "B1.03.G07": {
+    "objective": [
+      "I can ask for directions politely.",
+      "ai can ask fo dirékshons poláitli",
+      "Pedir indicaciones de forma educada."
+    ],
+    "visual": [
+      [
+        "Start → Excuse me.",
+        "start — ekskiús mi",
+        "Inicio → Disculpe."
+      ],
+      [
+        "Ask → Where is...?",
+        "ask — uer iz",
+        "Pregunta → ¿Dónde está...?"
+      ],
+      [
+        "Clarify → Is it far?",
+        "clárifai — iz it far",
+        "Aclarar → ¿Está lejos?"
+      ],
+      [
+        "Close → Thank you.",
+        "clóuz — zank iú",
+        "Cierre → Gracias."
+      ]
+    ],
+    "pattern": "Para pedir orientación, comienza con Excuse me. Where is...? pregunta dónde está un lugar; How do I get to...? pregunta cómo llegar. Could you tell me where...? es más cortés. En la pregunta indirecta, el orden es sujeto + verbo.",
+    "pairs": [
+      [
+        "Where is the station?",
+        "uer iz de stéishon",
+        "¿Dónde está la estación?"
+      ],
+      [
+        "How do I get to the station?",
+        "háu du ai get tu de stéishon",
+        "¿Cómo llego a la estación?"
+      ],
+      [
+        "Could you tell me where the station is?",
+        "kud iú tel mi uer de stéishon iz",
+        "¿Podría decirme dónde está la estación?"
+      ]
+    ],
+    "examples": [
+      [
+        "Excuse me, where is the nearest bus stop?",
+        "ekskiús mi, uer iz de níarest bas stop",
+        "Disculpe, ¿dónde está la parada de autobús más cercana?"
+      ],
+      [
+        "Is it far from here?",
+        "iz it far from hía",
+        "¿Está lejos de aquí?"
+      ],
+      [
+        "Can I walk there?",
+        "can ai uók der",
+        "¿Puedo ir andando?"
+      ],
+      [
+        "Thank you for your help.",
+        "zank iú fo ior help",
+        "Gracias por su ayuda."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Excuse me, ___ is the library?",
+          "ekskiús mi, ... iz de láibrari",
+          "Disculpe, ¿dónde está la biblioteca?"
+        ],
+        "options": [
+          [
+            "When",
+            "uen",
+            "cuándo"
+          ],
+          [
+            "Where",
+            "uer",
+            "dónde"
+          ],
+          [
+            "Who",
+            "hú",
+            "quién"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Where pregunta por un lugar."
+      },
+      {
+        "stem": [
+          "How do I ___ to the station?",
+          "háu du ai ... tu de stéishon",
+          "¿Cómo llego a la estación?"
+        ],
+        "options": [
+          [
+            "getting",
+            "géting",
+            "llegando"
+          ],
+          [
+            "gets",
+            "gets",
+            "llega"
+          ],
+          [
+            "get",
+            "get",
+            "llegar"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Después de do va el verbo base."
+      },
+      {
+        "stem": [
+          "Could you tell me where the shop ___?",
+          "kud iú tel mi uer de shop ...",
+          "¿Podría decirme dónde está la tienda?"
+        ],
+        "options": [
+          [
+            "is",
+            "iz",
+            "está"
+          ],
+          [
+            "are",
+            "ar",
+            "están"
+          ],
+          [
+            "am",
+            "am",
+            "estoy"
+          ]
+        ],
+        "answer": 0,
+        "hint": "La pregunta indirecta conserva el orden the shop is."
+      }
+    ],
+    "production": "Simula que estás en una ciudad nueva. Pide cómo llegar a una estación, pregunta si está lejos y da las gracias.",
+    "takeaway": "Excuse me → question → clarification → thanks."
+  },
+  "B1.03.C01": {
+    "objective": [
+      "I can name common network devices.",
+      "ai can néim cómon nétuérk diváisis",
+      "Identificar dispositivos habituales de red en inglés."
+    ],
+    "visual": [
+      [
+        "Router → connects networks",
+        "rúta — conékts nétuérks",
+        "Router → conecta redes"
+      ],
+      [
+        "Switch → connects local devices",
+        "suích — conékts lóucal diváisis",
+        "Conmutador → conecta dispositivos locales"
+      ],
+      [
+        "Access point → wireless access",
+        "ákses póint — uáialas ákses",
+        "Punto de acceso → acceso inalámbrico"
+      ]
+    ],
+    "pattern": "Un router conecta redes distintas; un switch conecta dispositivos en una red local; un access point conecta dispositivos inalámbricos a una red. Un equipo doméstico puede combinar estas funciones. Utiliza connects para explicar la función de cada dispositivo.",
+    "pairs": [
+      [
+        "A router connects networks.",
+        "a rúta conékts nétuérks",
+        "Un router conecta redes."
+      ],
+      [
+        "A switch connects devices.",
+        "a suích conékts diváisis",
+        "Un switch conecta dispositivos."
+      ],
+      [
+        "An access point provides Wi-Fi access.",
+        "an ákses póint prováids uái fái ákses",
+        "Un punto de acceso proporciona acceso wifi."
+      ]
+    ],
+    "examples": [
+      [
+        "There is a router in the office.",
+        "der iz a rúta in di ófis",
+        "Hay un router en la oficina."
+      ],
+      [
+        "The switch connects several computers.",
+        "de suích conékts sévral compiútas",
+        "El switch conecta varios ordenadores."
+      ],
+      [
+        "The access point is on the wall.",
+        "di ákses póint iz on de uól",
+        "El punto de acceso está en la pared."
+      ],
+      [
+        "These devices are part of the network.",
+        "dís diváisis ar part ov de nétuérk",
+        "Estos dispositivos forman parte de la red."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "A ___ connects different networks.",
+          "a ... conékts dífrent nétuérks",
+          "Un router conecta redes distintas."
+        ],
+        "options": [
+          [
+            "switch",
+            "suích",
+            "conmutador"
+          ],
+          [
+            "router",
+            "rúta",
+            "router"
+          ],
+          [
+            "keyboard",
+            "kíbód",
+            "teclado"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Router conecta redes distintas."
+      },
+      {
+        "stem": [
+          "An ___ provides wireless access.",
+          "an ... prováids uáialas ákses",
+          "Un punto de acceso proporciona acceso inalámbrico."
+        ],
+        "options": [
+          [
+            "printer",
+            "prínta",
+            "impresora"
+          ],
+          [
+            "monitor",
+            "mónita",
+            "monitor"
+          ],
+          [
+            "access point",
+            "ákses póint",
+            "punto de acceso"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Access point proporciona acceso inalámbrico."
+      },
+      {
+        "stem": [
+          "The switch ___ several devices.",
+          "de suích ... sévral diváisis",
+          "El switch conecta varios dispositivos."
+        ],
+        "options": [
+          [
+            "connects",
+            "conékts",
+            "conecta"
+          ],
+          [
+            "connect",
+            "conékt",
+            "conectar"
+          ],
+          [
+            "connecting",
+            "conékting",
+            "conectando"
+          ]
+        ],
+        "answer": 0,
+        "hint": "The switch es singular: connects."
+      }
+    ],
+    "production": "Explica en voz alta qué hacen un router, un switch y un punto de acceso en una red ficticia.",
+    "takeaway": "Router → networks. Switch → devices. Access point → Wi-Fi."
+  },
+  "B1.03.C02": {
+    "objective": [
+      "I can describe a local network in English.",
+      "ai can diskráib a lóucal nétuérk in ínglish",
+      "Describir una red local en inglés."
+    ],
+    "visual": [
+      [
+        "LAN → local area network",
+        "lan — lóucal éaria nétuérk",
+        "LAN → red de área local"
+      ],
+      [
+        "Wired → cable",
+        "uáiad — kéibl",
+        "Cableada → cable"
+      ],
+      [
+        "Wireless → radio signals",
+        "uáialas — réidiou sígnals",
+        "Inalámbrica → señales de radio"
+      ]
+    ],
+    "pattern": "Una LAN conecta dispositivos en un entorno limitado, como una vivienda u oficina. Puede usar conexiones cableadas o inalámbricas. Connected to indica conexión; on the same network significa en la misma red. Una LAN puede funcionar sin conexión a Internet.",
+    "pairs": [
+      [
+        "The laptop is connected to the network.",
+        "de láptop iz conéktid tu de nétuérk",
+        "El portátil está conectado a la red."
+      ],
+      [
+        "The printer is on the same network.",
+        "de prínta iz on de séim nétuérk",
+        "La impresora está en la misma red."
+      ],
+      [
+        "This is a wired connection.",
+        "dis iz a uáiad conékshon",
+        "Esta es una conexión cableada."
+      ]
+    ],
+    "examples": [
+      [
+        "There are three devices on the local network.",
+        "der ar zrí diváisis on de lóucal nétuérk",
+        "Hay tres dispositivos en la red local."
+      ],
+      [
+        "My laptop uses Wi-Fi.",
+        "mai láptop iúziz uái fái",
+        "Mi portátil usa wifi."
+      ],
+      [
+        "The desktop uses a cable.",
+        "de désktop iúziz a kéibl",
+        "El ordenador de sobremesa utiliza un cable."
+      ],
+      [
+        "The devices can communicate locally.",
+        "de diváisis can comiúniqueit lóucali",
+        "Los dispositivos pueden comunicarse localmente."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "A LAN is a local ___ network.",
+          "a lan iz a lóucal ... nétuérk",
+          "Una LAN es una red de área local."
+        ],
+        "options": [
+          [
+            "access",
+            "ákses",
+            "acceso"
+          ],
+          [
+            "area",
+            "éaria",
+            "área"
+          ],
+          [
+            "audio",
+            "ódio",
+            "audio"
+          ]
+        ],
+        "answer": 1,
+        "hint": "LAN significa local area network."
+      },
+      {
+        "stem": [
+          "A ___ connection uses a cable.",
+          "a ... conékshon iúziz a kéibl",
+          "Una conexión cableada usa un cable."
+        ],
+        "options": [
+          [
+            "wireless",
+            "uáialas",
+            "inalámbrica"
+          ],
+          [
+            "remote",
+            "rimóut",
+            "remota"
+          ],
+          [
+            "wired",
+            "uáiad",
+            "cableada"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Wired indica conexión física por cable."
+      },
+      {
+        "stem": [
+          "The printer is ___ the network.",
+          "de prínta iz ... de nétuérk",
+          "La impresora está en la red."
+        ],
+        "options": [
+          [
+            "on",
+            "on",
+            "en"
+          ],
+          [
+            "under",
+            "ánda",
+            "debajo de"
+          ],
+          [
+            "across",
+            "acrós",
+            "a través de"
+          ]
+        ],
+        "answer": 0,
+        "hint": "On the network es la expresión habitual."
+      }
+    ],
+    "production": "Describe con tres frases una LAN ficticia de estudio: qué dispositivos contiene y si usan cable o wifi.",
+    "takeaway": "Local network → devices → wired / wireless."
+  },
+  "B1.03.C03": {
+    "objective": [
+      "I can explain a simple network diagram.",
+      "ai can ekspléin a símpl nétuérk dáiagram",
+      "Explicar un diagrama sencillo de red."
+    ],
+    "visual": [
+      [
+        "Laptop ↔ Wi-Fi router",
+        "láptop — uái fái rúta",
+        "Portátil ↔ router wifi"
+      ],
+      [
+        "Desktop ↔ switch",
+        "désktop — suích",
+        "Ordenador de sobremesa ↔ switch"
+      ],
+      [
+        "Switch ↔ router",
+        "suích — rúta",
+        "Switch ↔ router"
+      ]
+    ],
+    "pattern": "Un diagrama conceptual representa dispositivos mediante nodos y sus conexiones mediante líneas. Lee el esquema como relaciones, no como una ruta física exacta. Connected to describe conexión; between expresa posición relativa en el dibujo; a link represents a connection indica lo que significa una línea.",
+    "pairs": [
+      [
+        "Laptop ↔ router",
+        "láptop — rúta",
+        "Portátil ↔ router"
+      ],
+      [
+        "The switch is connected to the router.",
+        "de suích iz conéktid tu de rúta",
+        "El switch está conectado al router."
+      ],
+      [
+        "A line represents a connection.",
+        "a láin réprizents a conékshon",
+        "Una línea representa una conexión."
+      ]
+    ],
+    "examples": [
+      [
+        "There are four devices in the diagram.",
+        "der ar fó diváisis in de dáiagram",
+        "Hay cuatro dispositivos en el diagrama."
+      ],
+      [
+        "The desktop is connected to the switch.",
+        "de désktop iz conéktid tu de suích",
+        "El ordenador está conectado al switch."
+      ],
+      [
+        "The laptop connects to the router via Wi-Fi.",
+        "de láptop conékts tu de rúta vái-a uái fái",
+        "El portátil se conecta al router mediante wifi."
+      ],
+      [
+        "The diagram shows the relationships between devices.",
+        "de dáiagram shóuz de riléishonships bituín diváisis",
+        "El diagrama muestra las relaciones entre dispositivos."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "A line in a network diagram represents a ___.",
+          "a láin in a nétuérk dáiagram réprizents a ...",
+          "Una línea en un diagrama representa una conexión."
+        ],
+        "options": [
+          [
+            "connection",
+            "conékshon",
+            "conexión"
+          ],
+          [
+            "password",
+            "pásuéd",
+            "contraseña"
+          ],
+          [
+            "folder",
+            "fóulda",
+            "carpeta"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Una línea puede representar una conexión."
+      },
+      {
+        "stem": [
+          "The desktop is connected ___ the switch.",
+          "de désktop iz conéktid ... de suích",
+          "El ordenador está conectado al switch."
+        ],
+        "options": [
+          [
+            "under",
+            "ánda",
+            "debajo de"
+          ],
+          [
+            "to",
+            "tu",
+            "a"
+          ],
+          [
+            "from",
+            "from",
+            "desde"
+          ]
+        ],
+        "answer": 1,
+        "hint": "La expresión es connected to."
+      },
+      {
+        "stem": [
+          "There ___ four devices in the diagram.",
+          "der ... fó diváisis in de dáiagram",
+          "Hay cuatro dispositivos en el diagrama."
+        ],
+        "options": [
+          [
+            "is",
+            "iz",
+            "hay"
+          ],
+          [
+            "am",
+            "am",
+            "soy"
+          ],
+          [
+            "are",
+            "ar",
+            "hay"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Four devices es plural."
+      }
+    ],
+    "production": "Dibuja un esquema ficticio con un portátil, un ordenador de sobremesa, un router y un switch. Describe tres relaciones del dibujo sin utilizar direcciones ni datos de una red real.",
+    "takeaway": "Nodes → links → describe relationships."
+  },
+  "B1.03.CP": {
+    "objective": [
+      "I can describe a place and a simple network diagram.",
+      "ai can diskráib a pléis an a símpl nétuérk dáiagram",
+      "Describir un espacio físico y un diagrama sencillo de red."
+    ],
+    "visual": [
+      [
+        "Place → objects → position",
+        "pléis — óbchekts — pozíshon",
+        "Lugar → objetos → posición"
+      ],
+      [
+        "Start → movement → destination",
+        "start — múvment — destinéishon",
+        "Inicio → movimiento → destino"
+      ],
+      [
+        "Devices → connections → network",
+        "diváisis — conékshons — nétuérk",
+        "Dispositivos → conexiones → red"
+      ]
+    ],
+    "pattern": "Integra there is / there are, preposiciones de lugar y movimiento, demostrativos, indicaciones y vocabulario de red. Describe primero lo que existe, luego dónde está y finalmente cómo se relacionan los elementos.",
+    "pairs": [
+      [
+        "There is a desk next to the window.",
+        "der iz a desk nekst tu de uíndou",
+        "Hay un escritorio al lado de la ventana."
+      ],
+      [
+        "Turn right at the corner.",
+        "tern ráit at de kóna",
+        "Gira a la derecha en la esquina."
+      ],
+      [
+        "The laptop is connected to the router.",
+        "de láptop iz conéktid tu de rúta",
+        "El portátil está conectado al router."
+      ]
+    ],
+    "examples": [
+      [
+        "There are two chairs in the study.",
+        "der ar tú chers in de stádi",
+        "Hay dos sillas en el despacho."
+      ],
+      [
+        "These books are on the shelf.",
+        "dís buks ar on de shelf",
+        "Estos libros están en el estante."
+      ],
+      [
+        "Walk along the corridor and turn left.",
+        "uók alóng de córidor an tern left",
+        "Camina por el pasillo y gira a la izquierda."
+      ],
+      [
+        "Could you tell me where the library is?",
+        "kud iú tel mi uer de láibrari iz",
+        "¿Podría decirme dónde está la biblioteca?"
+      ],
+      [
+        "The diagram shows a local network.",
+        "de dáiagram shóuz a lóucal nétuérk",
+        "El diagrama muestra una red local."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "There ___ two computers.",
+          "der ... tú compiútas",
+          "Hay dos ordenadores."
+        ],
+        "options": [
+          [
+            "is",
+            "iz",
+            "hay"
+          ],
+          [
+            "are",
+            "ar",
+            "hay"
+          ],
+          [
+            "am",
+            "am",
+            "soy"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Two computers es plural."
+      },
+      {
+        "stem": [
+          "The bag is ___ the chair.",
+          "de bag iz ... de cher",
+          "El bolso está debajo de la silla."
+        ],
+        "options": [
+          [
+            "in",
+            "in",
+            "dentro de"
+          ],
+          [
+            "on",
+            "on",
+            "encima de"
+          ],
+          [
+            "under",
+            "ánda",
+            "debajo de"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Under indica posición inferior."
+      },
+      {
+        "stem": [
+          "Walk ___ the room. Now you are inside.",
+          "uók ... de rúm. náu iú ar insáid",
+          "Entra andando en la habitación."
+        ],
+        "options": [
+          [
+            "into",
+            "íntu",
+            "hacia dentro"
+          ],
+          [
+            "out of",
+            "áut ov",
+            "fuera de"
+          ],
+          [
+            "along",
+            "alóng",
+            "a lo largo de"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Into expresa entrada."
+      },
+      {
+        "stem": [
+          "___ books here are mine.",
+          "... buks hía ar máin",
+          "Estos libros de aquí son míos."
+        ],
+        "options": [
+          [
+            "That",
+            "dat",
+            "aquel"
+          ],
+          [
+            "These",
+            "dís",
+            "estos"
+          ],
+          [
+            "Those",
+            "dóuz",
+            "aquellos"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Plural cercano: these."
+      },
+      {
+        "stem": [
+          "Could you tell me where the station ___?",
+          "kud iú tel mi uer de stéishon ...",
+          "¿Podría decirme dónde está la estación?"
+        ],
+        "options": [
+          [
+            "are",
+            "ar",
+            "están"
+          ],
+          [
+            "am",
+            "am",
+            "estoy"
+          ],
+          [
+            "is",
+            "iz",
+            "está"
+          ]
+        ],
+        "answer": 2,
+        "hint": "En pregunta indirecta: the station is."
+      },
+      {
+        "stem": [
+          "A ___ connects different networks.",
+          "a ... conékts dífrent nétuérks",
+          "Un router conecta redes distintas."
+        ],
+        "options": [
+          [
+            "router",
+            "rúta",
+            "router"
+          ],
+          [
+            "keyboard",
+            "kíbód",
+            "teclado"
+          ],
+          [
+            "screen",
+            "skrín",
+            "pantalla"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Router conecta redes."
+      }
+    ],
+    "production": "Dibuja un espacio de estudio y una red local ficticia. Describe ambos durante un minuto: qué hay, dónde está, cómo llegar hasta el escritorio y cómo se relacionan los dispositivos. Comprueba si has usado there is / there are, dos preposiciones, un demostrativo y connected to.",
+    "takeaway": "Describe → locate → connect."
   }
 };
