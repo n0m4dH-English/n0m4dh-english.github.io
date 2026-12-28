@@ -25,3 +25,7 @@ El progreso se guarda localmente si el navegador lo permite. El audio depende de
 
 ## Apoyo bilingüe
 `assets/glossary.js` contiene traducciones y pronunciaciones figuradas aproximadas para hispanohablantes; la pronunciación real se refuerza mediante audio. Estas ayudas se muestran únicamente en material de estudio y ejemplos, no en títulos, subtítulos ni navegación. Como excepción, el objetivo de cada microunidad incluye la pronunciación figurada de su frase en inglés, sin duplicar la explicación en castellano.
+
+### Complementary vocabulary modules
+
+Idioms & Fixed Expressions and Phrasal Verbs each start with 9 illustrated expressions in 3 short groups (everyday, work and cybersecurity). Includes approximate Spanish pronunciation, British English browser audio, examples, grammar/register notes, recall mode and independent local progress (`nhe-expression-progress-v1`). The B1 curriculum and its 120-unit denominator are unchanged.
