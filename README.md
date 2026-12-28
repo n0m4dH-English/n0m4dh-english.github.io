@@ -22,4 +22,4 @@ Abrir `index.html` o publicar la raíz de la rama `main` mediante GitHub Pages. 
 El progreso se guarda localmente si el navegador lo permite. El audio depende de las voces de síntesis disponibles; no hay grabación ni evaluación automática de voz.
 
 ## Apoyo bilingüe
-`assets/glossary.js` contiene traducciones y pronunciaciones figuradas aproximadas para hispanohablantes; la pronunciación real se refuerza mediante audio.
+`assets/glossary.js` contiene traducciones y pronunciaciones figuradas aproximadas para hispanohablantes; la pronunciación real se refuerza mediante audio. Estas ayudas se muestran únicamente en material de estudio y ejemplos, no en títulos, subtítulos ni navegación.
