@@ -20,3 +20,6 @@ Abrir `index.html` o publicar la raíz de la rama `main` mediante GitHub Pages. 
 #0D1321 · #1D2D44 · #3E5C76 · #748CAB · #F0EBD8.
 
 El progreso se guarda localmente si el navegador lo permite. El audio depende de las voces de síntesis disponibles; no hay grabación ni evaluación automática de voz.
+
+## Apoyo bilingüe
+`assets/glossary.js` contiene traducciones y pronunciaciones figuradas aproximadas para hispanohablantes; la pronunciación real se refuerza mediante audio.
