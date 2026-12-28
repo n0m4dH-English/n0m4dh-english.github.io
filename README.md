@@ -13,6 +13,7 @@ n0m4dH English · General & Cybersecurity English.
 - Module 04 — Objects & Quantities: 10 microunidades y checkpoint disponibles.
 - Module 04: contenido validado por la usuaria.
 - Module 05 — Past Events: 10 microunidades y checkpoint disponibles.
+- Module 05: contenido validado por la usuaria.
 - Módulos 06–12: pendientes de desarrollo.
 - B1+, B2, B2+ y C1: planificados.
 
@@ -24,6 +25,7 @@ Abrir `index.html` o publicar la raíz de la rama `main` mediante GitHub Pages. 
 - `assets/lessons.js`: contenidos de los módulos 01–05 y sus checkpoints (G01 se conserva como piloto original).
 - `assets/style.css`: paleta y diseño adaptable.
 - `favicon.png`: emblema NHE aprobado.
+- `assets/social-card.jpg`: portada social de 1200 × 630 px, con emblema y paleta NHE; metadatos Open Graph y Twitter Card en `index.html`.
 
 ## Paleta
 #0D1321 · #1D2D44 · #3E5C76 · #748CAB · #F0EBD8.
