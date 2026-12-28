@@ -3,6 +3,7 @@
 n0m4dH English · General & Cybersecurity English.
 
 ## Estado
+- Plantilla didáctica y web inicial: validadas por la usuaria.
 - B1: 12 módulos, 120 microunidades planificadas (84 generales y 36 técnicas).
 - Piloto disponible: B1.01.G01 — Personal pronouns.
 - Checkpoints y demás unidades: pendientes de desarrollo.
@@ -22,4 +23,4 @@ Abrir `index.html` o publicar la raíz de la rama `main` mediante GitHub Pages. 
 El progreso se guarda localmente si el navegador lo permite. El audio depende de las voces de síntesis disponibles; no hay grabación ni evaluación automática de voz.
 
 ## Apoyo bilingüe
-`assets/glossary.js` contiene traducciones y pronunciaciones figuradas aproximadas para hispanohablantes; la pronunciación real se refuerza mediante audio. Estas ayudas se muestran únicamente en material de estudio y ejemplos, no en títulos, subtítulos ni navegación.
+`assets/glossary.js` contiene traducciones y pronunciaciones figuradas aproximadas para hispanohablantes; la pronunciación real se refuerza mediante audio. Estas ayudas se muestran únicamente en material de estudio y ejemplos, no en títulos, subtítulos ni navegación. Como excepción, el objetivo de cada microunidad incluye la pronunciación figurada de su frase en inglés, sin duplicar la explicación en castellano.
