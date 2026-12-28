@@ -1,0 +1,22 @@
+# NHE — Curso de Inglés B1 to C1
+
+n0m4dH English · General & Cybersecurity English.
+
+## Estado
+- B1: 12 módulos, 120 microunidades planificadas (84 generales y 36 técnicas).
+- Piloto disponible: B1.01.G01 — Personal pronouns.
+- Checkpoints y demás unidades: pendientes de desarrollo.
+- B1+, B2, B2+ y C1: planificados.
+
+## Sitio estático
+Abrir `index.html` o publicar la raíz de la rama `main` mediante GitHub Pages. No requiere dependencias ni compilación.
+
+- `assets/curriculum.js`: índice curricular.
+- `assets/app.js`: navegación, ejercicio piloto, progreso local y síntesis de voz.
+- `assets/style.css`: paleta y diseño adaptable.
+- `favicon.svg`: marca tipográfica provisional.
+
+## Paleta
+#0D1321 · #1D2D44 · #3E5C76 · #748CAB · #F0EBD8.
+
+El progreso se guarda localmente si el navegador lo permite. El audio depende de las voces de síntesis disponibles; no hay grabación ni evaluación automática de voz.
