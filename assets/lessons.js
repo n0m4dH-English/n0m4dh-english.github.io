@@ -8367,5 +8367,1694 @@ window.NHE_LESSONS = {
     ],
     "production": "Primero narra en cinco frases una experiencia personal inventada o real, usando first, then, finally y when o while. Después describe en cuatro frases un caso ficticio: mientras se supervisaba el sistema apareció una alerta, se revisó, se confirmó un incidente y se documentó. Formula además una pregunta con did y una negativa con didn't. No presupongas la causa.",
     "takeaway": "Set the scene → tell the events → explain the outcome."
+  },
+  "B1.06.G01": {
+    "objective": [
+      "I can connect past actions with the present.",
+      "ai can conékt past ákshons uiz de présent",
+      "Construir el present perfect y distinguirlo del pasado simple."
+    ],
+    "visual": [
+      [
+        "Past → I lost my keys yesterday.",
+        "past — ai lost mai kís yéstadéi",
+        "Pasado → ayer perdí mis llaves."
+      ],
+      [
+        "Present result → I have lost my keys.",
+        "présent risált — ai hav lost mai kís",
+        "Resultado presente → he perdido mis llaves."
+      ],
+      [
+        "Have / has + past participle",
+        "hav / haz — past partísipol",
+        "Have / has + participio pasado"
+      ]
+    ],
+    "pattern": "El present perfect conecta el pasado con el presente: una experiencia, un resultado actual o una situación que continúa. Se forma con have (I/you/we/they) o has (he/she/it) + participio pasado. En conversación se usan I've, you've, she's (she has ante participio), we've y they've. Usa past simple si sitúas un hecho en un momento terminado, como yesterday o last year. No traduzcas automáticamente todos los pasados del español con present perfect.",
+    "pairs": [
+      [
+        "I have finished.",
+        "ai hav fínisht",
+        "He terminado."
+      ],
+      [
+        "She has finished.",
+        "shi haz fínisht",
+        "Ella ha terminado."
+      ],
+      [
+        "We have not finished.",
+        "ui hav not fínisht",
+        "No hemos terminado."
+      ]
+    ],
+    "examples": [
+      [
+        "I've lost my keys. I can't open the door.",
+        "aiv lost mai kís. ai cant óupen de dó",
+        "He perdido mis llaves. No puedo abrir la puerta."
+      ],
+      [
+        "She's visited London several times.",
+        "shís vízitid lándon sévral táims",
+        "Ha visitado Londres varias veces."
+      ],
+      [
+        "We haven't finished our work.",
+        "ui hávent fínisht aua uérk",
+        "No hemos terminado nuestro trabajo."
+      ],
+      [
+        "I visited London last year.",
+        "ai vízitid lándon last yía",
+        "Visité Londres el año pasado."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "She ___ finished her work.",
+          "shi ... fínisht he uérk",
+          "Ha terminado su trabajo."
+        ],
+        "options": [
+          [
+            "have",
+            "hav",
+            "auxiliar have"
+          ],
+          [
+            "has",
+            "haz",
+            "auxiliar has"
+          ],
+          [
+            "did",
+            "did",
+            "auxiliar de pasado"
+          ]
+        ],
+        "answer": 1,
+        "hint": "She requiere has + participio."
+      },
+      {
+        "stem": [
+          "I ___ my keys yesterday.",
+          "ai ... mai kís yéstadéi",
+          "Ayer perdí mis llaves."
+        ],
+        "options": [
+          [
+            "lost",
+            "lost",
+            "perdí"
+          ],
+          [
+            "have lost",
+            "hav lost",
+            "he perdido"
+          ],
+          [
+            "has lost",
+            "haz lost",
+            "ha perdido"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Yesterday indica un tiempo terminado: lost."
+      },
+      {
+        "stem": [
+          "We haven't ___ the work.",
+          "ui hávent ... de uérk",
+          "No hemos terminado el trabajo."
+        ],
+        "options": [
+          [
+            "finish",
+            "fínish",
+            "terminar"
+          ],
+          [
+            "finishes",
+            "fínishiz",
+            "termina"
+          ],
+          [
+            "finished",
+            "fínisht",
+            "terminado"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Have not + participio pasado."
+      }
+    ],
+    "production": "Piensa en una acción que has terminado y cuyo resultado es importante ahora. Formula una frase con I've y otra con haven't. Después indica cuándo ocurrió una acción diferente usando past simple.",
+    "takeaway": "Past action → present relevance."
+  },
+  "B1.06.G02": {
+    "objective": [
+      "I can recognise and use past participles.",
+      "ai can récognaiz an iúz past partísipols",
+      "Reconocer el participio de verbos regulares e irregulares."
+    ],
+    "visual": [
+      [
+        "Work → worked → worked",
+        "uérk — uérkt — uérkt",
+        "Trabajar → trabajó → trabajado"
+      ],
+      [
+        "See → saw → seen",
+        "sí — só — sín",
+        "Ver → vio → visto"
+      ],
+      [
+        "Write → wrote → written",
+        "ráit — róut — ríten",
+        "Escribir → escribió → escrito"
+      ]
+    ],
+    "pattern": "El participio pasado es la forma que sigue a have/has en el present perfect. En los verbos regulares coincide con el pasado simple; en muchos irregulares cambia. Aprende las tres formas juntas: base, pasado y participio. Algunas coinciden (buy/bought/bought), otras son distintas (go/went/gone). Been es el participio de be y se usa también en have been to para hablar de visitas ya realizadas.",
+    "pairs": [
+      [
+        "Do → did → done",
+        "du — did — dan",
+        "Hacer → hizo → hecho"
+      ],
+      [
+        "Take → took → taken",
+        "téik — tuk — téiken",
+        "Tomar → tomó → tomado"
+      ],
+      [
+        "Be → was/were → been",
+        "bí — uoz / uer — bín",
+        "Ser / estar → fue / estuvo → sido / estado"
+      ]
+    ],
+    "examples": [
+      [
+        "I've written three emails.",
+        "aiv ríten zrí ímeils",
+        "He escrito tres correos."
+      ],
+      [
+        "She's done her homework.",
+        "shís dan he hóumuérk",
+        "Ha hecho sus deberes."
+      ],
+      [
+        "They've taken a photo.",
+        "deiv téiken a fóutou",
+        "Han hecho una foto."
+      ],
+      [
+        "We've been to Scotland.",
+        "uív bín tu scótland",
+        "Hemos estado en Escocia."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "She has ___ a message.",
+          "shi haz ... a mésich",
+          "Ha escrito un mensaje."
+        ],
+        "options": [
+          [
+            "write",
+            "ráit",
+            "escribir"
+          ],
+          [
+            "wrote",
+            "róut",
+            "escribió"
+          ],
+          [
+            "written",
+            "ríten",
+            "escrito"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Has requiere written, no wrote."
+      },
+      {
+        "stem": [
+          "I've ___ the film.",
+          "aiv ... de film",
+          "He visto la película."
+        ],
+        "options": [
+          [
+            "saw",
+            "só",
+            "vi"
+          ],
+          [
+            "seen",
+            "sín",
+            "visto"
+          ],
+          [
+            "see",
+            "sí",
+            "ver"
+          ]
+        ],
+        "answer": 1,
+        "hint": "See → saw → seen."
+      },
+      {
+        "stem": [
+          "They have ___ their work.",
+          "dei hav ... der uérk",
+          "Han hecho su trabajo."
+        ],
+        "options": [
+          [
+            "done",
+            "dan",
+            "hecho"
+          ],
+          [
+            "did",
+            "did",
+            "hicieron"
+          ],
+          [
+            "do",
+            "du",
+            "hacer"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Do → did → done."
+      }
+    ],
+    "production": "Crea una pequeña tabla personal con cinco verbos y sus tres formas. Después construye tres frases en present perfect sin mirar la columna del participio.",
+    "takeaway": "Base → past → participle."
+  },
+  "B1.06.G03": {
+    "objective": [
+      "I can talk about experiences with ever and never.",
+      "ai can tók abáut ikspíriensiz uiz éva an néva",
+      "Preguntar y responder sobre experiencias con ever y never."
+    ],
+    "visual": [
+      [
+        "Have you ever…?",
+        "hav iú éva",
+        "¿Alguna vez has…?"
+      ],
+      [
+        "I have never…",
+        "ai hav néva",
+        "Nunca he…"
+      ],
+      [
+        "Yes, I have. / No, I haven't.",
+        "yes, ai hav / nóu, ai hávent",
+        "Sí. / No."
+      ]
+    ],
+    "pattern": "Ever se usa habitualmente en preguntas sobre experiencias de vida; never indica que algo no ha ocurrido hasta ahora. Ambos se colocan normalmente entre have/has y el participio. Never ya expresa la negación: I have never tried, no I haven't never tried. Si luego preguntas por la fecha concreta, usa past simple.",
+    "pairs": [
+      [
+        "Have you ever flown in a plane?",
+        "hav iú éva flóun in a pléin",
+        "¿Has viajado alguna vez en avión?"
+      ],
+      [
+        "I've never tried sushi.",
+        "aiv néva tráid súshi",
+        "Nunca he probado el sushi."
+      ],
+      [
+        "When did you go?",
+        "uen did iú góu",
+        "¿Cuándo fuiste?"
+      ]
+    ],
+    "examples": [
+      [
+        "Have you ever been to Manchester?",
+        "hav iú éva bín tu mánchesta",
+        "¿Has estado alguna vez en Mánchester?"
+      ],
+      [
+        "Yes, I have. I went there last year.",
+        "yes, ai hav. ai uent der last yía",
+        "Sí. Fui allí el año pasado."
+      ],
+      [
+        "I've never ridden a horse.",
+        "aiv néva ríden a hós",
+        "Nunca he montado a caballo."
+      ],
+      [
+        "Has she ever worked abroad?",
+        "haz shi éva uérkt abróod",
+        "¿Ha trabajado alguna vez en el extranjero?"
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Have you ___ been to Wales?",
+          "hav iú ... bín tu uéils",
+          "¿Has estado alguna vez en Gales?"
+        ],
+        "options": [
+          [
+            "ever",
+            "éva",
+            "alguna vez"
+          ],
+          [
+            "yesterday",
+            "yéstadéi",
+            "ayer"
+          ],
+          [
+            "last",
+            "last",
+            "último"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Ever pregunta por experiencias hasta ahora."
+      },
+      {
+        "stem": [
+          "I've ___ tried skiing.",
+          "aiv ... tráid skíing",
+          "Nunca he probado a esquiar."
+        ],
+        "options": [
+          [
+            "ever",
+            "éva",
+            "alguna vez"
+          ],
+          [
+            "not never",
+            "not néva",
+            "doble negación incorrecta"
+          ],
+          [
+            "never",
+            "néva",
+            "nunca"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Never ya expresa negación."
+      },
+      {
+        "stem": [
+          "Have you ever visited Edinburgh? Yes, I ___.",
+          "hav iú éva vízitid édinbra? yes, ai ...",
+          "¿Has visitado Edimburgo alguna vez? Sí."
+        ],
+        "options": [
+          [
+            "did",
+            "did",
+            "auxiliar pasado"
+          ],
+          [
+            "have",
+            "hav",
+            "auxiliar have"
+          ],
+          [
+            "am",
+            "am",
+            "soy"
+          ]
+        ],
+        "answer": 1,
+        "hint": "La respuesta breve repite have."
+      }
+    ],
+    "production": "Formula tres preguntas sobre experiencias personales. Respóndelas con Yes, I have o No, I haven't y añade una frase con never. Si una respuesta es afirmativa, indica cuándo con past simple.",
+    "takeaway": "Ever? → experience. Never → no experience."
+  },
+  "B1.06.G04": {
+    "objective": [
+      "I can describe whether something has happened recently or is still pending.",
+      "ai can diskráib uéda sámzing haz hápend rísentli or iz stil pénding",
+      "Usar just, already y yet para indicar el estado de una acción."
+    ],
+    "visual": [
+      [
+        "Just → a moment ago",
+        "chast — a móument agóu",
+        "Acabar de → hace un momento"
+      ],
+      [
+        "Already → completed",
+        "olrédi — complítid",
+        "Ya → completado"
+      ],
+      [
+        "Yet → pending / question",
+        "yet — pénding / cuéschon",
+        "Todavía / ya → pendiente / pregunta"
+      ]
+    ],
+    "pattern": "Just indica una acción muy reciente; already enfatiza que algo ya ha ocurrido. Normalmente van entre have/has y el participio. Yet suele ir al final de preguntas y negativas: Have you finished yet? / I haven't finished yet. Esta combinación con present perfect es especialmente habitual en inglés británico.",
+    "pairs": [
+      [
+        "I've just arrived.",
+        "aiv chast arráivd",
+        "Acabo de llegar."
+      ],
+      [
+        "I've already eaten.",
+        "aiv olrédi íten",
+        "Ya he comido."
+      ],
+      [
+        "I haven't eaten yet.",
+        "ai hávent íten yet",
+        "Todavía no he comido."
+      ]
+    ],
+    "examples": [
+      [
+        "She's just sent the message.",
+        "shís chast sent de mésich",
+        "Acaba de enviar el mensaje."
+      ],
+      [
+        "We've already booked the tickets.",
+        "uív olrédi bukt de tíkits",
+        "Ya hemos reservado las entradas."
+      ],
+      [
+        "Have you finished yet?",
+        "hav iú fínisht yet",
+        "¿Has terminado ya?"
+      ],
+      [
+        "They haven't arrived yet.",
+        "dei hávent arráivd yet",
+        "Todavía no han llegado."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I've ___ arrived — only a minute ago.",
+          "aiv ... arráivd — óunli a mínit agóu",
+          "Acabo de llegar, hace solo un minuto."
+        ],
+        "options": [
+          [
+            "yet",
+            "yet",
+            "todavía"
+          ],
+          [
+            "never",
+            "néva",
+            "nunca"
+          ],
+          [
+            "just",
+            "chast",
+            "acabar de"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Just enfatiza que acaba de suceder."
+      },
+      {
+        "stem": [
+          "She hasn't finished ___.",
+          "shi házent fínisht ...",
+          "Todavía no ha terminado."
+        ],
+        "options": [
+          [
+            "yet",
+            "yet",
+            "todavía"
+          ],
+          [
+            "already",
+            "olrédi",
+            "ya"
+          ],
+          [
+            "just",
+            "chast",
+            "acabar de"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Yet suele ir al final de una negativa."
+      },
+      {
+        "stem": [
+          "We've ___ paid, so we don't need to pay again.",
+          "uív ... péid, sóu ui dóunt nid tu péi agén",
+          "Ya hemos pagado, así que no tenemos que volver a pagar."
+        ],
+        "options": [
+          [
+            "never",
+            "néva",
+            "nunca"
+          ],
+          [
+            "already",
+            "olrédi",
+            "ya"
+          ],
+          [
+            "yet",
+            "yet",
+            "todavía"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Already señala que el pago ya se hizo."
+      }
+    ],
+    "production": "Imagina que preparas una salida. Clasifica tres tareas: una que acabas de hacer, otra que ya has hecho y otra que aún no has hecho. Dilo con just, already y yet.",
+    "takeaway": "Just → recent. Already → done. Yet → pending."
+  },
+  "B1.06.G05": {
+    "objective": [
+      "I can say how long a situation has lasted.",
+      "ai can séi háu long a situéishon haz lástid",
+      "Expresar duración y punto de inicio con for y since."
+    ],
+    "visual": [
+      [
+        "For two years → duration",
+        "fo tú yías — diuréishon",
+        "Durante dos años → duración"
+      ],
+      [
+        "Since 2020 → starting point",
+        "sins tuénti tuénti — stárting póint",
+        "Desde 2020 → punto de inicio"
+      ],
+      [
+        "Past → ongoing → now",
+        "past — óngóuing — náu",
+        "Pasado → continúa → ahora"
+      ]
+    ],
+    "pattern": "For expresa cuánto tiempo dura una situación (for three days). Since indica cuándo empezó (since Monday). Con present perfect, ambas expresiones pueden describir situaciones que comenzaron en el pasado y siguen vigentes. How long...? pregunta por la duración. Con verbos de estado, como know o have, el present perfect simple es habitual. For también puede aparecer con otros tiempos si la situación ya terminó.",
+    "pairs": [
+      [
+        "For six months",
+        "fo siks manzs",
+        "Durante seis meses"
+      ],
+      [
+        "Since last Monday",
+        "sins last mándei",
+        "Desde el lunes pasado"
+      ],
+      [
+        "How long have you lived here?",
+        "háu long hav iú livd hía",
+        "¿Cuánto tiempo llevas viviendo aquí?"
+      ]
+    ],
+    "examples": [
+      [
+        "I've lived here for ten years.",
+        "aiv livd hía fo ten yías",
+        "Llevo diez años viviendo aquí."
+      ],
+      [
+        "She's known her friend since 2019.",
+        "shís nóun he frend sins tuénti náintín",
+        "Conoce a su amiga desde 2019."
+      ],
+      [
+        "We've had this laptop for three years.",
+        "uív had dis láptop fo zrí yías",
+        "Tenemos este portátil desde hace tres años."
+      ],
+      [
+        "I haven't seen her since Tuesday.",
+        "ai hávent sín he sins tiúsdei",
+        "No la he visto desde el martes."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I've lived here ___ five years.",
+          "aiv livd hía ... fáiv yías",
+          "Llevo cinco años viviendo aquí."
+        ],
+        "options": [
+          [
+            "since",
+            "sins",
+            "desde"
+          ],
+          [
+            "for",
+            "fo",
+            "durante"
+          ],
+          [
+            "ago",
+            "agóu",
+            "hace"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Five years es duración: for."
+      },
+      {
+        "stem": [
+          "She's worked here ___ January.",
+          "shís uérkt hía ... yániuri",
+          "Trabaja aquí desde enero."
+        ],
+        "options": [
+          [
+            "for",
+            "fo",
+            "durante"
+          ],
+          [
+            "ago",
+            "agóu",
+            "hace"
+          ],
+          [
+            "since",
+            "sins",
+            "desde"
+          ]
+        ],
+        "answer": 2,
+        "hint": "January es un punto de inicio."
+      },
+      {
+        "stem": [
+          "How long have you ___ her?",
+          "háu long hav iú ... he",
+          "¿Cuánto tiempo hace que la conoces?"
+        ],
+        "options": [
+          [
+            "known",
+            "nóun",
+            "conocido"
+          ],
+          [
+            "know",
+            "nóu",
+            "conocer"
+          ],
+          [
+            "knew",
+            "niú",
+            "conoció"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Know → knew → known."
+      }
+    ],
+    "production": "Dibuja dos líneas temporales: una comienza en enero y otra dura seis meses. Describe dos situaciones que continúan hasta hoy usando since y for.",
+    "takeaway": "For → duration. Since → starting point."
+  },
+  "B1.06.G06": {
+    "objective": [
+      "I can describe my achievements and skills.",
+      "ai can diskráib mai achívments an skils",
+      "Explicar logros y competencias adquiridas."
+    ],
+    "visual": [
+      [
+        "Learn → learned / learnt",
+        "lern — lernd / lernt",
+        "Aprender → aprendido"
+      ],
+      [
+        "Complete → completed",
+        "complít — complítid",
+        "Completar → completado"
+      ],
+      [
+        "Achieve → achieved",
+        "achív — achívd",
+        "Lograr → logrado"
+      ]
+    ],
+    "pattern": "Para presentar logros sin indicar una fecha terminada, usa present perfect: I've completed a course. Si quieres aportar el momento concreto, continúa con past simple: I completed it last year. Puedes explicar qué sabes hacer ahora con can + verbo base. En inglés británico learned y learnt son posibles participios de learn. Asegúrate de describir resultados reales, sin exagerar competencias.",
+    "pairs": [
+      [
+        "I've completed a course.",
+        "aiv complítid a cós",
+        "He completado un curso."
+      ],
+      [
+        "I've learnt a new skill.",
+        "aiv lernt a niú skil",
+        "He aprendido una nueva habilidad."
+      ],
+      [
+        "I can explain my work.",
+        "ai can ekspléin mai uérk",
+        "Puedo explicar mi trabajo."
+      ]
+    ],
+    "examples": [
+      [
+        "I've improved my English.",
+        "aiv imprúvd mai ínglish",
+        "He mejorado mi inglés."
+      ],
+      [
+        "I've completed several projects.",
+        "aiv complítid sévral próyekts",
+        "He completado varios proyectos."
+      ],
+      [
+        "I learnt Python last year.",
+        "ai lernt páizon last yía",
+        "Aprendí Python el año pasado."
+      ],
+      [
+        "I can now write simple programs.",
+        "ai can náu ráit símpl próugramz",
+        "Ahora puedo escribir programas sencillos."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I've ___ a training course.",
+          "aiv ... a tréining cós",
+          "He completado un curso de formación."
+        ],
+        "options": [
+          [
+            "complete",
+            "complít",
+            "completar"
+          ],
+          [
+            "completed",
+            "complítid",
+            "completado"
+          ],
+          [
+            "completes",
+            "complíts",
+            "completa"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Have + participio: completed."
+      },
+      {
+        "stem": [
+          "I ___ the course last month.",
+          "ai ... de cós last manz",
+          "Terminé el curso el mes pasado."
+        ],
+        "options": [
+          [
+            "finished",
+            "fínisht",
+            "terminé"
+          ],
+          [
+            "have finished",
+            "hav fínisht",
+            "he terminado"
+          ],
+          [
+            "has finished",
+            "haz fínisht",
+            "ha terminado"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Last month sitúa el hecho en un periodo terminado."
+      },
+      {
+        "stem": [
+          "I can ___ my work in English now.",
+          "ai can ... mai uérk in ínglish náu",
+          "Ahora puedo explicar mi trabajo en inglés."
+        ],
+        "options": [
+          [
+            "explained",
+            "ekspléind",
+            "expliqué"
+          ],
+          [
+            "explaining",
+            "ekspléining",
+            "explicando"
+          ],
+          [
+            "explain",
+            "ekspléin",
+            "explicar"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Can va seguido del verbo base."
+      }
+    ],
+    "production": "Elige tres logros reales de tu aprendizaje. Escribe dos con I've y uno con past simple indicando cuándo. Añade una competencia que puedas demostrar usando I can.",
+    "takeaway": "Achievement → evidence → current ability."
+  },
+  "B1.06.G07": {
+    "objective": [
+      "I can ask about someone's experiences and achievements.",
+      "ai can ask abáut sámuans ikspíriensiz an achívments",
+      "Formular preguntas y mantener una conversación sobre experiencias."
+    ],
+    "visual": [
+      [
+        "Experience → Have you ever…?",
+        "ikspíriens — hav iú éva",
+        "Experiencia → ¿Alguna vez has…?"
+      ],
+      [
+        "Details → When did you…?",
+        "díteils — uen did iú",
+        "Detalles → ¿Cuándo…?"
+      ],
+      [
+        "Duration → How long have you…?",
+        "diuréishon — háu long hav iú",
+        "Duración → ¿Cuánto tiempo llevas…?"
+      ]
+    ],
+    "pattern": "Las preguntas en present perfect se forman con Have/Has + sujeto + participio. Puedes añadir ever para preguntar por experiencias y how long para preguntar por situaciones que continúan. Una vez confirmada una experiencia, pasa a past simple para preguntar por detalles de un momento terminado. Escucha la respuesta y formula una pregunta relacionada.",
+    "pairs": [
+      [
+        "Have you completed the course?",
+        "hav iú complítid de cós",
+        "¿Has completado el curso?"
+      ],
+      [
+        "What did you learn?",
+        "uot did iú lern",
+        "¿Qué aprendiste?"
+      ],
+      [
+        "How long have you worked here?",
+        "háu long hav iú uérkt hía",
+        "¿Cuánto tiempo llevas trabajando aquí?"
+      ]
+    ],
+    "examples": [
+      [
+        "Have you ever worked in IT?",
+        "hav iú éva uérkt in ai tí",
+        "¿Has trabajado alguna vez en informática?"
+      ],
+      [
+        "Yes, I have. I worked in IT last year.",
+        "yes, ai hav. ai uérkt in ai tí last yía",
+        "Sí. Trabajé en informática el año pasado."
+      ],
+      [
+        "What projects have you completed?",
+        "uot próyekts hav iú complítid",
+        "¿Qué proyectos has completado?"
+      ],
+      [
+        "How did you learn that skill?",
+        "háu did iú lern dat skil",
+        "¿Cómo aprendiste esa habilidad?"
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Have you ever ___ a project?",
+          "hav iú éva ... a próyekt",
+          "¿Has completado alguna vez un proyecto?"
+        ],
+        "options": [
+          [
+            "complete",
+            "complít",
+            "completar"
+          ],
+          [
+            "completing",
+            "complíting",
+            "completando"
+          ],
+          [
+            "completed",
+            "complítid",
+            "completado"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Have + participio."
+      },
+      {
+        "stem": [
+          "When did you ___ the course?",
+          "uen did iú ... de cós",
+          "¿Cuándo terminaste el curso?"
+        ],
+        "options": [
+          [
+            "finished",
+            "fínisht",
+            "terminaste"
+          ],
+          [
+            "finish",
+            "fínish",
+            "terminar"
+          ],
+          [
+            "finishes",
+            "fínishiz",
+            "termina"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Did + forma base: finish."
+      },
+      {
+        "stem": [
+          "How ___ have you lived here?",
+          "háu ... hav iú livd hía",
+          "¿Cuánto tiempo llevas viviendo aquí?"
+        ],
+        "options": [
+          [
+            "long",
+            "long",
+            "cuánto tiempo"
+          ],
+          [
+            "many",
+            "méni",
+            "cuántos"
+          ],
+          [
+            "much",
+            "mach",
+            "cuánto"
+          ]
+        ],
+        "answer": 0,
+        "hint": "How long pregunta por duración."
+      }
+    ],
+    "production": "Simula una breve conversación con una compañera: pregunta si ha estudiado una materia, cuándo empezó un proyecto y cuánto tiempo lleva aprendiendo. Responde a esas mismas preguntas sobre ti.",
+    "takeaway": "Experience → follow-up → details."
+  },
+  "B1.06.C01": {
+    "objective": [
+      "I can talk about software updates and versions.",
+      "ai can tók abáut sóftuer ápdeits an vérshons",
+      "Describir versiones y actualizaciones de software."
+    ],
+    "visual": [
+      [
+        "Version → installed release",
+        "vérshon — instóld rilís",
+        "Versión → edición instalada"
+      ],
+      [
+        "Update → newer release available",
+        "ápdeit — niúa rilís avéilabol",
+        "Actualización → edición más reciente disponible"
+      ],
+      [
+        "Up to date → current",
+        "ap tu déit — cárrent",
+        "Al día → actualizado"
+      ]
+    ],
+    "pattern": "Version identifica una edición del software; update es una actualización o la acción de actualizar. A patch es una modificación que suele corregir errores o problemas de seguridad. Up to date significa que se está al día según la información disponible, no que sea totalmente seguro. Usa present perfect para comunicar una actualización que afecta al estado actual. No es lo mismo decir que una actualización está disponible que decir que se ha instalado.",
+    "pairs": [
+      [
+        "An update is available.",
+        "an ápdeit iz avéilabol",
+        "Hay una actualización disponible."
+      ],
+      [
+        "We've installed the update.",
+        "uív instóld di ápdeit",
+        "Hemos instalado la actualización."
+      ],
+      [
+        "The software is up to date.",
+        "de sóftuer iz ap tu déit",
+        "El software está actualizado."
+      ]
+    ],
+    "examples": [
+      [
+        "The vendor has released a new version.",
+        "de vénda haz rilíst a niú vérshon",
+        "El proveedor ha publicado una nueva versión."
+      ],
+      [
+        "We've already installed the security patch.",
+        "uív olrédi instóld de sikiúriti pach",
+        "Ya hemos instalado el parche de seguridad."
+      ],
+      [
+        "The update hasn't finished yet.",
+        "di ápdeit házent fínisht yet",
+        "La actualización todavía no ha terminado."
+      ],
+      [
+        "We updated the application yesterday.",
+        "ui apdéitid di aplikéishon yéstadéi",
+        "Ayer actualizamos la aplicación."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "The vendor has ___ a new version.",
+          "de vénda haz ... a niú vérshon",
+          "El proveedor ha publicado una nueva versión."
+        ],
+        "options": [
+          [
+            "released",
+            "rilíst",
+            "publicado"
+          ],
+          [
+            "release",
+            "rilís",
+            "publicar"
+          ],
+          [
+            "releases",
+            "rilísiz",
+            "publica"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Has + participio: released."
+      },
+      {
+        "stem": [
+          "We haven't installed the update ___.",
+          "ui hávent instóld di ápdeit ...",
+          "Todavía no hemos instalado la actualización."
+        ],
+        "options": [
+          [
+            "just",
+            "chast",
+            "acabar de"
+          ],
+          [
+            "already",
+            "olrédi",
+            "ya"
+          ],
+          [
+            "yet",
+            "yet",
+            "todavía"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Yet expresa una tarea pendiente en negativa."
+      },
+      {
+        "stem": [
+          "The update is available. Has it necessarily been installed?",
+          "di ápdeit iz avéilabol. haz it nésesrili bín instóld",
+          "La actualización está disponible. ¿Se ha instalado necesariamente?"
+        ],
+        "options": [
+          [
+            "Yes, it has definitely been installed.",
+            "yes, it haz définitli bín instóld",
+            "Sí, se ha instalado con certeza."
+          ],
+          [
+            "No, it hasn't necessarily been installed.",
+            "nóu, it házent nésesrili bín instóld",
+            "No, no se ha instalado necesariamente."
+          ],
+          [
+            "Yes, the software is definitely secure.",
+            "yes, de sóftuer iz définitli sikiúa",
+            "Sí, el software es seguro con certeza."
+          ]
+        ],
+        "answer": 1,
+        "hint": "Available no implica que se haya instalado."
+      }
+    ],
+    "production": "Imagina que hay dos actualizaciones disponibles: una se ha instalado y la otra queda pendiente. Comunica el estado de cada una en inglés y añade una frase sobre una actualización realizada ayer.",
+    "takeaway": "Available → installed → verified status."
+  },
+  "B1.06.C02": {
+    "objective": [
+      "I can describe the current state of a system.",
+      "ai can diskráib de cárrent stéit ov a sístem",
+      "Comunicar el estado actual y sus cambios."
+    ],
+    "visual": [
+      [
+        "Online → service available",
+        "onláin — sérvis avéilabol",
+        "En línea → servicio disponible"
+      ],
+      [
+        "Offline → not connected or unavailable",
+        "ofláin — not conéktid or anavéilabol",
+        "Fuera de línea → no conectado o no disponible"
+      ],
+      [
+        "Recovered → service restored",
+        "ricávad — sérvis ristód",
+        "Recuperado → servicio restablecido"
+      ]
+    ],
+    "pattern": "System status indica la situación de un sistema: operational (operativo), unavailable (no disponible), degraded (con rendimiento o capacidad reducidos). Usa is/are para el estado actual, present perfect para cambios recientes o situaciones que siguen vigentes. Uptime es el tiempo de funcionamiento o disponibilidad según cómo se mida. Un sistema operativo o disponible no es necesariamente seguro.",
+    "pairs": [
+      [
+        "The service is operational.",
+        "de sérvis iz operéishonal",
+        "El servicio está operativo."
+      ],
+      [
+        "The service has gone offline.",
+        "de sérvis haz gon ofláin",
+        "El servicio ha quedado fuera de línea."
+      ],
+      [
+        "The service has recovered.",
+        "de sérvis haz ricávad",
+        "El servicio se ha recuperado."
+      ]
+    ],
+    "examples": [
+      [
+        "The system has been online since Monday.",
+        "de sístem haz bín onláin sins mándei",
+        "El sistema está en línea desde el lunes."
+      ],
+      [
+        "The service has been unavailable for ten minutes.",
+        "de sérvis haz bín anavéilabol fo ten mínits",
+        "El servicio lleva diez minutos sin estar disponible."
+      ],
+      [
+        "The team has restored the service.",
+        "de tím haz ristód de sérvis",
+        "El equipo ha restablecido el servicio."
+      ],
+      [
+        "The current status is operational.",
+        "de cárrent stéitas iz operéishonal",
+        "El estado actual es operativo."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "The service has been offline ___ ten minutes.",
+          "de sérvis haz bín ofláin ... ten mínits",
+          "El servicio lleva diez minutos fuera de línea."
+        ],
+        "options": [
+          [
+            "since",
+            "sins",
+            "desde"
+          ],
+          [
+            "ago",
+            "agóu",
+            "hace"
+          ],
+          [
+            "for",
+            "fo",
+            "durante"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Ten minutes es una duración."
+      },
+      {
+        "stem": [
+          "The team has ___ the service.",
+          "de tím haz ... de sérvis",
+          "El equipo ha restablecido el servicio."
+        ],
+        "options": [
+          [
+            "restored",
+            "ristód",
+            "restablecido"
+          ],
+          [
+            "restore",
+            "ristó",
+            "restablecer"
+          ],
+          [
+            "restores",
+            "ristós",
+            "restablece"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Has + restored."
+      },
+      {
+        "stem": [
+          "The service is operational. This means it is ___.",
+          "de sérvis iz operéishonal. dis míns it iz ...",
+          "El servicio está operativo. Esto significa que está funcionando."
+        ],
+        "options": [
+          [
+            "certainly secure",
+            "sértanli sikiúa",
+            "seguro con certeza"
+          ],
+          [
+            "working",
+            "uérking",
+            "funcionando"
+          ],
+          [
+            "unavailable",
+            "anavéilabol",
+            "no disponible"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Operational significa que está funcionando, no que sea invulnerable."
+      }
+    ],
+    "production": "Imagina un servicio de laboratorio ficticio que estuvo fuera de línea durante diez minutos y se ha recuperado. Expresa su estado actual, su estado anterior y el cambio en tres frases.",
+    "takeaway": "Current state → change → duration."
+  },
+  "B1.06.C03": {
+    "objective": [
+      "I can give an update on technical tasks.",
+      "ai can guiv an ápdeit on téknical tasks",
+      "Comunicar el avance de tareas técnicas."
+    ],
+    "visual": [
+      [
+        "To do → not started",
+        "tu dú — not stártid",
+        "Por hacer → no iniciada"
+      ],
+      [
+        "In progress → started, not finished",
+        "in próugres — stártid, not fínisht",
+        "En curso → iniciada, no terminada"
+      ],
+      [
+        "Done → completed",
+        "dan — complítid",
+        "Hecha → completada"
+      ]
+    ],
+    "pattern": "Task status describe el estado de una tarea, por ejemplo, not started, in progress, completed o blocked. Usa present perfect para indicar lo que se ha hecho hasta ahora y haven't/hasn't + participio + yet para lo que aún no se ha terminado. Una tarea completada no implica que su resultado esté verificado: checked o verified describen una comprobación separada. Puedes expresarlo de manera clara en un informe breve.",
+    "pairs": [
+      [
+        "We've started the review.",
+        "uív stártid de riviú",
+        "Hemos iniciado la revisión."
+      ],
+      [
+        "We're still working on it.",
+        "uír stil uérking on it",
+        "Todavía estamos trabajando en ello."
+      ],
+      [
+        "We've completed the review.",
+        "uív complítid de riviú",
+        "Hemos completado la revisión."
+      ]
+    ],
+    "examples": [
+      [
+        "I've completed the inventory.",
+        "aiv complítid di ínventri",
+        "He completado el inventario."
+      ],
+      [
+        "We've just started the documentation.",
+        "uív chast stártid de dokiumentéishon",
+        "Acabamos de comenzar la documentación."
+      ],
+      [
+        "We haven't verified the results yet.",
+        "ui hávent vérifaid de risálts yet",
+        "Todavía no hemos verificado los resultados."
+      ],
+      [
+        "The task has been blocked since Monday.",
+        "de task haz bín blokt sins mándei",
+        "La tarea está bloqueada desde el lunes."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "We've ___ the inventory.",
+          "uív ... di ínventri",
+          "Hemos completado el inventario."
+        ],
+        "options": [
+          [
+            "complete",
+            "complít",
+            "completar"
+          ],
+          [
+            "completed",
+            "complítid",
+            "completado"
+          ],
+          [
+            "completes",
+            "complíts",
+            "completa"
+          ]
+        ],
+        "answer": 1,
+        "hint": "We've = we have, seguido del participio."
+      },
+      {
+        "stem": [
+          "We haven't checked the results ___.",
+          "ui hávent chekt de risálts ...",
+          "Todavía no hemos comprobado los resultados."
+        ],
+        "options": [
+          [
+            "already",
+            "olrédi",
+            "ya"
+          ],
+          [
+            "just",
+            "chast",
+            "acabar de"
+          ],
+          [
+            "yet",
+            "yet",
+            "todavía"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Yet se coloca al final."
+      },
+      {
+        "stem": [
+          "A task is marked completed. What is still unknown?",
+          "a task iz markt complítid. uot iz stil annóun",
+          "Una tarea está marcada como completada. ¿Qué sigue sin conocerse por esa etiqueta?"
+        ],
+        "options": [
+          [
+            "Whether its results have been verified.",
+            "uéda its risálts hav bín vérifaid",
+            "Si sus resultados se han verificado."
+          ],
+          [
+            "Whether it is marked completed.",
+            "uéda it iz markt complítid",
+            "Si está marcada como completada."
+          ],
+          [
+            "Whether it has a status.",
+            "uéda it haz a stéitas",
+            "Si tiene un estado."
+          ]
+        ],
+        "answer": 0,
+        "hint": "Completed no implica verified."
+      }
+    ],
+    "production": "Dibuja tres columnas de un tablero: To do, In progress y Done. Asigna tres tareas de documentación o inventario ficticias a las columnas. Informa en inglés de lo que ya se ha completado, lo que está en curso y lo pendiente de verificación.",
+    "takeaway": "To do → in progress → done → verified."
+  },
+  "B1.06.CP": {
+    "objective": [
+      "I can describe experiences, achievements and technical progress.",
+      "ai can diskráib ikspíriensiz, achívments an téknical próugres",
+      "Explicar experiencias, logros y progreso técnico."
+    ],
+    "visual": [
+      [
+        "Experience → Have you ever…?",
+        "ikspíriens — hav iú éva",
+        "Experiencia → ¿Alguna vez has…?"
+      ],
+      [
+        "Achievement → I've completed…",
+        "achívment — aiv complítid",
+        "Logro → he completado…"
+      ],
+      [
+        "Status → already / yet",
+        "stéitas — olrédi / yet",
+        "Estado → ya / todavía"
+      ]
+    ],
+    "pattern": "Usa present perfect para resultados y experiencias hasta el presente. Recuerda have/has + past participle, ever/never para experiencias, just/already/yet para el estado de acciones y for/since para situaciones que continúan. Usa past simple si indicas una fecha pasada terminada. En un contexto profesional, distingue una tarea completada de un resultado verificado y no hagas afirmaciones sin evidencia.",
+    "pairs": [
+      [
+        "I've completed a course.",
+        "aiv complítid a cós",
+        "He completado un curso."
+      ],
+      [
+        "I've worked on this project for two months.",
+        "aiv uérkt on dis próyekt fo tú manzs",
+        "Llevo dos meses trabajando en este proyecto."
+      ],
+      [
+        "We haven't verified the results yet.",
+        "ui hávent vérifaid de risálts yet",
+        "Todavía no hemos verificado los resultados."
+      ]
+    ],
+    "examples": [
+      [
+        "Have you ever studied cybersecurity?",
+        "hav iú éva stádid sáiber sikiúriti",
+        "¿Has estudiado ciberseguridad alguna vez?"
+      ],
+      [
+        "I've learnt a lot of new words.",
+        "aiv lernt a lot ov niú uérds",
+        "He aprendido muchas palabras nuevas."
+      ],
+      [
+        "I started this course last month.",
+        "ai stártid dis cós last manz",
+        "Empecé este curso el mes pasado."
+      ],
+      [
+        "We've already updated the application.",
+        "uív olrédi apdéitid di aplikéishon",
+        "Ya hemos actualizado la aplicación."
+      ],
+      [
+        "The system has been operational since Monday.",
+        "de sístem haz bín operéishonal sins mándei",
+        "El sistema está operativo desde el lunes."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "She has ___ three reports.",
+          "shi haz ... zrí ripóts",
+          "Ha escrito tres informes."
+        ],
+        "options": [
+          [
+            "wrote",
+            "róut",
+            "escribió"
+          ],
+          [
+            "written",
+            "ríten",
+            "escrito"
+          ],
+          [
+            "write",
+            "ráit",
+            "escribir"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Write → wrote → written."
+      },
+      {
+        "stem": [
+          "I've ___ been to Scotland.",
+          "aiv ... bín tu scótland",
+          "Nunca he estado en Escocia."
+        ],
+        "options": [
+          [
+            "never",
+            "néva",
+            "nunca"
+          ],
+          [
+            "yet",
+            "yet",
+            "todavía"
+          ],
+          [
+            "already",
+            "olrédi",
+            "ya"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Never expresa que no ha ocurrido hasta ahora."
+      },
+      {
+        "stem": [
+          "The update hasn't finished ___.",
+          "di ápdeit házent fínisht ...",
+          "La actualización todavía no ha terminado."
+        ],
+        "options": [
+          [
+            "just",
+            "chast",
+            "acabar de"
+          ],
+          [
+            "already",
+            "olrédi",
+            "ya"
+          ],
+          [
+            "yet",
+            "yet",
+            "todavía"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Yet al final de negativa."
+      },
+      {
+        "stem": [
+          "We've worked here ___ 2022.",
+          "uív uérkt hía ... tuénti tuénti tú",
+          "Trabajamos aquí desde 2022."
+        ],
+        "options": [
+          [
+            "for",
+            "fo",
+            "durante"
+          ],
+          [
+            "since",
+            "sins",
+            "desde"
+          ],
+          [
+            "ago",
+            "agóu",
+            "hace"
+          ]
+        ],
+        "answer": 1,
+        "hint": "2022 es punto de inicio."
+      },
+      {
+        "stem": [
+          "I ___ the course last week.",
+          "ai ... de cós last uík",
+          "Terminé el curso la semana pasada."
+        ],
+        "options": [
+          [
+            "completed",
+            "complítid",
+            "completé"
+          ],
+          [
+            "have completed",
+            "hav complítid",
+            "he completado"
+          ],
+          [
+            "has completed",
+            "haz complítid",
+            "ha completado"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Last week indica un periodo pasado terminado."
+      },
+      {
+        "stem": [
+          "The team has completed the review, but hasn't verified the results. Which statement is correct?",
+          "de tím haz complítid de riviú, bat házent vérifaid de risálts. uích stéitment iz corékt",
+          "El equipo ha completado la revisión, pero no ha verificado los resultados. ¿Qué afirmación es correcta?"
+        ],
+        "options": [
+          [
+            "The results are verified.",
+            "de risálts ar vérifaid",
+            "Los resultados están verificados."
+          ],
+          [
+            "The review has not started.",
+            "de riviú haz not stártid",
+            "La revisión no ha comenzado."
+          ],
+          [
+            "Verification is still pending.",
+            "verifikéishon iz stil pénding",
+            "La verificación sigue pendiente."
+          ]
+        ],
+        "answer": 2,
+        "hint": "Completed y verified son estados distintos."
+      }
+    ],
+    "production": "Presenta un breve perfil profesional: tres logros reales, una experiencia que aún no has tenido, una competencia actual y el tiempo que llevas estudiando. Después imagina un tablero de proyecto y redacta tres frases de estado: una tarea completada, otra recién iniciada y otra pendiente de verificación. Usa al menos un ejemplo de ever/never, just/already/yet y for/since.",
+    "takeaway": "Experience → achievement → evidence → status."
   }
 };
