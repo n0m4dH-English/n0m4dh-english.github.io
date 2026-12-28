@@ -4,3 +4,6 @@
 
 /* Inglés y pronunciación juntos; traducción como bloque separado. */
 .lang-guide{margin-top:2px}.lang-guide .pronunciation{font-style:italic;line-height:1.45}.lang-guide .translation{margin-top:9px;color:var(--muted);font-style:normal}.hero h1 .lang-guide .translation{margin-top:9px}.pronoun .lang-guide .translation{margin-top:7px}.unit-row .lang-guide .translation{margin-top:6px}.options button .lang-guide .translation{margin-top:7px;color:inherit}.example strong[lang="en"]{font-weight:700;color:var(--cream)}
+
+/* Conceptos visuales reutilizables para las nuevas microunidades. */
+.concept-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}.concept-card{background:var(--base);border:1px solid var(--line);border-radius:12px;padding:15px;display:grid;align-content:center;min-height:110px;text-align:center}.concept-card strong{font-size:18px}.pattern-stack{display:grid;gap:8px}.pattern-stack .pattern{border:1px solid var(--line)}.lesson .options button{text-align:left;flex:1 1 130px;min-width:0}.lesson .options button span{overflow-wrap:anywhere}@media(max-width:560px){.concept-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.concept-card{padding:10px;min-height:100px}}
