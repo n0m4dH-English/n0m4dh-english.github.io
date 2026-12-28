@@ -4989,5 +4989,1694 @@ window.NHE_LESSONS = {
     ],
     "production": "Dibuja un espacio de estudio y una red local ficticia. Describe ambos durante un minuto: qué hay, dónde está, cómo llegar hasta el escritorio y cómo se relacionan los dispositivos. Comprueba si has usado there is / there are, dos preposiciones, un demostrativo y connected to.",
     "takeaway": "Describe → locate → connect."
+  },
+  "B1.04.G01": {
+    "objective": [
+      "I can count individual objects.",
+      "ai can cáunt indivídyual óbchekts",
+      "Identificar y contar sustantivos contables."
+    ],
+    "visual": [
+      [
+        "One book → two books",
+        "uan buk — tú buks",
+        "Un libro → dos libros"
+      ],
+      [
+        "One box → three boxes",
+        "uan boks — zrí bóksiz",
+        "Una caja → tres cajas"
+      ],
+      [
+        "One person → two people",
+        "uan pérson — tú pípol",
+        "Una persona → dos personas"
+      ]
+    ],
+    "pattern": "Los sustantivos contables designan elementos que podemos contar por separado. En singular necesitan normalmente un determinante (a, an, the, my…). En plural suelen añadir -s o -es; algunos cambian de forma, como person → people.",
+    "pairs": [
+      [
+        "A chair → two chairs",
+        "a cher — tú chers",
+        "Una silla → dos sillas"
+      ],
+      [
+        "A watch → three watches",
+        "a uóch — zrí uóchiz",
+        "Un reloj → tres relojes"
+      ],
+      [
+        "A child → four children",
+        "a cháild — fó chíldren",
+        "Un niño → cuatro niños"
+      ]
+    ],
+    "examples": [
+      [
+        "There is a cup on the table.",
+        "der iz a cap on de téibl",
+        "Hay una taza sobre la mesa."
+      ],
+      [
+        "There are two cups on the table.",
+        "der ar tú caps on de téibl",
+        "Hay dos tazas sobre la mesa."
+      ],
+      [
+        "I have three notebooks.",
+        "ai hav zrí nóutbuks",
+        "Tengo tres cuadernos."
+      ],
+      [
+        "There are five people in the room.",
+        "der ar fáiv pípol in de rúm",
+        "Hay cinco personas en la habitación."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "There are two ___.",
+          "der ar tú ...",
+          "Hay dos libros."
+        ],
+        "options": [
+          [
+            "book",
+            "buk",
+            "libro"
+          ],
+          [
+            "books",
+            "buks",
+            "libros"
+          ],
+          [
+            "bookes",
+            "búkiz",
+            "forma incorrecta"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Después de two necesitamos el plural books."
+      },
+      {
+        "stem": [
+          "I have ___ chair.",
+          "ai hav ... cher",
+          "Tengo una silla."
+        ],
+        "options": [
+          [
+            "a",
+            "a",
+            "un / una"
+          ],
+          [
+            "an",
+            "an",
+            "un / una"
+          ],
+          [
+            "two",
+            "tú",
+            "dos"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Chair empieza por sonido consonántico."
+      },
+      {
+        "stem": [
+          "One person, two ___.",
+          "uan pérson, tú ...",
+          "Una persona, dos personas."
+        ],
+        "options": [
+          [
+            "peoples",
+            "pípols",
+            "pueblos"
+          ],
+          [
+            "person",
+            "pérson",
+            "persona"
+          ],
+          [
+            "people",
+            "pípol",
+            "personas"
+          ]
+        ],
+        "answer": 2,
+        "hint": "En conversación habitual, el plural de person es people."
+      }
+    ],
+    "production": "Observa tu espacio de estudio. Nombra cinco objetos contando cuántos hay de cada uno. Combina there is y there are.",
+    "takeaway": "One object → many objects."
+  },
+  "B1.04.G02": {
+    "objective": [
+      "I can describe things we do not normally count.",
+      "ai can diskráib zings ui du not nómali cáunt",
+      "Identificar y expresar cantidades de sustantivos incontables."
+    ],
+    "visual": [
+      [
+        "Water → a glass of water",
+        "uóta — a glas ov uóta",
+        "Agua → un vaso de agua"
+      ],
+      [
+        "Information → a piece of information",
+        "informéishon — a pís ov informéishon",
+        "Información → un dato"
+      ],
+      [
+        "Equipment → two pieces of equipment",
+        "ikuípment — tú písiz ov ikuípment",
+        "Equipamiento → dos equipos"
+      ]
+    ],
+    "pattern": "Los incontables expresan una materia, una idea o un conjunto sin contar sus elementos directamente. No llevan a/an ni plural en su sentido incontable. Para contar porciones o unidades, utiliza una medida o un recipiente. Information y equipment son incontables en inglés.",
+    "pairs": [
+      [
+        "Some water",
+        "sam uóta",
+        "Algo de agua"
+      ],
+      [
+        "A piece of advice",
+        "a pís ov adváis",
+        "Un consejo"
+      ],
+      [
+        "Two bottles of milk",
+        "tú bótols ov milk",
+        "Dos botellas de leche"
+      ]
+    ],
+    "examples": [
+      [
+        "I need some information.",
+        "ai níid sam informéishon",
+        "Necesito algo de información."
+      ],
+      [
+        "We have new equipment.",
+        "ui hav niú ikuípment",
+        "Tenemos equipamiento nuevo."
+      ],
+      [
+        "There is some rice in the cupboard.",
+        "der iz sam ráis in de cábad",
+        "Hay algo de arroz en el armario."
+      ],
+      [
+        "Can I have a glass of water?",
+        "can ai hav a glas ov uóta",
+        "¿Me puedes dar un vaso de agua?"
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I need some ___.",
+          "ai níid sam ...",
+          "Necesito información."
+        ],
+        "options": [
+          [
+            "an information",
+            "an informéishon",
+            "forma incorrecta"
+          ],
+          [
+            "informations",
+            "informéishons",
+            "forma incorrecta"
+          ],
+          [
+            "information",
+            "informéishon",
+            "información"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Information es incontable."
+      },
+      {
+        "stem": [
+          "Two ___ of water.",
+          "tú ... ov uóta",
+          "Dos botellas de agua."
+        ],
+        "options": [
+          [
+            "water",
+            "uóta",
+            "agua"
+          ],
+          [
+            "bottles",
+            "bótols",
+            "botellas"
+          ],
+          [
+            "waters",
+            "uótas",
+            "aguas"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Cuenta los recipientes con bottles."
+      },
+      {
+        "stem": [
+          "There ___ some equipment here.",
+          "der ... sam ikuípment hía",
+          "Hay equipamiento aquí."
+        ],
+        "options": [
+          [
+            "is",
+            "iz",
+            "hay"
+          ],
+          [
+            "are",
+            "ar",
+            "hay"
+          ],
+          [
+            "am",
+            "am",
+            "soy"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Equipment concuerda con el singular."
+      }
+    ],
+    "production": "Identifica tres cosas incontables en tu casa o tu entorno técnico y expresa una cantidad usando some o una unidad de medida.",
+    "takeaway": "Substance → measure → count."
+  },
+  "B1.04.G03": {
+    "objective": [
+      "I can choose a, an or the.",
+      "ai can chúuz a, an or de",
+      "Elegir artículos según el sonido y la referencia."
+    ],
+    "visual": [
+      [
+        "A laptop → first mention",
+        "a láptop — ferst ménshon",
+        "Un portátil → primera mención"
+      ],
+      [
+        "An umbrella → vowel sound",
+        "an ambréla — váual sáund",
+        "Un paraguas → sonido vocálico"
+      ],
+      [
+        "The laptop → known object",
+        "de láptop — nóun óbchekt",
+        "El portátil → objeto conocido"
+      ]
+    ],
+    "pattern": "A/an introduce un elemento contable singular no identificado. Elige a antes de sonido consonántico y an antes de sonido vocálico, no según la letra: a university, an hour. The señala algo identificable por el contexto. Al hablar en general, los plurales y los incontables suelen ir sin artículo.",
+    "pairs": [
+      [
+        "A university",
+        "a iunivérsiti",
+        "Una universidad"
+      ],
+      [
+        "An hour",
+        "an áua",
+        "Una hora"
+      ],
+      [
+        "The door",
+        "de dó",
+        "La puerta"
+      ]
+    ],
+    "examples": [
+      [
+        "I bought a book. The book is on my desk.",
+        "ai bót a buk. de buk iz on mai desk",
+        "Compré un libro. El libro está en mi escritorio."
+      ],
+      [
+        "She has an umbrella.",
+        "shi haz an ambréla",
+        "Tiene un paraguas."
+      ],
+      [
+        "The window is open.",
+        "de uíndou iz óupen",
+        "La ventana está abierta."
+      ],
+      [
+        "Water is important.",
+        "uóta iz impórtant",
+        "El agua es importante."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "It takes ___ hour.",
+          "it téiks ... áua",
+          "Se tarda una hora."
+        ],
+        "options": [
+          [
+            "an",
+            "an",
+            "un / una"
+          ],
+          [
+            "the",
+            "di",
+            "el / la"
+          ],
+          [
+            "a",
+            "a",
+            "un / una"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Hour comienza por sonido vocálico; la h es muda."
+      },
+      {
+        "stem": [
+          "She studies at ___ university.",
+          "shi stádiz at ... iunivérsiti",
+          "Estudia en una universidad."
+        ],
+        "options": [
+          [
+            "an",
+            "an",
+            "una"
+          ],
+          [
+            "the",
+            "de",
+            "la"
+          ],
+          [
+            "a",
+            "a",
+            "una"
+          ]
+        ],
+        "answer": 2,
+        "hint": "University comienza por el sonido consonántico /j/."
+      },
+      {
+        "stem": [
+          "I have a dog. ___ dog is black.",
+          "ai hav a dog. ... dog iz blak",
+          "Tengo un perro. El perro es negro."
+        ],
+        "options": [
+          [
+            "A",
+            "a",
+            "un"
+          ],
+          [
+            "The",
+            "de",
+            "el"
+          ],
+          [
+            "An",
+            "an",
+            "un"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Ya sabemos a qué perro nos referimos."
+      }
+    ],
+    "production": "Elige tres objetos. Presenta cada uno con a/an y después vuelve a mencionarlo con the.",
+    "takeaway": "First mention → a/an. Known reference → the."
+  },
+  "B1.04.G04": {
+    "objective": [
+      "I can use some and any to talk about quantities.",
+      "ai can iúz sam an éni tu tók abáut cuóntitiz",
+      "Usar some y any para cantidades no especificadas."
+    ],
+    "visual": [
+      [
+        "Affirmative → some",
+        "aférmativ — sam",
+        "Afirmativa → algo / algunos"
+      ],
+      [
+        "Negative → not any",
+        "négativ — not éni",
+        "Negativa → nada / ninguno"
+      ],
+      [
+        "Question → any?",
+        "cuéschon — éni",
+        "Pregunta → ¿algún / algo?"
+      ]
+    ],
+    "pattern": "Some y any acompañan plurales contables e incontables. En general some se usa en afirmativas y any en negativas y preguntas neutrales. En ofrecimientos y peticiones donde esperamos una respuesta afirmativa, es habitual some. Any también puede significar cualquiera, un uso distinto.",
+    "pairs": [
+      [
+        "Some apples",
+        "sam ápols",
+        "Algunas manzanas"
+      ],
+      [
+        "I haven't got any milk.",
+        "ai jávent got éni milk",
+        "No tengo leche."
+      ],
+      [
+        "Would you like some tea?",
+        "uud iú láik sam tí",
+        "¿Te apetece un poco de té?"
+      ]
+    ],
+    "examples": [
+      [
+        "There are some biscuits in the tin.",
+        "der ar sam bískits in de tin",
+        "Hay algunas galletas en la lata."
+      ],
+      [
+        "There isn't any coffee left.",
+        "der ízent éni cófi left",
+        "No queda café."
+      ],
+      [
+        "Have you got any questions?",
+        "hav iú got éni cuéschons",
+        "¿Tienes alguna pregunta?"
+      ],
+      [
+        "Could I have some water, please?",
+        "kud ai hav sam uóta, plís",
+        "¿Podría tomar un poco de agua, por favor?"
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "We haven't got ___ bread.",
+          "ui jávent got ... bred",
+          "No tenemos pan."
+        ],
+        "options": [
+          [
+            "some",
+            "sam",
+            "algo de"
+          ],
+          [
+            "a",
+            "a",
+            "un"
+          ],
+          [
+            "any",
+            "éni",
+            "nada de"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Any es la opción habitual en una negativa."
+      },
+      {
+        "stem": [
+          "There are ___ pens on the desk.",
+          "der ar ... pens on de desk",
+          "Hay algunos bolígrafos en el escritorio."
+        ],
+        "options": [
+          [
+            "some",
+            "sam",
+            "algunos"
+          ],
+          [
+            "an",
+            "an",
+            "un"
+          ],
+          [
+            "a",
+            "a",
+            "un"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Some acompaña a plurales en afirmativas."
+      },
+      {
+        "stem": [
+          "Have you got ___ spare batteries?",
+          "hav iú got ... spéa bátariz",
+          "¿Tienes pilas de repuesto? (pregunta neutral)"
+        ],
+        "options": [
+          [
+            "much",
+            "mach",
+            "mucha"
+          ],
+          [
+            "any",
+            "éni",
+            "alguna"
+          ],
+          [
+            "an",
+            "an",
+            "una"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Any se usa en preguntas neutrales con plurales."
+      }
+    ],
+    "production": "Imagina que revisas tu despensa. Di dos cosas que tienes, dos que no tienes y formula una pregunta. Termina ofreciendo una bebida.",
+    "takeaway": "Some → positive. Any → negative / neutral question."
+  },
+  "B1.04.G05": {
+    "objective": [
+      "I can ask how much and how many.",
+      "ai can ask háu mach an háu méni",
+      "Distinguir much y many según el tipo de sustantivo."
+    ],
+    "visual": [
+      [
+        "Countable plural → many",
+        "cáuntabol plúral — méni",
+        "Plural contable → muchos"
+      ],
+      [
+        "Uncountable → much",
+        "ancáuntabol — mach",
+        "Incontable → mucho"
+      ],
+      [
+        "Both → a lot of",
+        "bóuz — a lot ov",
+        "Ambos → mucho / muchos"
+      ]
+    ],
+    "pattern": "Many acompaña un plural contable y much un incontable. How many pregunta por número; how much, por cantidad o precio. En conversación afirmativa es habitual a lot of con ambos tipos. Much es más frecuente en preguntas y negativas.",
+    "pairs": [
+      [
+        "How many chairs?",
+        "háu méni chers",
+        "¿Cuántas sillas?"
+      ],
+      [
+        "How much time?",
+        "háu mach táim",
+        "¿Cuánto tiempo?"
+      ],
+      [
+        "A lot of work",
+        "a lot ov uérk",
+        "Mucho trabajo"
+      ]
+    ],
+    "examples": [
+      [
+        "How many emails have you got?",
+        "háu méni ímeils hav iú got",
+        "¿Cuántos correos tienes?"
+      ],
+      [
+        "We don't have much time.",
+        "ui dóunt hav mach táim",
+        "No tenemos mucho tiempo."
+      ],
+      [
+        "There are a lot of books here.",
+        "der ar a lot ov buks hía",
+        "Hay muchos libros aquí."
+      ],
+      [
+        "How much is this jacket?",
+        "háu mach iz dis chákit",
+        "¿Cuánto cuesta esta chaqueta?"
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "How ___ tickets do you need?",
+          "háu ... tíkits du iú níid",
+          "¿Cuántas entradas necesitas?"
+        ],
+        "options": [
+          [
+            "a",
+            "a",
+            "un"
+          ],
+          [
+            "many",
+            "méni",
+            "muchos"
+          ],
+          [
+            "much",
+            "mach",
+            "mucho"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Tickets es un plural contable."
+      },
+      {
+        "stem": [
+          "We don't have ___ time.",
+          "ui dóunt hav ... táim",
+          "No tenemos mucho tiempo."
+        ],
+        "options": [
+          [
+            "many",
+            "méni",
+            "muchos"
+          ],
+          [
+            "a",
+            "a",
+            "un"
+          ],
+          [
+            "much",
+            "mach",
+            "mucho"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Time es incontable en este sentido."
+      },
+      {
+        "stem": [
+          "How ___ is this bag?",
+          "háu ... iz dis bag",
+          "¿Cuánto cuesta este bolso?"
+        ],
+        "options": [
+          [
+            "much",
+            "mach",
+            "cuánto"
+          ],
+          [
+            "many",
+            "méni",
+            "cuántos"
+          ],
+          [
+            "any",
+            "éni",
+            "alguno"
+          ]
+        ],
+        "answer": 0,
+        "hint": "How much is…? pregunta por el precio."
+      }
+    ],
+    "production": "Pregunta por el número de objetos en tu mesa, el tiempo disponible y el precio de un producto imaginario. Responde usando a lot of cuando corresponda.",
+    "takeaway": "How many → number. How much → amount / price."
+  },
+  "B1.04.G06": {
+    "objective": [
+      "I can express small quantities.",
+      "ai can eksprés smól cuóntitiz",
+      "Expresar pequeñas cantidades con a few y a little."
+    ],
+    "visual": [
+      [
+        "A few coins → countable",
+        "a fiú cóins — cáuntabol",
+        "Unas pocas monedas → contable"
+      ],
+      [
+        "A little money → uncountable",
+        "a lítol máni — ancáuntabol",
+        "Un poco de dinero → incontable"
+      ],
+      [
+        "Few / little → hardly any",
+        "fiú / lítol — hádli éni",
+        "Pocos / poco → casi nada"
+      ]
+    ],
+    "pattern": "A few acompaña plurales contables y a little incontables. Con a expresan una pequeña cantidad disponible. Sin a, few y little suelen indicar escasez. Compara a few minutes (unos minutos) con very few minutes (muy pocos minutos, con sensación de insuficiencia).",
+    "pairs": [
+      [
+        "A few friends",
+        "a fiú frends",
+        "Unos cuantos amigos"
+      ],
+      [
+        "A little patience",
+        "a lítol péishens",
+        "Un poco de paciencia"
+      ],
+      [
+        "Little time",
+        "lítol táim",
+        "Poco tiempo"
+      ]
+    ],
+    "examples": [
+      [
+        "I have a few questions.",
+        "ai hav a fiú cuéschons",
+        "Tengo unas cuantas preguntas."
+      ],
+      [
+        "There is a little milk left.",
+        "der iz a lítol milk left",
+        "Queda un poco de leche."
+      ],
+      [
+        "We have very little time.",
+        "ui hav véri lítol táim",
+        "Tenemos muy poco tiempo."
+      ],
+      [
+        "Few people know the answer.",
+        "fiú pípol nóu di ánsa",
+        "Pocas personas conocen la respuesta."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I have ___ questions.",
+          "ai hav ... cuéschons",
+          "Tengo unas cuantas preguntas."
+        ],
+        "options": [
+          [
+            "much",
+            "mach",
+            "mucho"
+          ],
+          [
+            "a few",
+            "a fiú",
+            "unos cuantos"
+          ],
+          [
+            "a little",
+            "a lítol",
+            "un poco de"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Questions es plural contable."
+      },
+      {
+        "stem": [
+          "Add ___ sugar.",
+          "ad ... shúga",
+          "Añade un poco de azúcar."
+        ],
+        "options": [
+          [
+            "a little",
+            "a lítol",
+            "un poco de"
+          ],
+          [
+            "a few",
+            "a fiú",
+            "unos pocos"
+          ],
+          [
+            "many",
+            "méni",
+            "muchos"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Sugar es incontable."
+      },
+      {
+        "stem": [
+          "We have very ___ information.",
+          "ui hav véri ... informéishon",
+          "Tenemos muy poca información."
+        ],
+        "options": [
+          [
+            "few",
+            "fiú",
+            "pocos"
+          ],
+          [
+            "a few",
+            "a fiú",
+            "unos pocos"
+          ],
+          [
+            "little",
+            "lítol",
+            "poca"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Little sin a indica escasez de un incontable."
+      }
+    ],
+    "production": "Describe dos recursos que tienes en pequeña cantidad y uno del que apenas dispones. Usa a few, a little y few o little.",
+    "takeaway": "A few → number. A little → amount."
+  },
+  "B1.04.G07": {
+    "objective": [
+      "I can ask for prices and buy things politely.",
+      "ai can ask fo práisis an bái zings poláitli",
+      "Preguntar precios y realizar compras con cortesía."
+    ],
+    "visual": [
+      [
+        "Ask → How much is it?",
+        "ask — háu mach iz it",
+        "Preguntar → ¿Cuánto cuesta?"
+      ],
+      [
+        "Choose → I'll take it.",
+        "chúuz — ail téik it",
+        "Elegir → Me lo llevo."
+      ],
+      [
+        "Pay → Can I pay by card?",
+        "péi — can ai péi bai cad",
+        "Pagar → ¿Puedo pagar con tarjeta?"
+      ]
+    ],
+    "pattern": "En una tienda, saluda, pide información y elige. How much is this? se usa con un objeto singular y How much are these? con varios. I'd like es una petición cortés; en inglés británico pay by card significa pagar con tarjeta y receipt es el recibo de compra.",
+    "pairs": [
+      [
+        "I'd like a cup of tea, please.",
+        "aid láik a cap ov tí, plís",
+        "Quisiera una taza de té, por favor."
+      ],
+      [
+        "How much are these trousers?",
+        "háu mach ar dís tráuzas",
+        "¿Cuánto cuestan estos pantalones?"
+      ],
+      [
+        "Can I have the receipt, please?",
+        "can ai hav de risít, plís",
+        "¿Me puede dar el recibo, por favor?"
+      ]
+    ],
+    "examples": [
+      [
+        "Have you got this in a larger size?",
+        "hav iú got dis in a láadcha sáiz",
+        "¿Tiene esto en una talla más grande?"
+      ],
+      [
+        "It's twelve pounds fifty.",
+        "its tuelv páunds fífti",
+        "Cuesta doce libras con cincuenta."
+      ],
+      [
+        "I'll take two, please.",
+        "ail téik tú, plís",
+        "Me llevo dos, por favor."
+      ],
+      [
+        "Can I pay by card?",
+        "can ai péi bai cad",
+        "¿Puedo pagar con tarjeta?"
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "How much ___ these shoes?",
+          "háu mach ... dís shúus",
+          "¿Cuánto cuestan estos zapatos?"
+        ],
+        "options": [
+          [
+            "is",
+            "iz",
+            "es"
+          ],
+          [
+            "am",
+            "am",
+            "soy"
+          ],
+          [
+            "are",
+            "ar",
+            "son"
+          ]
+        ],
+        "answer": 2,
+        "hint": "These shoes es plural."
+      },
+      {
+        "stem": [
+          "Can I pay ___ card?",
+          "can ai péi ... cad",
+          "¿Puedo pagar con tarjeta?"
+        ],
+        "options": [
+          [
+            "at",
+            "at",
+            "en"
+          ],
+          [
+            "by",
+            "bai",
+            "mediante"
+          ],
+          [
+            "on",
+            "on",
+            "sobre"
+          ]
+        ],
+        "answer": 1,
+        "hint": "La expresión habitual es pay by card."
+      },
+      {
+        "stem": [
+          "Can I have the ___, please?",
+          "can ai hav de ... plís",
+          "¿Me puede dar el recibo, por favor?"
+        ],
+        "options": [
+          [
+            "receipt",
+            "risít",
+            "recibo"
+          ],
+          [
+            "price",
+            "práis",
+            "precio"
+          ],
+          [
+            "size",
+            "sáiz",
+            "talla"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Receipt es el justificante de compra."
+      }
+    ],
+    "production": "Representa una compra en una tienda británica ficticia: pregunta el precio, solicita otra talla, elige y pide pagar con tarjeta y recibir el recibo.",
+    "takeaway": "Ask → choose → pay → receipt."
+  },
+  "B1.04.C01": {
+    "objective": [
+      "I can describe data and storage capacity.",
+      "ai can diskráib déita an stórich capásiti",
+      "Expresar cantidades de datos y capacidad de almacenamiento."
+    ],
+    "visual": [
+      [
+        "Bit → binary digit",
+        "bit — báineri díchit",
+        "Bit → dígito binario"
+      ],
+      [
+        "8 bits → 1 byte",
+        "éit bits — uan báit",
+        "8 bits → 1 byte"
+      ],
+      [
+        "KB → MB → GB → TB",
+        "kéi bí — em bí — yí bí — tí bí",
+        "Kilobyte → megabyte → gigabyte → terabyte"
+      ]
+    ],
+    "pattern": "Un byte contiene ocho bits. Las unidades decimales KB, MB, GB y TB crecen por factores de 1.000; KiB, MiB y GiB son unidades binarias (1.024 por paso). No necesitas calcular conversiones complejas en esta unidad. Data y storage suelen ser incontables al hablar de capacidad; files y bytes son contables. Escribe B para bytes y b para bits.",
+    "pairs": [
+      [
+        "One byte",
+        "uan báit",
+        "Un byte"
+      ],
+      [
+        "Five gigabytes of data",
+        "fáiv yígabáits ov déita",
+        "Cinco gigabytes de datos"
+      ],
+      [
+        "Available storage",
+        "avéilabol stórich",
+        "Almacenamiento disponible"
+      ]
+    ],
+    "examples": [
+      [
+        "This file is ten megabytes in size.",
+        "dis fáil iz ten mégabáits in sáiz",
+        "Este archivo tiene diez megabytes de tamaño."
+      ],
+      [
+        "There are eight bits in a byte.",
+        "der ar éit bits in a báit",
+        "Hay ocho bits en un byte."
+      ],
+      [
+        "How much free space is available?",
+        "háu mach frí spéis iz avéilabol",
+        "¿Cuánto espacio libre hay disponible?"
+      ],
+      [
+        "The drive has 500 gigabytes of storage.",
+        "de dráiv haz fáiv hándred yígabáits ov stórich",
+        "La unidad tiene 500 gigabytes de almacenamiento."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "There are eight ___ in a byte.",
+          "der ar éit ... in a báit",
+          "Hay ocho bits en un byte."
+        ],
+        "options": [
+          [
+            "bits",
+            "bits",
+            "bits"
+          ],
+          [
+            "drives",
+            "dráivs",
+            "unidades"
+          ],
+          [
+            "files",
+            "fáils",
+            "archivos"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Eight bits make one byte."
+      },
+      {
+        "stem": [
+          "How ___ storage is available?",
+          "háu ... stórich iz avéilabol",
+          "¿Cuánto almacenamiento hay disponible?"
+        ],
+        "options": [
+          [
+            "many",
+            "méni",
+            "cuántos"
+          ],
+          [
+            "few",
+            "fiú",
+            "pocos"
+          ],
+          [
+            "much",
+            "mach",
+            "cuánto"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Storage es incontable aquí."
+      },
+      {
+        "stem": [
+          "The symbol GB means ___.",
+          "de símbol yí bí míns ...",
+          "El símbolo GB significa gigabytes."
+        ],
+        "options": [
+          [
+            "gigabits",
+            "yígabits",
+            "gigabits"
+          ],
+          [
+            "gigabytes",
+            "yígabáits",
+            "gigabytes"
+          ],
+          [
+            "kilobytes",
+            "kílabáits",
+            "kilobytes"
+          ]
+        ],
+        "answer": 1,
+        "hint": "B mayúscula significa bytes."
+      }
+    ],
+    "production": "Inventa una ficha de almacenamiento: un disco de 500 GB, un archivo de 10 MB y espacio libre de 100 GB. Describe los tres datos en inglés, sin consultar ningún sistema real.",
+    "takeaway": "Bit → byte → storage capacity."
+  },
+  "B1.04.C02": {
+    "objective": [
+      "I can identify common file types.",
+      "ai can aidéntifai cómon fáil táips",
+      "Identificar extensiones y tipos de archivo habituales."
+    ],
+    "visual": [
+      [
+        ".txt → plain text",
+        "dot tí eks tí — pléin tekst",
+        ".txt → texto sin formato"
+      ],
+      [
+        ".pdf → document",
+        "dot pí dí ef — dókiument",
+        ".pdf → documento"
+      ],
+      [
+        ".png → image",
+        "dot pí en yí — ímich",
+        ".png → imagen"
+      ]
+    ],
+    "pattern": "El nombre de un archivo suele incluir una extensión tras un punto (dot). La extensión indica normalmente el formato previsto, pero no garantiza el contenido real ni la seguridad del archivo. Describe con a text file, an image file o a PDF document. File es contable; information es incontable.",
+    "pairs": [
+      [
+        "A text file",
+        "a tekst fáil",
+        "Un archivo de texto"
+      ],
+      [
+        "An image file",
+        "an ímich fáil",
+        "Un archivo de imagen"
+      ],
+      [
+        "A file extension",
+        "a fáil eksténshon",
+        "Una extensión de archivo"
+      ]
+    ],
+    "examples": [
+      [
+        "There are three PDF files in the folder.",
+        "der ar zrí pí dí ef fáils in de fóulda",
+        "Hay tres archivos PDF en la carpeta."
+      ],
+      [
+        "The file name ends in dot txt.",
+        "de fáil néim ends in dot tí eks tí",
+        "El nombre del archivo termina en .txt."
+      ],
+      [
+        "This is an image file.",
+        "dis iz an ímich fáil",
+        "Este es un archivo de imagen."
+      ],
+      [
+        "A file extension does not guarantee its contents.",
+        "a fáil eksténshon daz not garentí its cóntents",
+        "Una extensión de archivo no garantiza su contenido."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "A .png file is usually an ___ file.",
+          "a dot pí en yí fáil iz iúshuali an ... fáil",
+          "Un archivo .png suele ser un archivo de imagen."
+        ],
+        "options": [
+          [
+            "text",
+            "tekst",
+            "texto"
+          ],
+          [
+            "audio",
+            "ódio",
+            "audio"
+          ],
+          [
+            "image",
+            "ímich",
+            "imagen"
+          ]
+        ],
+        "answer": 2,
+        "hint": "PNG es un formato de imagen."
+      },
+      {
+        "stem": [
+          "There are five ___ in this folder.",
+          "der ar fáiv ... in dis fóulda",
+          "Hay cinco archivos en esta carpeta."
+        ],
+        "options": [
+          [
+            "files",
+            "fáils",
+            "archivos"
+          ],
+          [
+            "file",
+            "fáil",
+            "archivo"
+          ],
+          [
+            "information",
+            "informéishon",
+            "información"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Después de five, usa el plural files."
+      },
+      {
+        "stem": [
+          "The extension alone ___ guarantee the contents.",
+          "di eksténshon alóun ... garentí de cóntents",
+          "La extensión por sí sola no garantiza el contenido."
+        ],
+        "options": [
+          [
+            "do not",
+            "du not",
+            "no lo hacen"
+          ],
+          [
+            "does not",
+            "daz not",
+            "no lo hace"
+          ],
+          [
+            "is not",
+            "iz not",
+            "no es"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Extension es singular; usa does not + verbo base."
+      }
+    ],
+    "production": "Imagina una carpeta con report.pdf, notes.txt y diagram.png. Describe cada tipo de archivo y cuántos archivos hay en la carpeta.",
+    "takeaway": "File name → extension → expected type."
+  },
+  "B1.04.C03": {
+    "objective": [
+      "I can describe a simple asset inventory.",
+      "ai can diskráib a símpl áset ínventri",
+      "Describir un inventario sencillo de activos informáticos."
+    ],
+    "visual": [
+      [
+        "Asset → type",
+        "áset — táip",
+        "Activo → tipo"
+      ],
+      [
+        "Quantity → location",
+        "cuóntiti — loukéishon",
+        "Cantidad → ubicación"
+      ],
+      [
+        "Owner → status",
+        "óuna — stéitas",
+        "Responsable → estado"
+      ]
+    ],
+    "pattern": "Un asset es un recurso de valor para una organización, como un equipo, una aplicación o datos. Un asset inventory registra recursos y características como tipo, cantidad, ubicación, responsable y estado. En una tabla agrupada, quantity indica el número de elementos; en un inventario detallado cada activo puede tener su identificador propio. Practica solo con ejemplos ficticios.",
+    "pairs": [
+      [
+        "Two laptops",
+        "tú láptops",
+        "Dos portátiles"
+      ],
+      [
+        "A device owner",
+        "a diváis óuna",
+        "Una persona responsable de un dispositivo"
+      ],
+      [
+        "An asset inventory",
+        "an áset ínventri",
+        "Un inventario de activos"
+      ]
+    ],
+    "examples": [
+      [
+        "The inventory lists four laptops and a printer.",
+        "di ínventri lists fó láptops an a prínta",
+        "El inventario enumera cuatro portátiles y una impresora."
+      ],
+      [
+        "There are two devices in storage.",
+        "der ar tú diváisis in stórich",
+        "Hay dos dispositivos almacenados."
+      ],
+      [
+        "Each asset has an identifier.",
+        "ích áset haz an aidéntifaia",
+        "Cada activo tiene un identificador."
+      ],
+      [
+        "The team is responsible for the equipment.",
+        "de tím iz rispónsabol fo di ikuípment",
+        "El equipo es responsable del equipamiento."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "An asset inventory is a list of ___.",
+          "an áset ínventri iz a list ov ...",
+          "Un inventario de activos es una lista de recursos."
+        ],
+        "options": [
+          [
+            "passwords",
+            "pásuéds",
+            "contraseñas"
+          ],
+          [
+            "assets",
+            "ásets",
+            "activos"
+          ],
+          [
+            "prices only",
+            "práisiz óunli",
+            "solo precios"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Un inventory identifica recursos."
+      },
+      {
+        "stem": [
+          "How ___ laptops are in storage?",
+          "háu ... láptops ar in stórich",
+          "¿Cuántos portátiles hay almacenados?"
+        ],
+        "options": [
+          [
+            "a little",
+            "a lítol",
+            "un poco"
+          ],
+          [
+            "much",
+            "mach",
+            "cuánto"
+          ],
+          [
+            "many",
+            "méni",
+            "cuántos"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Laptops es plural contable."
+      },
+      {
+        "stem": [
+          "The inventory shows the ___ of each device.",
+          "di ínventri shóuz de ... ov ích diváis",
+          "El inventario muestra la ubicación de cada dispositivo."
+        ],
+        "options": [
+          [
+            "location",
+            "loukéishon",
+            "ubicación"
+          ],
+          [
+            "recipe",
+            "résipi",
+            "receta"
+          ],
+          [
+            "weather",
+            "uéda",
+            "tiempo atmosférico"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Location indica dónde está el activo."
+      }
+    ],
+    "production": "Crea un pequeño inventario ficticio de tres portátiles, una impresora y un monitor. Incluye tipo, cantidad y ubicación. Describe en tres frases qué contiene y dónde está.",
+    "takeaway": "Asset → quantity → location → owner → status."
+  },
+  "B1.04.CP": {
+    "objective": [
+      "I can describe objects, quantities and an asset inventory.",
+      "ai can diskráib óbchekts, cuóntitiz an an áset ínventri",
+      "Describir objetos, cantidades y un inventario de activos."
+    ],
+    "visual": [
+      [
+        "Countable → how many?",
+        "cáuntabol — háu méni",
+        "Contable → ¿cuántos?"
+      ],
+      [
+        "Uncountable → how much?",
+        "ancáuntabol — háu mach",
+        "Incontable → ¿cuánto?"
+      ],
+      [
+        "Asset → quantity → location",
+        "áset — cuóntiti — loukéishon",
+        "Activo → cantidad → ubicación"
+      ]
+    ],
+    "pattern": "Identifica primero si el sustantivo es contable o incontable. Usa a/an para introducir un elemento singular y the para referirte a uno conocido. Selecciona some/any y los cuantificadores según el contexto. Aplica la misma estructura a objetos de una tienda, archivos, capacidad e inventarios.",
+    "pairs": [
+      [
+        "A few devices",
+        "a fiú diváisis",
+        "Unos cuantos dispositivos"
+      ],
+      [
+        "A little free space",
+        "a lítol frí spéis",
+        "Un poco de espacio libre"
+      ],
+      [
+        "How much is the monitor?",
+        "háu mach iz de mónita",
+        "¿Cuánto cuesta el monitor?"
+      ]
+    ],
+    "examples": [
+      [
+        "There are three laptops in the office.",
+        "der ar zrí láptops in di ófis",
+        "Hay tres portátiles en la oficina."
+      ],
+      [
+        "We haven't got any spare cables.",
+        "ui jávent got éni spéa kéibols",
+        "No tenemos cables de repuesto."
+      ],
+      [
+        "There is some free space on the drive.",
+        "der iz sam frí spéis on de dráiv",
+        "Hay algo de espacio libre en la unidad."
+      ],
+      [
+        "The inventory includes a printer and an image file.",
+        "di ínventri inklúds a prínta an an ímich fáil",
+        "El inventario incluye una impresora y un archivo de imagen."
+      ],
+      [
+        "I'd like to buy two monitors, please.",
+        "aid láik tu bái tú mónitas, plís",
+        "Quisiera comprar dos monitores, por favor."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "We need some ___.",
+          "ui níid sam ...",
+          "Necesitamos información."
+        ],
+        "options": [
+          [
+            "an information",
+            "an informéishon",
+            "forma incorrecta"
+          ],
+          [
+            "information",
+            "informéishon",
+            "información"
+          ],
+          [
+            "informations",
+            "informéishons",
+            "forma incorrecta"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Information es incontable."
+      },
+      {
+        "stem": [
+          "There is ___ image file in the folder.",
+          "der iz ... ímich fáil in de fóulda",
+          "Hay un archivo de imagen en la carpeta."
+        ],
+        "options": [
+          [
+            "an",
+            "an",
+            "un"
+          ],
+          [
+            "a",
+            "a",
+            "un"
+          ],
+          [
+            "any",
+            "éni",
+            "algún"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Image empieza por sonido vocálico."
+      },
+      {
+        "stem": [
+          "We haven't got ___ spare monitors.",
+          "ui jávent got ... spéa mónitas",
+          "No tenemos monitores de repuesto."
+        ],
+        "options": [
+          [
+            "much",
+            "mach",
+            "mucho"
+          ],
+          [
+            "an",
+            "an",
+            "un"
+          ],
+          [
+            "any",
+            "éni",
+            "ninguno"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Any acompaña plurales en negativas."
+      },
+      {
+        "stem": [
+          "How ___ free space is left?",
+          "háu ... frí spéis iz left",
+          "¿Cuánto espacio libre queda?"
+        ],
+        "options": [
+          [
+            "few",
+            "fiú",
+            "pocos"
+          ],
+          [
+            "much",
+            "mach",
+            "cuánto"
+          ],
+          [
+            "many",
+            "méni",
+            "cuántos"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Free space es incontable."
+      },
+      {
+        "stem": [
+          "I'd like ___ cables, please.",
+          "aid láik ... kéibols, plís",
+          "Quisiera unos cuantos cables, por favor."
+        ],
+        "options": [
+          [
+            "a few",
+            "a fiú",
+            "unos cuantos"
+          ],
+          [
+            "a little",
+            "a lítol",
+            "un poco de"
+          ],
+          [
+            "much",
+            "mach",
+            "mucho"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Cables es plural contable."
+      },
+      {
+        "stem": [
+          "Which file type is usually plain text?",
+          "uích fáil táip iz iúshuali pléin tekst",
+          "¿Qué tipo de archivo suele ser texto sin formato?"
+        ],
+        "options": [
+          [
+            "PNG",
+            "pí en yí",
+            "imagen"
+          ],
+          [
+            "JPEG",
+            "chéi peg",
+            "imagen"
+          ],
+          [
+            "TXT",
+            "tí eks tí",
+            "texto"
+          ]
+        ],
+        "answer": 2,
+        "hint": "TXT suele contener texto sin formato."
+      }
+    ],
+    "production": "Dibuja una tabla de inventario ficticia con cuatro tipos de recursos, cantidades, ubicaciones y una capacidad de almacenamiento. Explica qué tienes y qué falta. Después simula una compra de dos recursos adicionales: pregunta el precio y pide el recibo. Comprueba que has usado a/an/the, some/any, how much/how many y a few/a little.",
+    "takeaway": "Identify → quantify → describe → purchase."
   }
 };
