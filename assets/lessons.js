@@ -11745,5 +11745,1694 @@ window.NHE_LESSONS = {
     ],
     "production": "Dibuja dos calendarios: uno personal y otro de un proyecto de seguridad ficticio y autorizado. En el primero, acuerda una cita, expresa una intención y formula una predicción. En el segundo, indica tres tareas, sus fechas límite y una comprobación final. Incluye una posibilidad con might y confirma que alcance y autorización se acuerdan antes de comenzar.",
     "takeaway": "Intention → arrangement → tasks → deadlines."
+  },
+  "B1.08.G01": {
+    "objective": [
+      "I can talk about abilities and limitations.",
+      "ai can tók abáut abílitis an limitéishons",
+      "Expresar capacidades y limitaciones."
+    ],
+    "visual": [
+      [
+        "Can + verb → ability",
+        "can plas verb — abíliti",
+        "Can + verbo → capacidad"
+      ],
+      [
+        "Can't + verb → inability",
+        "cant plas verb — inabíliti",
+        "Can't + verbo → incapacidad"
+      ],
+      [
+        "Can + subject + verb?",
+        "can plas sábdyekt plas verb",
+        "¿Puede el sujeto realizar la acción?"
+      ]
+    ],
+    "pattern": "Can expresa capacidad o posibilidad. Se usa con el verbo en forma base, sin to y sin -s en tercera persona. Can't es la forma negativa. Para preguntar, coloca can delante del sujeto. En inglés británico, can't suele tener una vocal larga, como en «caant».",
+    "pairs": [
+      [
+        "I can swim.",
+        "ai can suím",
+        "Sé nadar."
+      ],
+      [
+        "She can't drive.",
+        "shi cant dráiv",
+        "Ella no sabe conducir."
+      ],
+      [
+        "Can you cook?",
+        "can iú cuk",
+        "¿Sabes cocinar?"
+      ]
+    ],
+    "examples": [
+      [
+        "I can speak Spanish.",
+        "ai can spík spánish",
+        "Sé hablar español."
+      ],
+      [
+        "He can read technical documents.",
+        "hi can ríd téknikal dókiuments",
+        "Él puede leer documentos técnicos."
+      ],
+      [
+        "We can't hear you.",
+        "ui cant hía iú",
+        "No podemos oírte."
+      ],
+      [
+        "Can you use this application?",
+        "can iú iúz dis aplikéishon",
+        "¿Sabes utilizar esta aplicación?"
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "She can ___ very well.",
+          "shi can ... véri uel",
+          "Ella sabe nadar muy bien."
+        ],
+        "options": [
+          [
+            "swims",
+            "suíms",
+            "nada"
+          ],
+          [
+            "swim",
+            "suím",
+            "nadar"
+          ],
+          [
+            "to swim",
+            "tu suím",
+            "nadar con to"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Después de can, utiliza swim sin to ni -s."
+      },
+      {
+        "stem": [
+          "I ___ drive. I have never learnt.",
+          "ai ... dráiv. ai hav néva lernt",
+          "No sé conducir. Nunca he aprendido."
+        ],
+        "options": [
+          [
+            "can't",
+            "cant",
+            "no puedo"
+          ],
+          [
+            "can",
+            "can",
+            "puedo"
+          ],
+          [
+            "am",
+            "am",
+            "soy"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Can't expresa incapacidad."
+      },
+      {
+        "stem": [
+          "___ you speak English?",
+          "... iú spík ínglish",
+          "¿Sabes hablar inglés?"
+        ],
+        "options": [
+          [
+            "Do can",
+            "du can",
+            "forma incorrecta"
+          ],
+          [
+            "Are",
+            "ar",
+            "estás"
+          ],
+          [
+            "Can",
+            "can",
+            "puedes"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Can se coloca al principio de la pregunta."
+      }
+    ],
+    "production": "Escribe dos cosas que sabes hacer y una que todavía no sabes hacer. Léelas en voz alta. Pregunta después a otra persona por una habilidad.",
+    "takeaway": "Can → ability · Can't → limitation."
+  },
+  "B1.08.G02": {
+    "objective": [
+      "I can describe past abilities and make polite requests.",
+      "ai can diskráib past abílitis an méik poláit rikuésts",
+      "Describir capacidades pasadas y hacer peticiones corteses."
+    ],
+    "visual": [
+      [
+        "Could → past ability",
+        "cud — past abíliti",
+        "Could → capacidad en el pasado"
+      ],
+      [
+        "Couldn't → past inability",
+        "cúdent — past inabíliti",
+        "Couldn't → incapacidad en el pasado"
+      ],
+      [
+        "Could you…? → polite request",
+        "cud iú — poláit rikuést",
+        "Could you…? → petición cortés"
+      ]
+    ],
+    "pattern": "Could expresa una capacidad general del pasado; couldn't indica que algo no era posible. Para un logro concreto en el pasado suele utilizarse was/were able to o managed to. Could you…? sirve también para pedir algo educadamente en el presente. El verbo siguiente va en forma base.",
+    "pairs": [
+      [
+        "I could run fast.",
+        "ai cud ran fast",
+        "Podía correr rápido."
+      ],
+      [
+        "I couldn't open the door.",
+        "ai cúdent óupen de dóo",
+        "No pude abrir la puerta."
+      ],
+      [
+        "Could you help me?",
+        "cud iú help mí",
+        "¿Podrías ayudarme?"
+      ]
+    ],
+    "examples": [
+      [
+        "When I was ten, I could swim.",
+        "uen ai uoz ten, ai cud suím",
+        "Cuando tenía diez años, sabía nadar."
+      ],
+      [
+        "She couldn't read the message.",
+        "shi cúdent ríd de mésich",
+        "Ella no pudo leer el mensaje."
+      ],
+      [
+        "Could you repeat that, please?",
+        "cud iú ripít dat, plís",
+        "¿Podrías repetir eso, por favor?"
+      ],
+      [
+        "We were able to restore the file.",
+        "ui uer éibol tu ristóo de fáil",
+        "Pudimos recuperar el archivo."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "When I was young, I ___ climb trees easily.",
+          "uen ai uoz yang, ai ... cláim trís ísili",
+          "Cuando era joven, podía trepar a los árboles fácilmente."
+        ],
+        "options": [
+          [
+            "could",
+            "cud",
+            "podía"
+          ],
+          [
+            "can",
+            "can",
+            "puedo"
+          ],
+          [
+            "am",
+            "am",
+            "soy"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Could indica capacidad general en el pasado."
+      },
+      {
+        "stem": [
+          "He couldn't ___ the text.",
+          "hi cúdent ... de tekst",
+          "Él no pudo leer el texto."
+        ],
+        "options": [
+          [
+            "reading",
+            "ríding",
+            "leyendo"
+          ],
+          [
+            "reads",
+            "rídz",
+            "lee"
+          ],
+          [
+            "read",
+            "ríd",
+            "leer"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Después de couldn't va el verbo base."
+      },
+      {
+        "stem": [
+          "___ you speak more slowly, please?",
+          "... iú spík moo slóuli, plís",
+          "¿Podrías hablar más despacio, por favor?"
+        ],
+        "options": [
+          [
+            "Was",
+            "uoz",
+            "era"
+          ],
+          [
+            "Could",
+            "cud",
+            "podrías"
+          ],
+          [
+            "Did could",
+            "did cud",
+            "forma incorrecta"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Could you…? es una petición cortés."
+      }
+    ],
+    "production": "Describe una habilidad que tenías de pequeña y otra que no tenías. Formula una petición cortés para practicar inglés.",
+    "takeaway": "Could → past ability or polite request."
+  },
+  "B1.08.G03": {
+    "objective": [
+      "I can express strong obligations and prohibitions.",
+      "ai can iksprés strong obliguéishons an proibíshons",
+      "Expresar obligaciones firmes y prohibiciones."
+    ],
+    "visual": [
+      [
+        "Must + verb → obligation",
+        "mast plas verb — obliguéishon",
+        "Must + verbo → obligación"
+      ],
+      [
+        "Mustn't + verb → prohibition",
+        "másent plas verb — proibíshon",
+        "Mustn't + verbo → prohibición"
+      ],
+      [
+        "Must I…? → necessity",
+        "mast ai — nesésiti",
+        "Must I…? → preguntar si es necesario"
+      ]
+    ],
+    "pattern": "Must indica obligación fuerte o una instrucción que debe cumplirse. Mustn't significa que algo está prohibido, no que sea opcional. Se usa el verbo base sin to. Para obligaciones del pasado se utiliza had to, no must.",
+    "pairs": [
+      [
+        "You must stop.",
+        "iú mast stop",
+        "Debes parar."
+      ],
+      [
+        "You mustn't smoke here.",
+        "iú másent smóuk hía",
+        "Está prohibido fumar aquí."
+      ],
+      [
+        "Must I sign this form?",
+        "mast ai sáin dis form",
+        "¿Debo firmar este formulario?"
+      ]
+    ],
+    "examples": [
+      [
+        "We must respect the rules.",
+        "ui mast rispékt de rúls",
+        "Debemos respetar las normas."
+      ],
+      [
+        "Visitors must wear a badge.",
+        "vísitas mast uéa a bach",
+        "Los visitantes deben llevar una acreditación."
+      ],
+      [
+        "You mustn't share your password.",
+        "iú másent shéa io pásuéd",
+        "No debes compartir tu contraseña."
+      ],
+      [
+        "I had to leave early yesterday.",
+        "ai had tu lív érli yéstadei",
+        "Ayer tuve que salir temprano."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "It is compulsory. You ___ wear a helmet.",
+          "it iz compálsori. iú ... uéa a hélmit",
+          "Es obligatorio. Debes llevar casco."
+        ],
+        "options": [
+          [
+            "mustn't",
+            "másent",
+            "está prohibido"
+          ],
+          [
+            "might",
+            "máit",
+            "podrías"
+          ],
+          [
+            "must",
+            "mast",
+            "debes"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Must expresa obligación."
+      },
+      {
+        "stem": [
+          "Photography is prohibited. You ___ take photos.",
+          "fotógrafi iz proibítid. iú ... téik fóutous",
+          "Está prohibido hacer fotos."
+        ],
+        "options": [
+          [
+            "mustn't",
+            "másent",
+            "no debes"
+          ],
+          [
+            "must",
+            "mast",
+            "debes"
+          ],
+          [
+            "can",
+            "can",
+            "puedes"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Mustn't expresa prohibición."
+      },
+      {
+        "stem": [
+          "We must ___ the rules.",
+          "ui mast ... de rúls",
+          "Debemos seguir las normas."
+        ],
+        "options": [
+          [
+            "following",
+            "fólouing",
+            "siguiendo"
+          ],
+          [
+            "follow",
+            "fólou",
+            "seguir"
+          ],
+          [
+            "follows",
+            "fólous",
+            "sigue"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Must + verbo base."
+      }
+    ],
+    "production": "Imagina que explicas las normas de una biblioteca: escribe dos obligaciones y dos prohibiciones. Léelas en voz alta.",
+    "takeaway": "Must → required · Mustn't → forbidden."
+  },
+  "B1.08.G04": {
+    "objective": [
+      "I can distinguish obligations from things that are optional.",
+      "ai can distínguish obliguéishons from zings dat ar ópshonal",
+      "Distinguir obligaciones de acciones opcionales."
+    ],
+    "visual": [
+      [
+        "Have to → necessary",
+        "hav tu — nésesari",
+        "Have to → necesario"
+      ],
+      [
+        "Don't have to → optional",
+        "dóunt hav tu — ópshonal",
+        "Don't have to → opcional"
+      ],
+      [
+        "Mustn't → forbidden",
+        "másent — forbíden",
+        "Mustn't → prohibido"
+      ]
+    ],
+    "pattern": "Have to expresa una obligación o necesidad, a menudo derivada de una norma o circunstancia. Con he/she/it se usa has to. Para negar y preguntar, utiliza do/does: don't have to, doesn't have to, Do you have to…? No confundas don't have to (no hace falta) con mustn't (no se permite). En pasado: had to.",
+    "pairs": [
+      [
+        "I have to work.",
+        "ai hav tu uérk",
+        "Tengo que trabajar."
+      ],
+      [
+        "She has to study.",
+        "shi haz tu stádi",
+        "Ella tiene que estudiar."
+      ],
+      [
+        "We don't have to pay.",
+        "ui dóunt hav tu péi",
+        "No tenemos que pagar."
+      ]
+    ],
+    "examples": [
+      [
+        "Do you have to wear a uniform?",
+        "du iú hav tu uéa a iúniform",
+        "¿Tienes que llevar uniforme?"
+      ],
+      [
+        "He doesn't have to come tomorrow.",
+        "hi dásent hav tu cam tumórou",
+        "Él no tiene que venir mañana."
+      ],
+      [
+        "You don't have to print the document.",
+        "iú dóunt hav tu print de dókiumant",
+        "No hace falta imprimir el documento."
+      ],
+      [
+        "You mustn't disclose confidential information.",
+        "iú másent disclóuz confidénshal informéishon",
+        "No debes divulgar información confidencial."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "The ticket is free. You ___ pay.",
+          "de tíkit iz frí. iú ... péi",
+          "La entrada es gratuita. No tienes que pagar."
+        ],
+        "options": [
+          [
+            "must",
+            "mast",
+            "debes"
+          ],
+          [
+            "don't have to",
+            "dóunt hav tu",
+            "no tienes que"
+          ],
+          [
+            "has to",
+            "haz tu",
+            "tiene que"
+          ]
+        ],
+        "answer": 1,
+        "hint": "No es obligatorio pagar; no es una prohibición."
+      },
+      {
+        "stem": [
+          "She ___ leave at six every day.",
+          "shi ... lív at siks évri déi",
+          "Ella tiene que salir a las seis todos los días."
+        ],
+        "options": [
+          [
+            "have to",
+            "hav tu",
+            "tener que"
+          ],
+          [
+            "having to",
+            "háving tu",
+            "teniendo que"
+          ],
+          [
+            "has to",
+            "haz tu",
+            "tiene que"
+          ]
+        ],
+        "answer": 2,
+        "hint": "She requiere has to."
+      },
+      {
+        "stem": [
+          "___ you have to register?",
+          "... iú hav tu rédyista",
+          "¿Tienes que registrarte?"
+        ],
+        "options": [
+          [
+            "Do",
+            "du",
+            "auxiliar interrogativo"
+          ],
+          [
+            "Are",
+            "ar",
+            "estás"
+          ],
+          [
+            "Does",
+            "daz",
+            "auxiliar de tercera persona"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Do + you + have to."
+      }
+    ],
+    "production": "Divide tres tareas cotidianas en obligatorias, opcionales y prohibidas. Exprésalas con have to, don't have to y mustn't.",
+    "takeaway": "Necessary ≠ optional ≠ forbidden."
+  },
+  "B1.08.G05": {
+    "objective": [
+      "I can give advice and make recommendations.",
+      "ai can guiv adváis an méik recomendéishons",
+      "Dar consejos y hacer recomendaciones."
+    ],
+    "visual": [
+      [
+        "Should → advice",
+        "shud — adváis",
+        "Should → consejo"
+      ],
+      [
+        "Shouldn't → negative advice",
+        "shúdent — négativ adváis",
+        "Shouldn't → consejo negativo"
+      ],
+      [
+        "Should I…? → ask for advice",
+        "shud ai — ask fo adváis",
+        "Should I…? → pedir consejo"
+      ]
+    ],
+    "pattern": "Should expresa lo que conviene hacer, no una obligación estricta. Shouldn't indica lo que conviene evitar. El verbo siguiente va en forma base, sin to. En preguntas, should va antes del sujeto.",
+    "pairs": [
+      [
+        "You should rest.",
+        "iú shud rest",
+        "Deberías descansar."
+      ],
+      [
+        "You shouldn't rush.",
+        "iú shúdent rash",
+        "No deberías precipitarte."
+      ],
+      [
+        "Should I call her?",
+        "shud ai cól her",
+        "¿Debería llamarla?"
+      ]
+    ],
+    "examples": [
+      [
+        "You should check your work.",
+        "iú shud chek io uérk",
+        "Deberías revisar tu trabajo."
+      ],
+      [
+        "We should ask for clarification.",
+        "ui shud ask fo clarifikéishon",
+        "Deberíamos pedir una aclaración."
+      ],
+      [
+        "You shouldn't ignore security warnings.",
+        "iú shúdent ignóo sikiúriti uórnings",
+        "No deberías ignorar los avisos de seguridad."
+      ],
+      [
+        "What should I do next?",
+        "uot shud ai du nekst",
+        "¿Qué debería hacer a continuación?"
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "For better results, you should ___ regularly.",
+          "fo béta rizálts, iú shud ... régiularli",
+          "Para obtener mejores resultados, deberías practicar regularmente."
+        ],
+        "options": [
+          [
+            "practises",
+            "práktisis",
+            "practica"
+          ],
+          [
+            "practising",
+            "práktising",
+            "practicando"
+          ],
+          [
+            "practise",
+            "práktis",
+            "practicar"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Should + verbo base; practise es el verbo en inglés británico."
+      },
+      {
+        "stem": [
+          "You are tired. You ___ go to bed late tonight.",
+          "iú ar táiad. iú ... góu tu bed leit tunáit",
+          "Estás cansada. No deberías acostarte tarde esta noche."
+        ],
+        "options": [
+          [
+            "shouldn't",
+            "shúdent",
+            "no deberías"
+          ],
+          [
+            "should",
+            "shud",
+            "deberías"
+          ],
+          [
+            "can",
+            "can",
+            "puedes"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Shouldn't expresa consejo negativo."
+      },
+      {
+        "stem": [
+          "What ___ I do?",
+          "uot ... ai du",
+          "¿Qué debería hacer?"
+        ],
+        "options": [
+          [
+            "am",
+            "am",
+            "estoy"
+          ],
+          [
+            "should",
+            "shud",
+            "debería"
+          ],
+          [
+            "have",
+            "hav",
+            "tengo"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Should antecede al sujeto en una pregunta."
+      }
+    ],
+    "production": "Una amiga quiere mejorar su inglés. Dale dos consejos y explica qué práctica debería evitar. Utiliza should y shouldn't.",
+    "takeaway": "Should → recommendation, not a rule."
+  },
+  "B1.08.G06": {
+    "objective": [
+      "I can express uncertainty and ask for formal permission.",
+      "ai can iksprés ansértenti an ask fo fórmal permíshon",
+      "Expresar incertidumbre y pedir permiso formal."
+    ],
+    "visual": [
+      [
+        "May → possibility",
+        "méi — posibíliti",
+        "May → posibilidad"
+      ],
+      [
+        "Might → possibility",
+        "máit — posibíliti",
+        "Might → posibilidad"
+      ],
+      [
+        "May I…? → formal permission",
+        "méi ai — fórmal permíshon",
+        "May I…? → permiso formal"
+      ]
+    ],
+    "pattern": "May y might expresan posibilidades, sin indicar una probabilidad exacta. Might puede sonar más tentativo, pero muchas veces ambos son intercambiables. Van seguidos del verbo base. May I…? es una forma formal de pedir permiso. May not puede significar que quizá no ocurra algo o que no está permitido, según el contexto.",
+    "pairs": [
+      [
+        "It may rain.",
+        "it méi réin",
+        "Puede que llueva."
+      ],
+      [
+        "She might be busy.",
+        "shi máit bí bísi",
+        "Puede que esté ocupada."
+      ],
+      [
+        "May I come in?",
+        "méi ai cam in",
+        "¿Puedo pasar?"
+      ]
+    ],
+    "examples": [
+      [
+        "We might arrive late.",
+        "ui máit arráiv leit",
+        "Puede que lleguemos tarde."
+      ],
+      [
+        "The service may be unavailable.",
+        "de sérvis méi bí anavéilabol",
+        "Puede que el servicio no esté disponible."
+      ],
+      [
+        "May I ask a question?",
+        "méi ai ask a cuéschon",
+        "¿Puedo hacer una pregunta?"
+      ],
+      [
+        "He might not know the answer.",
+        "hi máit not nóu di ánsa",
+        "Puede que él no sepa la respuesta."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I'm not sure. It ___ rain later.",
+          "aim not shúa. it ... réin léita",
+          "No estoy segura. Puede que llueva más tarde."
+        ],
+        "options": [
+          [
+            "mustn't",
+            "másent",
+            "no debe"
+          ],
+          [
+            "might",
+            "máit",
+            "puede que"
+          ],
+          [
+            "has to",
+            "haz tu",
+            "tiene que"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Might expresa incertidumbre."
+      },
+      {
+        "stem": [
+          "May I ___ your name?",
+          "méi ai ... io néim",
+          "¿Puedo preguntarte tu nombre?"
+        ],
+        "options": [
+          [
+            "ask",
+            "ask",
+            "preguntar"
+          ],
+          [
+            "asking",
+            "ásking",
+            "preguntando"
+          ],
+          [
+            "asks",
+            "asks",
+            "pregunta"
+          ]
+        ],
+        "answer": 0,
+        "hint": "May + verbo base."
+      },
+      {
+        "stem": [
+          "The machine might ___ offline.",
+          "de mashín máit ... óflain",
+          "Puede que la máquina esté desconectada."
+        ],
+        "options": [
+          [
+            "is",
+            "iz",
+            "está"
+          ],
+          [
+            "being",
+            "bíing",
+            "estando"
+          ],
+          [
+            "be",
+            "bí",
+            "estar"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Might + be, no is ni being."
+      }
+    ],
+    "production": "Piensa en dos situaciones inciertas de mañana y exprésalas con may o might. Formula una petición formal con May I…?",
+    "takeaway": "May / might → possibility · May I → permission."
+  },
+  "B1.08.G07": {
+    "objective": [
+      "I can ask for permission and respond to requests politely.",
+      "ai can ask fo permíshon an rispónd tu rikuésts poláitli",
+      "Pedir permiso y responder a peticiones con cortesía."
+    ],
+    "visual": [
+      [
+        "Can I…? → everyday permission",
+        "can ai — évridei permíshon",
+        "Can I…? → permiso cotidiano"
+      ],
+      [
+        "Could you…? → polite request",
+        "cud iú — poláit rikuést",
+        "Could you…? → petición cortés"
+      ],
+      [
+        "May I…? → formal permission",
+        "méi ai — fórmal permíshon",
+        "May I…? → permiso formal"
+      ]
+    ],
+    "pattern": "Can I…? y Could I…? piden permiso para hacer tú algo. Can you…? y Could you…? piden que otra persona haga algo. Could suena más cortés en muchos contextos. May I…? es formal. Si no puedes aceptar, ofrece una explicación breve y amable. Para conceder permiso, responde con can: Yes, you can.",
+    "pairs": [
+      [
+        "Can I sit here?",
+        "can ai sit hía",
+        "¿Puedo sentarme aquí?"
+      ],
+      [
+        "Could you show me?",
+        "cud iú shóu mí",
+        "¿Podrías enseñármelo?"
+      ],
+      [
+        "Of course. Go ahead.",
+        "ov cóos. góu ajéd",
+        "Claro. Adelante."
+      ]
+    ],
+    "examples": [
+      [
+        "Could I borrow your pen?",
+        "cud ai bórou io pen",
+        "¿Podría tomar prestado tu bolígrafo?"
+      ],
+      [
+        "Could you send me the file, please?",
+        "cud iú send mí de fáil, plís",
+        "¿Podrías enviarme el archivo, por favor?"
+      ],
+      [
+        "I'm afraid I can't do that.",
+        "aim afréid ai cant du dat",
+        "Me temo que no puedo hacer eso."
+      ],
+      [
+        "May I access the meeting room?",
+        "méi ai ákses de míting rúm",
+        "¿Puedo acceder a la sala de reuniones?"
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "You want to borrow a pen. Which request is suitable?",
+          "iú uont tu bórou a pen. uich rikuést iz sútabol",
+          "Quieres pedir prestado un bolígrafo. ¿Qué petición es adecuada?"
+        ],
+        "options": [
+          [
+            "Can I borrow your pen?",
+            "can ai bórou io pen",
+            "¿Puedo tomar prestado tu bolígrafo?"
+          ],
+          [
+            "I must borrow your pen.",
+            "ai mast bórou io pen",
+            "Debo tomar prestado tu bolígrafo."
+          ],
+          [
+            "You might borrow my pen.",
+            "iú máit bórou mai pen",
+            "Quizá tomes prestado mi bolígrafo."
+          ]
+        ],
+        "answer": 0,
+        "hint": "Can I…? pide permiso para una acción propia."
+      },
+      {
+        "stem": [
+          "Could ___ help me, please?",
+          "cud ... help mí, plís",
+          "¿Podrías ayudarme, por favor?"
+        ],
+        "options": [
+          [
+            "to",
+            "tu",
+            "a"
+          ],
+          [
+            "you",
+            "iú",
+            "tú"
+          ],
+          [
+            "are",
+            "ar",
+            "estás"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Could + sujeto + verbo base."
+      },
+      {
+        "stem": [
+          "A polite refusal is:",
+          "a poláit rifiúsal iz",
+          "Una negativa cortés es:"
+        ],
+        "options": [
+          [
+            "Go ahead.",
+            "góu ajéd",
+            "Adelante."
+          ],
+          [
+            "Of course.",
+            "ov cóos",
+            "Por supuesto."
+          ],
+          [
+            "I'm afraid I can't.",
+            "aim afréid ai cant",
+            "Me temo que no puedo."
+          ]
+        ],
+        "answer": 2,
+        "hint": "I'm afraid suaviza la negativa."
+      }
+    ],
+    "production": "Representa un diálogo corto: pide permiso para usar un ordenador, pide ayuda y responde con una aceptación o una negativa cortés.",
+    "takeaway": "I → permission · You → request."
+  },
+  "B1.08.C01": {
+    "objective": [
+      "I can explain how authentication verifies identity.",
+      "ai can ekspléin háu ozéntikéishon vérifais aidéntiti",
+      "Explicar cómo la autenticación verifica una identidad."
+    ],
+    "visual": [
+      [
+        "Claimed identity → account",
+        "cléimd aidéntiti — acáunt",
+        "Identidad declarada → cuenta"
+      ],
+      [
+        "Evidence → authentication factor",
+        "évidens — ozéntikéishon fákta",
+        "Prueba → factor de autenticación"
+      ],
+      [
+        "Verification → success or failure",
+        "verifikéishon — saksés oo féilia",
+        "Verificación → éxito o fallo"
+      ]
+    ],
+    "pattern": "Authentication verifica que la entidad que intenta acceder corresponde a la identidad declarada. A password es algo que sabes; un dispositivo o llave de seguridad puede ser algo que tienes; un rasgo biométrico, algo que eres. Multi-factor authentication (MFA) combina factores de categorías distintas. Dos contraseñas no constituyen MFA. El resultado de autenticarse no determina por sí solo qué operaciones están permitidas.",
+    "pairs": [
+      [
+        "Something you know.",
+        "sámzing iú nóu",
+        "Algo que sabes."
+      ],
+      [
+        "Something you have.",
+        "sámzing iú hav",
+        "Algo que tienes."
+      ],
+      [
+        "Something you are.",
+        "sámzing iú ar",
+        "Algo que eres."
+      ]
+    ],
+    "examples": [
+      [
+        "Users must verify their identity.",
+        "iúzas mast vérifai dea aidéntiti",
+        "Los usuarios deben verificar su identidad."
+      ],
+      [
+        "You can use a security key.",
+        "iú can iúz a sikiúriti kí",
+        "Puedes utilizar una llave de seguridad."
+      ],
+      [
+        "The authentication attempt failed.",
+        "di ozéntikéishon atémpt féild",
+        "El intento de autenticación falló."
+      ],
+      [
+        "Users shouldn't share their credentials.",
+        "iúzas shúdent shéa dea credénshals",
+        "Los usuarios no deberían compartir sus credenciales."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Authentication verifies a user's ___.",
+          "ozéntikéishon vérifais a iúzas ...",
+          "La autenticación verifica la identidad de un usuario."
+        ],
+        "options": [
+          [
+            "deadline",
+            "dédlain",
+            "fecha límite"
+          ],
+          [
+            "identity",
+            "aidéntiti",
+            "identidad"
+          ],
+          [
+            "folder size",
+            "fóulda sáiz",
+            "tamaño de carpeta"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Authentication verifica la identidad."
+      },
+      {
+        "stem": [
+          "A password and a physical security key represent ___ factor categories.",
+          "a pásuéd an a físikal sikiúriti kí reprizént ... fákta cátigoris",
+          "Una contraseña y una llave de seguridad física representan categorías distintas de factores."
+        ],
+        "options": [
+          [
+            "different",
+            "dífrent",
+            "distintas"
+          ],
+          [
+            "no",
+            "nóu",
+            "ninguna"
+          ],
+          [
+            "identical",
+            "aidéntikal",
+            "idénticas"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Una contraseña es algo que sabes; la llave es algo que tienes."
+      },
+      {
+        "stem": [
+          "Users ___ share their passwords. It is prohibited.",
+          "iúzas ... shéa dea pásuéds. it iz proibítid",
+          "Los usuarios no deben compartir sus contraseñas. Está prohibido."
+        ],
+        "options": [
+          [
+            "don't have to",
+            "dóunt hav tu",
+            "no tienen que"
+          ],
+          [
+            "may",
+            "méi",
+            "pueden"
+          ],
+          [
+            "mustn't",
+            "másent",
+            "no deben"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Mustn't expresa una prohibición."
+      }
+    ],
+    "production": "Dibuja una cuenta ficticia y dos factores de categorías distintas. Explica oralmente cómo se verifica la identidad con must y can. No utilices credenciales reales.",
+    "takeaway": "Authentication → Who are you?"
+  },
+  "B1.08.C02": {
+    "objective": [
+      "I can distinguish authentication from authorisation.",
+      "ai can distínguish ozéntikéishon from ozoraizéishon",
+      "Distinguir autenticación de autorización."
+    ],
+    "visual": [
+      [
+        "Authentication → verify identity",
+        "ozéntikéishon — vérifai aidéntiti",
+        "Autenticación → verificar identidad"
+      ],
+      [
+        "Authorisation → check permissions",
+        "ozoraizéishon — chek permíshons",
+        "Autorización → comprobar permisos"
+      ],
+      [
+        "Decision → allow or deny",
+        "disíshon — aláu oo dinái",
+        "Decisión → permitir o denegar"
+      ]
+    ],
+    "pattern": "Authorisation (ortografía británica; authorization en inglés estadounidense) determina si una entidad puede realizar una operación sobre un recurso conforme a una política. Authentication responde a quién eres; authorisation, qué se te permite hacer. Estar autenticada no supone que tengas permiso para todos los recursos. Allow indica permiso y deny indica denegación.",
+    "pairs": [
+      [
+        "The user is authenticated.",
+        "de iúza iz ozéntikéitid",
+        "El usuario está autenticado."
+      ],
+      [
+        "The request is authorised.",
+        "de rikuést iz ózoraizd",
+        "La solicitud está autorizada."
+      ],
+      [
+        "Access is denied.",
+        "ákses iz dináid",
+        "Se ha denegado el acceso."
+      ]
+    ],
+    "examples": [
+      [
+        "An authenticated user may not have permission to edit files.",
+        "an ozéntikéitid iúza méi not hav permíshon tu édit fáils",
+        "Puede que un usuario autenticado no tenga permiso para editar archivos."
+      ],
+      [
+        "The system must check permissions.",
+        "de sístem mast chek permíshons",
+        "El sistema debe comprobar los permisos."
+      ],
+      [
+        "Only authorised users can view this report.",
+        "óunli ózoraizd iúzas can viú dis ripót",
+        "Solo los usuarios autorizados pueden ver este informe."
+      ],
+      [
+        "A user can sign in but can't access every resource.",
+        "a iúza can sáin in bat cant ákses évri risóos",
+        "Un usuario puede iniciar sesión, pero no puede acceder a todos los recursos."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Which process determines whether a user may edit a file?",
+          "uich próuses ditérmins uéda a iúza méi édit a fáil",
+          "¿Qué proceso determina si un usuario puede editar un archivo?"
+        ],
+        "options": [
+          [
+            "Authentication.",
+            "ozéntikéishon",
+            "Autenticación."
+          ],
+          [
+            "Compression.",
+            "compréshon",
+            "Compresión."
+          ],
+          [
+            "Authorisation.",
+            "ozoraizéishon",
+            "Autorización."
+          ]
+        ],
+        "answer": 2,
+        "hint": "Authorisation decide qué operación está permitida."
+      },
+      {
+        "stem": [
+          "The request is not permitted. Access is ___.",
+          "de rikuést iz not permítid. ákses iz ...",
+          "La solicitud no está permitida. Se deniega el acceso."
+        ],
+        "options": [
+          [
+            "denied",
+            "dináid",
+            "denegado"
+          ],
+          [
+            "allowed",
+            "aláud",
+            "permitido"
+          ],
+          [
+            "scheduled",
+            "shédiuld",
+            "programado"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Denied significa denegado."
+      },
+      {
+        "stem": [
+          "The system must ___ the user's permissions.",
+          "de sístem mast ... de iúzas permíshons",
+          "El sistema debe comprobar los permisos del usuario."
+        ],
+        "options": [
+          [
+            "checks",
+            "cheks",
+            "comprueba"
+          ],
+          [
+            "check",
+            "chek",
+            "comprobar"
+          ],
+          [
+            "checking",
+            "chéking",
+            "comprobando"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Must + verbo base."
+      }
+    ],
+    "production": "Imagina que una usuaria ha iniciado sesión en una aplicación ficticia. Puede leer un informe pero no editarlo. Explica la diferencia entre ambos procesos y las decisiones de acceso en tres frases en inglés.",
+    "takeaway": "Authentication → identity · Authorisation → permission."
+  },
+  "B1.08.C03": {
+    "objective": [
+      "I can describe access permissions and the principle of least privilege.",
+      "ai can diskráib ákses permíshons an de príncipol ov líst prívilich",
+      "Describir permisos de acceso y el principio de mínimo privilegio."
+    ],
+    "visual": [
+      [
+        "Subject → user or service",
+        "sábdyekt — iúza oo sérvis",
+        "Sujeto → usuario o servicio"
+      ],
+      [
+        "Resource → file or system",
+        "risóos — fáil oo sístem",
+        "Recurso → archivo o sistema"
+      ],
+      [
+        "Permission → read / write / execute",
+        "permíshon — ríd / ráit / éksikiut",
+        "Permiso → leer / escribir / ejecutar"
+      ]
+    ],
+    "pattern": "Access permissions indican qué acciones se permiten sobre un recurso. Read permite leer, write permite modificar y execute permite ejecutar cuando el sistema lo contempla. A role agrupa responsabilidades y puede agrupar permisos. Least privilege consiste en conceder solo los privilegios necesarios para las tareas autorizadas. Una respuesta de acceso depende de la política efectiva, no solo del nombre de un rol.",
+    "pairs": [
+      [
+        "Read-only access.",
+        "ríd óunli ákses",
+        "Acceso de solo lectura."
+      ],
+      [
+        "Write permission.",
+        "ráit permíshon",
+        "Permiso de escritura."
+      ],
+      [
+        "Least privilege.",
+        "líst prívilich",
+        "Mínimo privilegio."
+      ]
+    ],
+    "examples": [
+      [
+        "An auditor may need read-only access.",
+        "an ódita méi níd ríd óunli ákses",
+        "Una auditora puede necesitar acceso de solo lectura."
+      ],
+      [
+        "Editors can modify this document.",
+        "éditas can módifai dis dókiumant",
+        "Los editores pueden modificar este documento."
+      ],
+      [
+        "Users mustn't access restricted files without permission.",
+        "iúzas másent ákses ristríktid fáils uidáut permíshon",
+        "Los usuarios no deben acceder a archivos restringidos sin permiso."
+      ],
+      [
+        "We should grant only the necessary permissions.",
+        "ui shud grant óunli de nésesari permíshons",
+        "Deberíamos conceder únicamente los permisos necesarios."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "A user can view the file but not modify it. They have ___ access.",
+          "a iúza can viú de fáil bat not módifai it. déi hav ... ákses",
+          "Un usuario puede ver el archivo, pero no modificarlo. Tiene acceso de solo lectura."
+        ],
+        "options": [
+          [
+            "write",
+            "ráit",
+            "escritura"
+          ],
+          [
+            "read-only",
+            "ríd óunli",
+            "solo lectura"
+          ],
+          [
+            "unrestricted",
+            "anristríktid",
+            "sin restricciones"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Read-only no concede escritura."
+      },
+      {
+        "stem": [
+          "Least privilege means granting ___.",
+          "líst prívilich míns gránting ...",
+          "Mínimo privilegio significa conceder únicamente los permisos necesarios."
+        ],
+        "options": [
+          [
+            "all permissions",
+            "ól permíshons",
+            "todos los permisos"
+          ],
+          [
+            "random permissions",
+            "rándom permíshons",
+            "permisos aleatorios"
+          ],
+          [
+            "only necessary permissions",
+            "óunli nésesari permíshons",
+            "solo los permisos necesarios"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Se limita el acceso a lo necesario para las tareas autorizadas."
+      },
+      {
+        "stem": [
+          "If editing the report is prohibited, the auditor ___ edit it.",
+          "if éditing de ripót iz proibítid, di ódita ... édit it",
+          "Si editar el informe está prohibido, la auditora no debe editarlo."
+        ],
+        "options": [
+          [
+            "mustn't",
+            "másent",
+            "no debe"
+          ],
+          [
+            "must",
+            "mast",
+            "debe"
+          ],
+          [
+            "doesn't have to",
+            "dásent hav tu",
+            "no tiene que"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Mustn't expresa prohibición; doesn't have to expresa que no es necesario."
+      }
+    ],
+    "production": "Crea una matriz ficticia con dos roles (auditor y editor) y dos acciones (read y write). Asigna los permisos mínimos necesarios y explica quién can, can't y mustn't realizar cada acción. No modifiques sistemas reales.",
+    "takeaway": "Subject + resource + action → permission."
+  },
+  "B1.08.CP": {
+    "objective": [
+      "I can explain abilities, obligations and access rules.",
+      "ai can ekspléin abílitis, obliguéishons an ákses rúls",
+      "Explicar capacidades, obligaciones y reglas de acceso."
+    ],
+    "visual": [
+      [
+        "Can / could → ability and requests",
+        "can / cud — abíliti an rikuésts",
+        "Can / could → capacidad y peticiones"
+      ],
+      [
+        "Must / have to / should → rules and advice",
+        "mast / hav tu / shud — rúls an adváis",
+        "Must / have to / should → normas y consejos"
+      ],
+      [
+        "May / might → possibility",
+        "méi / máit — posibíliti",
+        "May / might → posibilidad"
+      ]
+    ],
+    "pattern": "Elige el modal por su significado: can para capacidad o permiso, could para capacidad pasada o peticiones corteses, must y have to para obligaciones, mustn't para prohibiciones, don't have to para opciones, should para recomendaciones y may/might para posibilidades. En seguridad, identifica primero la entidad y distingue después las operaciones autorizadas sobre cada recurso.",
+    "pairs": [
+      [
+        "You must verify your identity.",
+        "iú mast vérifai io aidéntiti",
+        "Debes verificar tu identidad."
+      ],
+      [
+        "You don't have to print the report.",
+        "iú dóunt hav tu print de ripót",
+        "No tienes que imprimir el informe."
+      ],
+      [
+        "You mustn't edit the report without permission.",
+        "iú másent édit de ripót uidáut permíshon",
+        "No debes editar el informe sin permiso."
+      ]
+    ],
+    "examples": [
+      [
+        "I could read English when I was young.",
+        "ai cud ríd ínglish uen ai uoz yang",
+        "Sabía leer inglés cuando era joven."
+      ],
+      [
+        "Could you help me, please?",
+        "cud iú help mí, plís",
+        "¿Podrías ayudarme, por favor?"
+      ],
+      [
+        "The service might be unavailable.",
+        "de sérvis máit bí anavéilabol",
+        "Puede que el servicio no esté disponible."
+      ],
+      [
+        "We should review the user's permissions.",
+        "ui shud riviú de iúzas permíshons",
+        "Deberíamos revisar los permisos del usuario."
+      ],
+      [
+        "The auditor can read but can't edit the report.",
+        "di ódita can ríd bat cant édit de ripót",
+        "La auditora puede leer el informe, pero no puede editarlo."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "She can ___ the documentation.",
+          "shi can ... de dokiumentéishon",
+          "Ella puede leer la documentación."
+        ],
+        "options": [
+          [
+            "read",
+            "ríd",
+            "leer"
+          ],
+          [
+            "reads",
+            "rídz",
+            "lee"
+          ],
+          [
+            "reading",
+            "ríding",
+            "leyendo"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Can + verbo base."
+      },
+      {
+        "stem": [
+          "Registration is optional. You ___ register.",
+          "redyistréishon iz ópshonal. iú ... rédyista",
+          "El registro es opcional. No tienes que registrarte."
+        ],
+        "options": [
+          [
+            "must",
+            "mast",
+            "debes"
+          ],
+          [
+            "mustn't",
+            "másent",
+            "no debes"
+          ],
+          [
+            "don't have to",
+            "dóunt hav tu",
+            "no tienes que"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Don't have to indica que algo es opcional."
+      },
+      {
+        "stem": [
+          "It is only a recommendation. You ___ review your notes.",
+          "it iz óunli a recomendéishon. iú ... riviú io nóuts",
+          "Es solo una recomendación. Deberías repasar tus notas."
+        ],
+        "options": [
+          [
+            "shouldn't",
+            "shúdent",
+            "no deberías"
+          ],
+          [
+            "should",
+            "shud",
+            "deberías"
+          ],
+          [
+            "mustn't",
+            "másent",
+            "no debes"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Should expresa un consejo."
+      },
+      {
+        "stem": [
+          "We aren't sure. The server ___ be offline.",
+          "ui arnt shúa. de sérva ... bí óflain",
+          "No estamos seguras. Puede que el servidor esté desconectado."
+        ],
+        "options": [
+          [
+            "might",
+            "máit",
+            "puede que"
+          ],
+          [
+            "has to",
+            "haz tu",
+            "tiene que"
+          ],
+          [
+            "is",
+            "iz",
+            "está"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Might expresa posibilidad."
+      },
+      {
+        "stem": [
+          "Which process verifies identity?",
+          "uich próuses vérifais aidéntiti",
+          "¿Qué proceso verifica la identidad?"
+        ],
+        "options": [
+          [
+            "Authorisation.",
+            "ozoraizéishon",
+            "Autorización."
+          ],
+          [
+            "Authentication.",
+            "ozéntikéishon",
+            "Autenticación."
+          ],
+          [
+            "File compression.",
+            "fáil compréshon",
+            "Compresión de archivos."
+          ]
+        ],
+        "answer": 1,
+        "hint": "Authentication verifica identidad."
+      },
+      {
+        "stem": [
+          "An auditor only needs to read a file. Which permission follows least privilege?",
+          "an ódita óunli níds tu ríd a fáil. uich permíshon fólous líst prívilich",
+          "Una auditora solo necesita leer un archivo. ¿Qué permiso sigue el mínimo privilegio?"
+        ],
+        "options": [
+          [
+            "Full administrative access.",
+            "ful adminístrativ ákses",
+            "Acceso administrativo completo."
+          ],
+          [
+            "Write access.",
+            "ráit ákses",
+            "Acceso de escritura."
+          ],
+          [
+            "Read-only access.",
+            "ríd óunli ákses",
+            "Acceso de solo lectura."
+          ]
+        ],
+        "answer": 2,
+        "hint": "Concede únicamente lo necesario para la tarea autorizada."
+      }
+    ],
+    "production": "Imagina que explicas a una compañera las normas de acceso a un laboratorio ficticio. Expresa una capacidad, una obligación, una prohibición, una acción opcional, un consejo y una posibilidad. Pídele ayuda cortésmente. Termina explicando la diferencia entre autenticación y autorización y qué permisos necesita una auditora para leer un informe.",
+    "takeaway": "Ability → rules → identity → permissions."
   }
 };
