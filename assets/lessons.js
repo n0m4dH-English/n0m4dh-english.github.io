@@ -13434,5 +13434,1694 @@ window.NHE_LESSONS = {
     ],
     "production": "Imagina que explicas a una compañera las normas de acceso a un laboratorio ficticio. Expresa una capacidad, una obligación, una prohibición, una acción opcional, un consejo y una posibilidad. Pídele ayuda cortésmente. Termina explicando la diferencia entre autenticación y autorización y qué permisos necesita una auditora para leer un informe.",
     "takeaway": "Ability → rules → identity → permissions."
+  },
+  "B1.09.G01": {
+    "objective": [
+      "I can describe people, places and objects.",
+      "ai can diskráib pípol, pléisis an óbyekts",
+      "Describir personas, lugares y objetos."
+    ],
+    "visual": [
+      [
+        "Adjective + noun",
+        "ádyektiv plas náun",
+        "Adjetivo + sustantivo"
+      ],
+      [
+        "Subject + be + adjective",
+        "sábdyekt plas bí plas ádyektiv",
+        "Sujeto + be + adjetivo"
+      ],
+      [
+        "One small room / two small rooms",
+        "uan smól rúm / tú smól rúms",
+        "Una habitación pequeña / dos habitaciones pequeñas"
+      ]
+    ],
+    "pattern": "Los adjetivos describen características. Antes de un sustantivo, suelen situarse entre el determinante y el nombre; después de be, describen el sujeto. No cambian por género ni número. También pueden aparecer después de verbos como look, feel o seem.",
+    "pairs": [
+      [
+        "A quiet room.",
+        "a cuáiet rúm",
+        "Una habitación tranquila."
+      ],
+      [
+        "The room is quiet.",
+        "de rúm iz cuáiet",
+        "La habitación es tranquila."
+      ],
+      [
+        "They look tired.",
+        "déi luk táiad",
+        "Parecen cansadas."
+      ]
+    ],
+    "examples": [
+      [
+        "She is a friendly person.",
+        "shi iz a fréndli pérson",
+        "Es una persona amable."
+      ],
+      [
+        "These bags are heavy.",
+        "díiz bags ar hévi",
+        "Estas bolsas son pesadas."
+      ],
+      [
+        "The instructions seem clear.",
+        "di instrákshons sím clía",
+        "Las instrucciones parecen claras."
+      ],
+      [
+        "The server is reliable.",
+        "de sérva iz riláiabol",
+        "El servidor es fiable."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "We live in a ___ house.",
+          "ui liv in a ... háus",
+          "Vivimos en una casa pequeña."
+        ],
+        "options": [
+          [
+            "small",
+            "smól",
+            "pequeña"
+          ],
+          [
+            "smalls",
+            "smóls",
+            "forma incorrecta"
+          ],
+          [
+            "smallly",
+            "smólli",
+            "forma incorrecta"
+          ]
+        ],
+        "answer": 0,
+        "hint": "El adjetivo va antes del sustantivo y no cambia."
+      },
+      {
+        "stem": [
+          "These boxes ___ heavy.",
+          "díiz bóksis ... hévi",
+          "Estas cajas son pesadas."
+        ],
+        "options": [
+          [
+            "is",
+            "iz",
+            "es"
+          ],
+          [
+            "are",
+            "ar",
+            "son"
+          ],
+          [
+            "has",
+            "haz",
+            "tiene"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Boxes es plural: are."
+      },
+      {
+        "stem": [
+          "Choose the correct phrase.",
+          "chúz de corékt fréiz",
+          "Elige la expresión correcta."
+        ],
+        "options": [
+          [
+            "a room quiet",
+            "a rúm cuáiet",
+            "orden incorrecto"
+          ],
+          [
+            "two rooms quiets",
+            "tú rúms cuáiets",
+            "forma incorrecta"
+          ],
+          [
+            "two quiet rooms",
+            "tú cuáiet rúms",
+            "dos habitaciones tranquilas"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Adjetivo invariable antes del sustantivo."
+      }
+    ],
+    "production": "Describe tres objetos que tienes cerca, primero con adjetivo + sustantivo y luego con be + adjetivo.",
+    "takeaway": "Describe → adjective + noun / be + adjective."
+  },
+  "B1.09.G02": {
+    "objective": [
+      "I can put common adjectives in a natural order.",
+      "ai can put cómon ádyektivs in a náchral óda",
+      "Ordenar varios adjetivos de forma natural."
+    ],
+    "visual": [
+      [
+        "Opinion → size → age",
+        "opínion — sáiz — éich",
+        "Opinión → tamaño → edad"
+      ],
+      [
+        "Shape → colour → origin",
+        "shéip — cála — óridyin",
+        "Forma → color → origen"
+      ],
+      [
+        "Material → purpose → noun",
+        "matírial — pérpas — náun",
+        "Material → finalidad → sustantivo"
+      ]
+    ],
+    "pattern": "Cuando coinciden varios adjetivos, suele aparecer primero la opinión y después las características observables, en el orden aproximado indicado. No es una regla inflexible: el énfasis y las expresiones establecidas pueden alterar el orden. En conversación normalmente bastan uno o dos adjetivos. El sustantivo de finalidad, como laptop en laptop bag, va cerca del nombre principal.",
+    "pairs": [
+      [
+        "A lovely small café.",
+        "a lávli smól cáfei",
+        "Una cafetería pequeña y encantadora."
+      ],
+      [
+        "An old wooden table.",
+        "an óuld úden téibol",
+        "Una mesa antigua de madera."
+      ],
+      [
+        "A small black laptop bag.",
+        "a smól blak láptop bag",
+        "Una bolsa pequeña y negra para portátil."
+      ]
+    ],
+    "examples": [
+      [
+        "She bought a beautiful blue dress.",
+        "shi bót a biútiful blú dres",
+        "Compró un vestido azul precioso."
+      ],
+      [
+        "We found a large rectangular box.",
+        "ui fáund a larch rectánguiula boks",
+        "Encontramos una caja grande rectangular."
+      ],
+      [
+        "He uses a new Japanese laptop.",
+        "hi iúzis a niú dyapaníis láptop",
+        "Utiliza un portátil japonés nuevo."
+      ],
+      [
+        "That's a useful little tool.",
+        "dats a iúsful lítol túl",
+        "Esa es una herramienta pequeña y útil."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Choose the natural order.",
+          "chúz de náchral óda",
+          "Elige el orden natural."
+        ],
+        "options": [
+          [
+            "a blue beautiful dress",
+            "a blú biútiful dres",
+            "orden poco natural"
+          ],
+          [
+            "a beautiful blue dress",
+            "a biútiful blú dres",
+            "un vestido azul precioso"
+          ],
+          [
+            "a dress blue beautiful",
+            "a dres blú biútiful",
+            "orden incorrecto"
+          ]
+        ],
+        "answer": 1,
+        "hint": "La opinión suele preceder al color y ambos adjetivos van antes del sustantivo."
+      },
+      {
+        "stem": [
+          "Choose the natural phrase.",
+          "chúz de náchral fréiz",
+          "Elige la expresión natural."
+        ],
+        "options": [
+          [
+            "a wooden old chair",
+            "a úden óuld chéa",
+            "orden poco natural"
+          ],
+          [
+            "a chair old wooden",
+            "a chéa óuld úden",
+            "orden incorrecto"
+          ],
+          [
+            "an old wooden chair",
+            "an óuld úden chéa",
+            "una silla antigua de madera"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Edad antes de material; adjetivos antes del nombre."
+      },
+      {
+        "stem": [
+          "Which phrase sounds natural?",
+          "uich fréiz sáunds náchral",
+          "¿Qué expresión suena natural?"
+        ],
+        "options": [
+          [
+            "a small black bag",
+            "a smól blak bag",
+            "una bolsa pequeña negra"
+          ],
+          [
+            "a black small bag",
+            "a blak smól bag",
+            "orden poco natural"
+          ],
+          [
+            "a bag small black",
+            "a bag smól blak",
+            "orden incorrecto"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Tamaño antes del color."
+      }
+    ],
+    "production": "Elige un objeto real e imagina que lo describes en una tienda. Escribe dos descripciones con dos adjetivos en orden natural.",
+    "takeaway": "Opinion → characteristics → noun."
+  },
+  "B1.09.G03": {
+    "objective": [
+      "I can compare two things using comparative adjectives.",
+      "ai can compéa tú zings iúsing compárativ ádyektivs",
+      "Comparar dos elementos usando comparativos."
+    ],
+    "visual": [
+      [
+        "Short adjective → -er + than",
+        "short ádyektiv — er plas dan",
+        "Adjetivo corto → -er + que"
+      ],
+      [
+        "Long adjective → more + adjective + than",
+        "long ádyektiv — móo plas ádyektiv plas dan",
+        "Adjetivo largo → more + adjetivo + que"
+      ],
+      [
+        "Good → better / bad → worse",
+        "gud — béta / bad — uérs",
+        "Bueno → mejor / malo → peor"
+      ]
+    ],
+    "pattern": "Muchos adjetivos de una sílaba toman -er; los largos suelen usar more. Si termina en -e, añade -r; si termina en consonante + y, cambia y por i antes de -er (easy → easier); en monosílabos como big se duplica la consonante final. Algunos bisílabos admiten ambas formas. Good y bad son irregulares. No combines more con -er.",
+    "pairs": [
+      [
+        "Fast → faster.",
+        "fast — fásta",
+        "Rápido → más rápido."
+      ],
+      [
+        "Easy → easier.",
+        "ísi — ísia",
+        "Fácil → más fácil."
+      ],
+      [
+        "Expensive → more expensive.",
+        "ikspénsiv — móo ikspénsiv",
+        "Caro → más caro."
+      ]
+    ],
+    "examples": [
+      [
+        "This laptop is lighter than mine.",
+        "dis láptop iz láita dan main",
+        "Este portátil pesa menos que el mío."
+      ],
+      [
+        "The new route is safer than the old one.",
+        "de niú rút iz séifa dan di óuld uan",
+        "La nueva ruta es más segura que la antigua."
+      ],
+      [
+        "This book is more interesting than that one.",
+        "dis buk iz móo íntresting dan dat uan",
+        "Este libro es más interesante que aquel."
+      ],
+      [
+        "Today's weather is better than yesterday's.",
+        "tudéis uéda iz béta dan yéstadeis",
+        "El tiempo de hoy es mejor que el de ayer."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "This room is ___ than that one.",
+          "dis rúm iz ... dan dat uan",
+          "Esta habitación es más grande que aquella."
+        ],
+        "options": [
+          [
+            "more big",
+            "móo big",
+            "forma incorrecta"
+          ],
+          [
+            "biger",
+            "bíga",
+            "forma incorrecta"
+          ],
+          [
+            "bigger",
+            "bíga",
+            "más grande"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Big duplica g y añade -er."
+      },
+      {
+        "stem": [
+          "The new method is ___ efficient than the old one.",
+          "de niú mézod iz ... ifíshent dan di óuld uan",
+          "El nuevo método es más eficiente que el anterior."
+        ],
+        "options": [
+          [
+            "more",
+            "móo",
+            "más"
+          ],
+          [
+            "most",
+            "móust",
+            "el más"
+          ],
+          [
+            "efficienter",
+            "ifíshenta",
+            "forma incorrecta"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Efficient forma el comparativo con more."
+      },
+      {
+        "stem": [
+          "This solution is ___ than the previous one. (good)",
+          "dis solúshon iz ... dan de prívius uan. (gud)",
+          "Esta solución es mejor que la anterior."
+        ],
+        "options": [
+          [
+            "gooder",
+            "gúda",
+            "forma incorrecta"
+          ],
+          [
+            "better",
+            "béta",
+            "mejor"
+          ],
+          [
+            "best",
+            "best",
+            "el mejor"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Good → better."
+      }
+    ],
+    "production": "Compara dos portátiles, dos lugares o dos actividades con tres adjetivos diferentes, incluido uno irregular.",
+    "takeaway": "Two things → comparative + than."
+  },
+  "B1.09.G04": {
+    "objective": [
+      "I can identify the highest or lowest degree in a group.",
+      "ai can aidéntifai de háiest oo lóuest digrí in a grup",
+      "Identificar el grado máximo o mínimo dentro de un grupo."
+    ],
+    "visual": [
+      [
+        "Short adjective → the + -est",
+        "short ádyektiv — de plas est",
+        "Adjetivo corto → the + -est"
+      ],
+      [
+        "Long adjective → the most + adjective",
+        "long ádyektiv — de móust plas ádyektiv",
+        "Adjetivo largo → the most + adjetivo"
+      ],
+      [
+        "Good → the best / bad → the worst",
+        "gud — de best / bad — de uérst",
+        "Bueno → el mejor / malo → el peor"
+      ]
+    ],
+    "pattern": "El superlativo sitúa un elemento en el extremo de un grupo. Se suele usar the + adjetivo corto terminado en -est, o the most + adjetivo largo. Para el extremo inferior se usa the least + adjetivo. Se aplican cambios ortográficos semejantes a los del comparativo. Define el grupo con in, of o una expresión equivalente; no confundas better (comparativo) con best (superlativo).",
+    "pairs": [
+      [
+        "Tall → the tallest.",
+        "tól — de tólest",
+        "Alto → el más alto."
+      ],
+      [
+        "Useful → the most useful.",
+        "iúsful — de móust iúsful",
+        "Útil → el más útil."
+      ],
+      [
+        "Bad → the worst.",
+        "bad — de uérst",
+        "Malo → el peor."
+      ]
+    ],
+    "examples": [
+      [
+        "This is the smallest box in the shop.",
+        "dis iz de smólest boks in de shop",
+        "Esta es la caja más pequeña de la tienda."
+      ],
+      [
+        "It's the most expensive option.",
+        "its de móust ikspénsiv ópshon",
+        "Es la opción más cara."
+      ],
+      [
+        "That is the least risky of the three options.",
+        "dat iz de líst ríski ov de zrí ópshons",
+        "Esa es la menos arriesgada de las tres opciones."
+      ],
+      [
+        "She chose the best tool for the task.",
+        "shi chóuz de best túl fo de task",
+        "Eligió la mejor herramienta para la tarea."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "This is the ___ building in town. (tall)",
+          "dis iz de ... bílding in táun. (tól)",
+          "Este es el edificio más alto de la ciudad."
+        ],
+        "options": [
+          [
+            "taller",
+            "tóla",
+            "más alto que"
+          ],
+          [
+            "tallest",
+            "tólest",
+            "el más alto"
+          ],
+          [
+            "most tall",
+            "móust tól",
+            "forma poco natural"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Tall → tallest."
+      },
+      {
+        "stem": [
+          "It's the ___ interesting book in the library.",
+          "its de ... íntresting buk in de láibrari",
+          "Es el libro más interesante de la biblioteca."
+        ],
+        "options": [
+          [
+            "more",
+            "móo",
+            "más"
+          ],
+          [
+            "much",
+            "mach",
+            "mucho"
+          ],
+          [
+            "most",
+            "móust",
+            "el más"
+          ]
+        ],
+        "answer": 2,
+        "hint": "The most + adjetivo largo."
+      },
+      {
+        "stem": [
+          "Which word completes 'the ___ option' if the adjective is good?",
+          "uich uérd complíts de ... ópshon if di ádyektiv iz gud",
+          "¿Qué palabra completa la mejor opción?"
+        ],
+        "options": [
+          [
+            "best",
+            "best",
+            "mejor"
+          ],
+          [
+            "better",
+            "béta",
+            "mejor que"
+          ],
+          [
+            "goodest",
+            "gúdest",
+            "forma incorrecta"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Good → better → best."
+      }
+    ],
+    "production": "Escoge tres opciones imaginarias y explica cuál es la más barata, la más útil y la mejor para ti.",
+    "takeaway": "Group → the highest or lowest degree."
+  },
+  "B1.09.G05": {
+    "objective": [
+      "I can express equality and differences with as... as.",
+      "ai can iksprés icuóliti an dífrensis uiz as as",
+      "Expresar igualdad y diferencias con as... as."
+    ],
+    "visual": [
+      [
+        "As + adjective + as → equality",
+        "as plas ádyektiv plas as — icuóliti",
+        "Tan + adjetivo + como → igualdad"
+      ],
+      [
+        "Not as + adjective + as → lower degree",
+        "not as plas ádyektiv plas as — lóua digrí",
+        "No tan + adjetivo + como → grado inferior"
+      ],
+      [
+        "As much / as many → quantity",
+        "as mach / as méni — cuóntiti",
+        "Tanto / tantos como → cantidad"
+      ]
+    ],
+    "pattern": "Usa as + adjetivo en grado positivo + as para indicar igualdad en una característica: no utilices -er ni more en este patrón. Not as... as indica que el primer elemento no alcanza el mismo grado. As much as se usa con cantidades incontables y as many as con contables en plural.",
+    "pairs": [
+      [
+        "As fast as.",
+        "as fast as",
+        "Tan rápido como."
+      ],
+      [
+        "Not as heavy as.",
+        "not as hévi as",
+        "No tan pesado como."
+      ],
+      [
+        "As many files as.",
+        "as méni fáils as",
+        "Tantos archivos como."
+      ]
+    ],
+    "examples": [
+      [
+        "This room is as bright as that one.",
+        "dis rúm iz as bráit as dat uan",
+        "Esta habitación es tan luminosa como aquella."
+      ],
+      [
+        "My phone isn't as old as yours.",
+        "mai fóun ízent as óuld as ióz",
+        "Mi móvil no es tan antiguo como el tuyo."
+      ],
+      [
+        "We have as much time as yesterday.",
+        "ui hav as mach táim as yéstadei",
+        "Tenemos tanto tiempo como ayer."
+      ],
+      [
+        "This device has as many ports as the other one.",
+        "dis diváis haz as méni póots as di áda uan",
+        "Este dispositivo tiene tantos puertos como el otro."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "This train is as ___ as the bus.",
+          "dis tréin iz as ... as de bas",
+          "Este tren es tan rápido como el autobús."
+        ],
+        "options": [
+          [
+            "fast",
+            "fast",
+            "rápido"
+          ],
+          [
+            "faster",
+            "fásta",
+            "más rápido"
+          ],
+          [
+            "fastest",
+            "fástest",
+            "el más rápido"
+          ]
+        ],
+        "answer": 0,
+        "hint": "As... as usa el adjetivo base."
+      },
+      {
+        "stem": [
+          "We don't have as ___ space as they do.",
+          "ui dóunt hav as ... spéis as déi du",
+          "No tenemos tanto espacio como ellos."
+        ],
+        "options": [
+          [
+            "many",
+            "méni",
+            "tantos"
+          ],
+          [
+            "much",
+            "mach",
+            "tanto"
+          ],
+          [
+            "more",
+            "móo",
+            "más"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Space es incontable aquí."
+      },
+      {
+        "stem": [
+          "She isn't as tall ___ her sister.",
+          "shi ízent as tól ... her sísta",
+          "No es tan alta como su hermana."
+        ],
+        "options": [
+          [
+            "than",
+            "dan",
+            "que"
+          ],
+          [
+            "like",
+            "láik",
+            "como"
+          ],
+          [
+            "as",
+            "as",
+            "como"
+          ]
+        ],
+        "answer": 2,
+        "hint": "La segunda parte del patrón es as."
+      }
+    ],
+    "production": "Compara dos dispositivos o dos lugares. Expresa una igualdad, una diferencia y una cantidad igual.",
+    "takeaway": "As + base adjective + as."
+  },
+  "B1.09.G06": {
+    "objective": [
+      "I can describe excess and sufficiency with too and enough.",
+      "ai can diskráib iksés an safíshensi uiz tú an ináf",
+      "Expresar exceso y suficiencia con too y enough."
+    ],
+    "visual": [
+      [
+        "Too + adjective → excessive",
+        "tú plas ádyektiv — iksésiv",
+        "Demasiado + adjetivo → exceso"
+      ],
+      [
+        "Adjective + enough → sufficient",
+        "ádyektiv plas ináf — safíshent",
+        "Adjetivo + suficiente → suficiencia"
+      ],
+      [
+        "Enough + noun → sufficient quantity",
+        "ináf plas náun — safíshent cuóntiti",
+        "Suficiente + sustantivo → cantidad suficiente"
+      ]
+    ],
+    "pattern": "Too antes de un adjetivo señala un exceso respecto a una necesidad, no simplemente intensidad (very). Enough va después de los adjetivos y antes de los sustantivos. Not enough expresa insuficiencia. Podemos añadir to + verbo base para indicar la finalidad o consecuencia.",
+    "pairs": [
+      [
+        "Too loud.",
+        "tú láud",
+        "Demasiado ruidoso."
+      ],
+      [
+        "Quiet enough.",
+        "cuáiet ináf",
+        "Lo bastante tranquilo."
+      ],
+      [
+        "Enough space.",
+        "ináf spéis",
+        "Suficiente espacio."
+      ]
+    ],
+    "examples": [
+      [
+        "The bag is too heavy to carry.",
+        "de bag iz tú hévi tu cári",
+        "La bolsa pesa demasiado para llevarla."
+      ],
+      [
+        "The room isn't warm enough.",
+        "de rúm ízent uóm ináf",
+        "La habitación no está lo bastante caliente."
+      ],
+      [
+        "We have enough time to finish.",
+        "ui hav ináf táim tu fínish",
+        "Tenemos tiempo suficiente para terminar."
+      ],
+      [
+        "This screen is large enough to read the report.",
+        "dis skrín iz larch ináf tu ríd de ripót",
+        "La pantalla es suficientemente grande para leer el informe."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "The coffee is ___ hot to drink.",
+          "de cófi iz ... hot tu drink",
+          "El café está demasiado caliente para beberlo."
+        ],
+        "options": [
+          [
+            "enough",
+            "ináf",
+            "suficiente"
+          ],
+          [
+            "much",
+            "mach",
+            "mucho"
+          ],
+          [
+            "too",
+            "tú",
+            "demasiado"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Too + adjetivo señala exceso."
+      },
+      {
+        "stem": [
+          "The chair is comfortable ___.",
+          "de chéa iz cómftabol ...",
+          "La silla es suficientemente cómoda."
+        ],
+        "options": [
+          [
+            "enough",
+            "ináf",
+            "lo bastante"
+          ],
+          [
+            "too",
+            "tú",
+            "demasiado"
+          ],
+          [
+            "many",
+            "méni",
+            "muchos"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Enough va después del adjetivo."
+      },
+      {
+        "stem": [
+          "We haven't got ___ chairs for everyone.",
+          "ui hávent got ... chéaz fo évriuan",
+          "No tenemos suficientes sillas para todos."
+        ],
+        "options": [
+          [
+            "chairs enough",
+            "chéaz ináf",
+            "orden incorrecto"
+          ],
+          [
+            "enough",
+            "ináf",
+            "suficientes"
+          ],
+          [
+            "too",
+            "tú",
+            "demasiado"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Enough va antes del sustantivo."
+      }
+    ],
+    "production": "Describe un espacio de estudio: un exceso, una característica suficiente y un recurso que falta.",
+    "takeaway": "Too → excess · Enough → sufficiency."
+  },
+  "B1.09.G07": {
+    "objective": [
+      "I can express and justify my preferences.",
+      "ai can iksprés an dyástifai mai préferensis",
+      "Expresar y justificar preferencias."
+    ],
+    "visual": [
+      [
+        "Prefer A to B",
+        "prifér éi tu bí",
+        "Preferir A a B"
+      ],
+      [
+        "Would prefer + to + verb",
+        "ud prifér plas tu plas verb",
+        "Preferiría + infinitivo"
+      ],
+      [
+        "Would rather + base verb",
+        "ud ráda plas béis verb",
+        "Preferiría + verbo base"
+      ]
+    ],
+    "pattern": "Prefer permite expresar preferencias generales con sustantivos o formas -ing (prefer reading to watching). Would prefer suele referirse a una elección concreta y admite to + verbo. Would rather va seguido del verbo base sin to; para comparar acciones puede añadirse than + verbo base. Explica las razones con because o compara características.",
+    "pairs": [
+      [
+        "I prefer tea to coffee.",
+        "ai prifér tí tu cófi",
+        "Prefiero el té al café."
+      ],
+      [
+        "I'd prefer to stay here.",
+        "aid prifér tu stéi hía",
+        "Preferiría quedarme aquí."
+      ],
+      [
+        "I'd rather walk.",
+        "aid ráda uók",
+        "Preferiría ir andando."
+      ]
+    ],
+    "examples": [
+      [
+        "I prefer studying in a quiet room.",
+        "ai prifér stádiing in a cuáiet rúm",
+        "Prefiero estudiar en una habitación tranquila."
+      ],
+      [
+        "I'd rather work at home than commute.",
+        "aid ráda uérk at hóum dan comiút",
+        "Preferiría trabajar en casa a desplazarme al trabajo."
+      ],
+      [
+        "I'd prefer to use the smaller laptop because it's lighter.",
+        "aid prifér tu iúz de smóla láptop bikóz its láita",
+        "Preferiría usar el portátil pequeño porque pesa menos."
+      ],
+      [
+        "Which option would you prefer?",
+        "uich ópshon ud iú prifér",
+        "¿Qué opción preferirías?"
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I prefer tea ___ coffee.",
+          "ai prifér tí ... cófi",
+          "Prefiero el té al café."
+        ],
+        "options": [
+          [
+            "than",
+            "dan",
+            "que"
+          ],
+          [
+            "to",
+            "tu",
+            "a"
+          ],
+          [
+            "as",
+            "as",
+            "como"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Prefer A to B."
+      },
+      {
+        "stem": [
+          "I'd rather ___ at home.",
+          "aid ráda ... at hóum",
+          "Preferiría quedarme en casa."
+        ],
+        "options": [
+          [
+            "to stay",
+            "tu stéi",
+            "quedarse con to"
+          ],
+          [
+            "staying",
+            "stéiing",
+            "quedándose"
+          ],
+          [
+            "stay",
+            "stéi",
+            "quedarse"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Would rather + verbo base."
+      },
+      {
+        "stem": [
+          "I'd prefer ___ by train.",
+          "aid prifér ... bai tréin",
+          "Preferiría viajar en tren."
+        ],
+        "options": [
+          [
+            "to travel",
+            "tu trávol",
+            "viajar"
+          ],
+          [
+            "travel",
+            "trávol",
+            "viajar sin to"
+          ],
+          [
+            "travels",
+            "trávols",
+            "viaja"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Would prefer + to + verbo."
+      }
+    ],
+    "production": "Imagina que eliges entre dos cursos. Expresa qué prefieres, compara una característica y explica tu motivo.",
+    "takeaway": "Preference → comparison → reason."
+  },
+  "B1.09.C01": {
+    "objective": [
+      "I can describe and compare computer specifications.",
+      "ai can diskráib an compéa compiúta spesifikéishons",
+      "Describir y comparar especificaciones de equipos informáticos."
+    ],
+    "visual": [
+      [
+        "CPU → processing",
+        "sí pi iú — prósesing",
+        "CPU → procesamiento"
+      ],
+      [
+        "RAM → working memory",
+        "ram — uérking mémori",
+        "RAM → memoria de trabajo"
+      ],
+      [
+        "Storage → persistent data",
+        "stórich — persístent déita",
+        "Almacenamiento → datos persistentes"
+      ]
+    ],
+    "pattern": "A specification describe una característica técnica medible. CPU es el procesador, RAM la memoria de trabajo normalmente volátil y storage el almacenamiento persistente. Core es un núcleo; capacity es capacidad. Para comparar, utiliza more RAM, less storage o a faster processor cuando existan datos que lo respalden. Más memoria o más núcleos no garantizan por sí solos mayor rendimiento; depende de la carga de trabajo.",
+    "pairs": [
+      [
+        "A four-core processor.",
+        "a fóo cor prósesa",
+        "Un procesador de cuatro núcleos."
+      ],
+      [
+        "Sixteen gigabytes of RAM.",
+        "sikstín yígabáits ov ram",
+        "Dieciséis gigabytes de RAM."
+      ],
+      [
+        "A solid-state drive.",
+        "a sólid stéit dráiv",
+        "Una unidad de estado sólido."
+      ]
+    ],
+    "examples": [
+      [
+        "Laptop A has more RAM than laptop B.",
+        "láptop éi haz móo ram dan láptop bí",
+        "El portátil A tiene más RAM que el portátil B."
+      ],
+      [
+        "Both devices have the same storage capacity.",
+        "bóuz diváisiz hav de séim stórich capásiti",
+        "Ambos dispositivos tienen la misma capacidad de almacenamiento."
+      ],
+      [
+        "This machine has enough memory for the virtual machine.",
+        "dis mashín haz ináf mémori fo de vérchual mashín",
+        "Este equipo tiene suficiente memoria para la máquina virtual."
+      ],
+      [
+        "The smaller device is lighter but has less storage.",
+        "de smóla diváis iz láita bat haz les stórich",
+        "El dispositivo más pequeño pesa menos, pero tiene menos almacenamiento."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Which component provides working memory?",
+          "uich compóunent prováids uérking mémori",
+          "¿Qué componente proporciona memoria de trabajo?"
+        ],
+        "options": [
+          [
+            "RAM",
+            "ram",
+            "RAM"
+          ],
+          [
+            "SSD",
+            "es es dí",
+            "Unidad de estado sólido"
+          ],
+          [
+            "keyboard",
+            "kíbód",
+            "teclado"
+          ]
+        ],
+        "answer": 0,
+        "hint": "RAM es memoria de trabajo del equipo."
+      },
+      {
+        "stem": [
+          "A has 16 GB of RAM. B has 8 GB. A has ___ RAM than B.",
+          "éi haz sikstín yígabáits ov ram. bí haz éit yígabáits. éi haz ... ram dan bí",
+          "A tiene 16 GB de RAM. B tiene 8 GB. A tiene más RAM que B."
+        ],
+        "options": [
+          [
+            "fewer",
+            "fiúa",
+            "menos (contable)"
+          ],
+          [
+            "more",
+            "móo",
+            "más"
+          ],
+          [
+            "most",
+            "móust",
+            "el máximo"
+          ]
+        ],
+        "answer": 1,
+        "hint": "More + sustantivo incontable + than."
+      },
+      {
+        "stem": [
+          "Both drives have 512 GB. They have the same storage ___.",
+          "bóuz dráivs hav fáiv hándred an tuélv yígabáits. déi hav de séim stórich ...",
+          "Ambas unidades tienen 512 GB. Tienen la misma capacidad de almacenamiento."
+        ],
+        "options": [
+          [
+            "colour",
+            "cála",
+            "color"
+          ],
+          [
+            "speed",
+            "spíd",
+            "velocidad"
+          ],
+          [
+            "capacity",
+            "capásiti",
+            "capacidad"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Capacity expresa cuánto pueden almacenar."
+      }
+    ],
+    "production": "Compara dos equipos ficticios: A tiene 16 GB de RAM y 512 GB de almacenamiento; B tiene 8 GB de RAM y 1 TB de almacenamiento. Explica dos diferencias y qué información faltaría para decidir cuál rinde mejor.",
+    "takeaway": "Specifications → measurable comparison."
+  },
+  "B1.09.C02": {
+    "objective": [
+      "I can describe the purpose of common security controls.",
+      "ai can diskráib de pérpas ov cómon sikiúriti contróuls",
+      "Describir la finalidad de controles de seguridad comunes."
+    ],
+    "visual": [
+      [
+        "Firewall → filters network traffic",
+        "fáiauól — fíltas nétuérk tráfik",
+        "Cortafuegos → filtra tráfico de red"
+      ],
+      [
+        "MFA → verifies identity with multiple factors",
+        "em ef éi — vérifais aidéntiti uiz múltipl fáktas",
+        "MFA → verifica identidad con varios factores"
+      ],
+      [
+        "Backup → supports recovery",
+        "bácap — sapóots ricáveri",
+        "Copia de seguridad → facilita recuperación"
+      ]
+    ],
+    "pattern": "A security control es una medida destinada a modificar el riesgo. Un firewall controla tráfico según reglas; MFA exige factores de autenticación de categorías diferentes; una copia de seguridad ayuda a recuperar datos si se conserva y se prueba correctamente. Describir una medida no significa afirmar que siempre sea efectiva: su cobertura, configuración y contexto importan. Combina controles para abordar riesgos diferentes.",
+    "pairs": [
+      [
+        "A network firewall.",
+        "a nétuérk fáiauól",
+        "Un cortafuegos de red."
+      ],
+      [
+        "Multi-factor authentication.",
+        "múlti fákta ozéntikéishon",
+        "Autenticación multifactor."
+      ],
+      [
+        "A tested backup.",
+        "a téstid bácap",
+        "Una copia de seguridad probada."
+      ]
+    ],
+    "examples": [
+      [
+        "A firewall can block traffic according to its rules.",
+        "a fáiauól can blok tráfik acóding tu its rúls",
+        "Un cortafuegos puede bloquear tráfico de acuerdo con sus reglas."
+      ],
+      [
+        "MFA provides additional protection for accounts.",
+        "em ef éi prováids adíshonal protékshon fo acáunts",
+        "MFA proporciona protección adicional a las cuentas."
+      ],
+      [
+        "Backups should be tested regularly.",
+        "bácaps shud bí téstid régiularli",
+        "Las copias de seguridad deberían probarse regularmente."
+      ],
+      [
+        "These controls address different risks.",
+        "díiz contróuls adrés dífrent risks",
+        "Estos controles abordan riesgos diferentes."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Which control filters network traffic according to rules?",
+          "uich contróul fíltas nétuérk tráfik acóding tu rúls",
+          "¿Qué control filtra tráfico de red mediante reglas?"
+        ],
+        "options": [
+          [
+            "A backup.",
+            "a bácap",
+            "Una copia de seguridad."
+          ],
+          [
+            "A firewall.",
+            "a fáiauól",
+            "Un cortafuegos."
+          ],
+          [
+            "A password alone.",
+            "a pásuéd alóun",
+            "Una contraseña por sí sola."
+          ]
+        ],
+        "answer": 1,
+        "hint": "Firewall filtra tráfico."
+      },
+      {
+        "stem": [
+          "Which control supports recovery of lost data?",
+          "uich contróul sapóots ricáveri ov lost déita",
+          "¿Qué control facilita recuperar datos perdidos?"
+        ],
+        "options": [
+          [
+            "A monitor.",
+            "a mónita",
+            "Un monitor."
+          ],
+          [
+            "A network cable.",
+            "a nétuérk kéibol",
+            "Un cable de red."
+          ],
+          [
+            "A backup.",
+            "a bácap",
+            "Una copia de seguridad."
+          ]
+        ],
+        "answer": 2,
+        "hint": "Backup está relacionado con recuperación."
+      },
+      {
+        "stem": [
+          "MFA requires factors from ___ categories.",
+          "em ef éi ricuáias fáktas from ... cátigoris",
+          "MFA requiere factores de categorías distintas."
+        ],
+        "options": [
+          [
+            "different",
+            "dífrent",
+            "distintas"
+          ],
+          [
+            "identical",
+            "aidéntikal",
+            "idénticas"
+          ],
+          [
+            "no",
+            "nóu",
+            "ninguna"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Se combinan al menos dos categorías de factores."
+      }
+    ],
+    "production": "Dibuja tres controles de un laboratorio ficticio, con una flecha hacia el recurso que ayudan a proteger. Explica en inglés la finalidad de cada uno y por qué no son intercambiables.",
+    "takeaway": "Control → purpose → protection."
+  },
+  "B1.09.C03": {
+    "objective": [
+      "I can compare security features and explain a reasoned choice.",
+      "ai can compéa sikiúriti fíchas an ekspléin a rízond chóis",
+      "Comparar características de seguridad y justificar una elección."
+    ],
+    "visual": [
+      [
+        "Coverage → what is protected",
+        "cáverich — uot iz protéktid",
+        "Cobertura → qué se protege"
+      ],
+      [
+        "Cost → resources required",
+        "cost — risóosis ricuáiad",
+        "Coste → recursos necesarios"
+      ],
+      [
+        "Evidence → verified features",
+        "évidens — vérifaid fíchas",
+        "Evidencia → características verificadas"
+      ]
+    ],
+    "pattern": "Una comparación de seguridad debería indicar el criterio y el contexto, no afirmar que una opción es universalmente mejor. Coverage indica qué sistemas o situaciones cubre un control; compatibility, con qué entorno funciona; usability, facilidad de uso. More effective at, less expensive than y easier to use sirven para comparar. Cuando algo no está comprobado, utiliza may o might y explica qué falta revisar.",
+    "pairs": [
+      [
+        "Broader coverage.",
+        "bróoda cáverich",
+        "Cobertura más amplia."
+      ],
+      [
+        "Easier to use.",
+        "ísia tu iúz",
+        "Más fácil de usar."
+      ],
+      [
+        "Less expensive to maintain.",
+        "les ikspénsiv tu meintéin",
+        "Menos costoso de mantener."
+      ]
+    ],
+    "examples": [
+      [
+        "Option A covers more devices than option B.",
+        "ópshon éi cávas móo diváisiz dan ópshon bí",
+        "La opción A cubre más dispositivos que la B."
+      ],
+      [
+        "Option B is easier to manage in our lab.",
+        "ópshon bí iz ísia tu mánich in áua lab",
+        "La opción B es más fácil de gestionar en nuestro laboratorio."
+      ],
+      [
+        "Both options support MFA, but we need to check compatibility.",
+        "bóuz ópshons sapóot em ef éi, bat ui níd tu chek compatibíliti",
+        "Ambas opciones admiten MFA, pero tenemos que comprobar la compatibilidad."
+      ],
+      [
+        "I'd prefer option A because it meets our requirements.",
+        "aid prifér ópshon éi bikóz it míts áua ricuáiaments",
+        "Preferiría la opción A porque cumple nuestros requisitos."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "A supports 50 devices and B supports 20. A has ___ coverage in terms of device count.",
+          "éi sapóots fífti diváisiz an bí sapóots tuénti. éi haz ... cáverich in térms ov diváis cáunt",
+          "A admite 50 dispositivos y B admite 20. A tiene una cobertura más amplia por número de dispositivos."
+        ],
+        "options": [
+          [
+            "broader",
+            "bróoda",
+            "más amplia"
+          ],
+          [
+            "narrower",
+            "nároua",
+            "más estrecha"
+          ],
+          [
+            "identical",
+            "aidéntikal",
+            "idéntica"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Broader expresa mayor amplitud para ese criterio."
+      },
+      {
+        "stem": [
+          "Which sentence states uncertainty?",
+          "uich séntens stéits ansértenti",
+          "¿Qué frase expresa incertidumbre?"
+        ],
+        "options": [
+          [
+            "It is always the safest.",
+            "it iz ólueis de séifest",
+            "Siempre es la más segura."
+          ],
+          [
+            "It might be more effective.",
+            "it máit bí móo iféktiv",
+            "Podría ser más eficaz."
+          ],
+          [
+            "It guarantees security.",
+            "it garantís sikiúriti",
+            "Garantiza la seguridad."
+          ]
+        ],
+        "answer": 1,
+        "hint": "Might expresa una posibilidad no confirmada."
+      },
+      {
+        "stem": [
+          "I'd prefer A ___ it meets the requirements.",
+          "aid prifér éi ... it míts de ricuái aments",
+          "Preferiría A porque cumple los requisitos."
+        ],
+        "options": [
+          [
+            "than",
+            "dan",
+            "que"
+          ],
+          [
+            "as... as",
+            "as as",
+            "tan... como"
+          ],
+          [
+            "because",
+            "bikóz",
+            "porque"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Because introduce una razón."
+      }
+    ],
+    "production": "Compara dos controles ficticios: A cubre 50 dispositivos y requiere más tiempo de gestión; B cubre 20 y es más fácil de gestionar. El laboratorio tiene 15 dispositivos. Explica una ventaja de cada uno, una incertidumbre y tu elección provisional según esos datos.",
+    "takeaway": "Criteria → evidence → reasoned preference."
+  },
+  "B1.09.CP": {
+    "objective": [
+      "I can compare alternatives and justify my choice.",
+      "ai can compéa oltérnativs an dyástifai mai chóis",
+      "Comparar alternativas y justificar una elección."
+    ],
+    "visual": [
+      [
+        "Describe → adjective + noun",
+        "diskráib — ádyektiv plas náun",
+        "Describir → adjetivo + sustantivo"
+      ],
+      [
+        "Compare → comparative / superlative",
+        "compéa — compárativ / supérlativ",
+        "Comparar → comparativo / superlativo"
+      ],
+      [
+        "Choose → preference + reason",
+        "chúz — préferens plas rízon",
+        "Elegir → preferencia + razón"
+      ]
+    ],
+    "pattern": "Describe las alternativas con adjetivos naturales; utiliza comparativos para dos elementos y superlativos dentro de un grupo. As... as expresa igualdad; too y enough indican exceso o suficiencia. Expresa una preferencia y justifícala con because. En seguridad, compara características verificadas y explica qué información necesitas antes de decidir.",
+    "pairs": [
+      [
+        "A useful small tool.",
+        "a iúsful smól túl",
+        "Una herramienta pequeña y útil."
+      ],
+      [
+        "More reliable than the other one.",
+        "móo riláiabol dan di áda uan",
+        "Más fiable que la otra."
+      ],
+      [
+        "Enough capacity for the task.",
+        "ináf capásiti fo de task",
+        "Capacidad suficiente para la tarea."
+      ]
+    ],
+    "examples": [
+      [
+        "This is the cheapest option of the three.",
+        "dis iz de chípest ópshon ov de zrí",
+        "Es la opción más barata de las tres."
+      ],
+      [
+        "Both devices are as light as each other.",
+        "bóuz diváisiz ar as láit as ích áda",
+        "Ambos dispositivos son igual de ligeros."
+      ],
+      [
+        "The file is too large for this drive.",
+        "de fáil iz tú larch fo dis dráiv",
+        "El archivo es demasiado grande para esta unidad."
+      ],
+      [
+        "The firewall and MFA address different risks.",
+        "de fáiauól an em ef éi adrés dífrent risks",
+        "El cortafuegos y MFA abordan riesgos distintos."
+      ],
+      [
+        "I'd rather choose the compatible option.",
+        "aid ráda chúz de compátabol ópshon",
+        "Preferiría elegir la opción compatible."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Choose the natural description.",
+          "chúz de náchral diskrípshon",
+          "Elige la descripción natural."
+        ],
+        "options": [
+          [
+            "a black small laptop",
+            "a blak smól láptop",
+            "orden poco natural"
+          ],
+          [
+            "a laptop small black",
+            "a láptop smól blak",
+            "orden incorrecto"
+          ],
+          [
+            "a small black laptop",
+            "a smól blak láptop",
+            "un portátil pequeño negro"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Tamaño antes del color."
+      },
+      {
+        "stem": [
+          "A has 8 GB of RAM and B has 16 GB. B has ___ RAM than A.",
+          "éi haz éit yígabáits ov ram an bí haz sikstín yígabáits. bí haz ... ram dan éi",
+          "B tiene más RAM que A."
+        ],
+        "options": [
+          [
+            "more",
+            "móo",
+            "más"
+          ],
+          [
+            "most",
+            "móust",
+            "el máximo"
+          ],
+          [
+            "fewer",
+            "fiúa",
+            "menos"
+          ]
+        ],
+        "answer": 0,
+        "hint": "More RAM than compara cantidades."
+      },
+      {
+        "stem": [
+          "Of three options, A costs the least. It is the ___.",
+          "ov zrí ópshons, éi costs de líst. it iz de ...",
+          "De tres opciones, A cuesta menos. Es la más barata."
+        ],
+        "options": [
+          [
+            "cheaper",
+            "chípa",
+            "más barata que"
+          ],
+          [
+            "cheapest",
+            "chípest",
+            "la más barata"
+          ],
+          [
+            "cheap",
+            "chíp",
+            "barata"
+          ]
+        ],
+        "answer": 1,
+        "hint": "The cheapest es superlativo."
+      },
+      {
+        "stem": [
+          "The devices have equal speed. A is as ___ as B.",
+          "de diváisiz hav ícual spíd. éi iz as ... as bí",
+          "Los dispositivos tienen igual velocidad. A es tan rápido como B."
+        ],
+        "options": [
+          [
+            "faster",
+            "fásta",
+            "más rápido"
+          ],
+          [
+            "fastest",
+            "fástest",
+            "el más rápido"
+          ],
+          [
+            "fast",
+            "fast",
+            "rápido"
+          ]
+        ],
+        "answer": 2,
+        "hint": "As + adjetivo base + as."
+      },
+      {
+        "stem": [
+          "Which control helps with data recovery?",
+          "uich contróul helps uiz déita ricáveri",
+          "¿Qué control ayuda a recuperar datos?"
+        ],
+        "options": [
+          [
+            "A backup.",
+            "a bácap",
+            "Una copia de seguridad."
+          ],
+          [
+            "A screen.",
+            "a skrín",
+            "Una pantalla."
+          ],
+          [
+            "A keyboard.",
+            "a kíbód",
+            "Un teclado."
+          ]
+        ],
+        "answer": 0,
+        "hint": "Backup permite apoyar la recuperación de datos."
+      },
+      {
+        "stem": [
+          "I'd rather ___ the compatibility first.",
+          "aid ráda ... de compatibíliti ferst",
+          "Preferiría comprobar primero la compatibilidad."
+        ],
+        "options": [
+          [
+            "to check",
+            "tu chek",
+            "comprobar con to"
+          ],
+          [
+            "check",
+            "chek",
+            "comprobar"
+          ],
+          [
+            "checking",
+            "chéking",
+            "comprobando"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Would rather + verbo base."
+      }
+    ],
+    "production": "Un laboratorio ficticio tiene 15 equipos. La opción A cubre 50 equipos y necesita más tiempo de gestión; B cubre 20 y requiere menos tiempo. Describe las dos opciones, compara cobertura y facilidad de gestión, indica si ambas tienen capacidad suficiente y explica qué elegirías provisionalmente y qué comprobarías antes de decidir. Añade una comparación cotidiana de tu elección.",
+    "takeaway": "Describe → compare → choose → justify."
   }
 };

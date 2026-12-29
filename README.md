@@ -19,7 +19,9 @@ n0m4dH English · General & Cybersecurity English.
 - Module 07 — Future & Planning: 10 microunidades y checkpoint disponibles.
 - Module 07: contenido validado por la usuaria.
 - Module 08 — Ability & Obligation: 10 microunidades y checkpoint disponibles.
-- Módulos 09–12: pendientes de desarrollo.
+- Module 08: contenido validado por la usuaria.
+- Module 09 — Descriptions & Comparisons: 10 microunidades y checkpoint disponibles.
+- Módulos 10–12: pendientes de desarrollo.
 - B1+, B2, B2+ y C1: planificados.
 
 ## Sitio estático
@@ -27,7 +29,7 @@ Abrir `index.html` o publicar la raíz de la rama `main` mediante GitHub Pages. 
 
 - `assets/curriculum.js`: índice curricular.
 - `assets/app.js`: navegación, motor de lecciones, progreso local y síntesis de voz.
-- `assets/lessons.js`: contenidos de los módulos 01–08 y sus checkpoints (G01 se conserva como piloto original).
+- `assets/lessons.js`: contenidos de los módulos 01–09 y sus checkpoints (G01 se conserva como piloto original).
 - `assets/style.css`: paleta y diseño adaptable.
 - `favicon.png`: emblema NHE aprobado.
 - `assets/social-card.jpg`: portada social de 1200 × 630 px, con emblema y paleta NHE; metadatos Open Graph y Twitter Card en `index.html`.
