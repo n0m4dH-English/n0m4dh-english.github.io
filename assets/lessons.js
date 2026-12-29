@@ -16812,5 +16812,1694 @@ window.NHE_LESSONS = {
     ],
     "production": "Imagina una auditoría autorizada de laboratorio: un servicio importante depende de un servidor y no hay evidencia reciente de pruebas de recuperación. Identifica el activo, una amenaza, una posible debilidad y el impacto. Redacta una causa y consecuencia, tres condicionales (regla, futuro posible e hipótesis), una sugerencia y una recomendación verificable. Utiliza solo el escenario ficticio.",
     "takeaway": "Condition → consequence → risk → recommendation."
+  },
+  "B1.11.G01": {
+    "objective": [
+      "I can express my opinion and explain my reasons.",
+      "ai can iksprés mai opínion an ekspléin mai rízons",
+      "Expresar mi opinión y explicar mis razones."
+    ],
+    "visual": [
+      [
+        "Opinion → I think…",
+        "opínion — ai zink",
+        "Opinión → Creo que…"
+      ],
+      [
+        "Reason → because…",
+        "rízon — bikóz",
+        "Razón → porque…"
+      ],
+      [
+        "Uncertainty → I'm not sure…",
+        "ansértenti — aim not shúa",
+        "Incertidumbre → No estoy segura…"
+      ]
+    ],
+    "pattern": "Para expresar una opinión, utiliza I think (that), I believe (that), In my opinion o From my point of view. That suele poder omitirse. Añade because para explicar la razón y un ejemplo si hace falta. Distingue opiniones de hechos: I think no convierte una afirmación en un dato comprobado. I'm not sure expresa incertidumbre.",
+    "pairs": [
+      [
+        "I think it's useful.",
+        "ai zink its iúsful",
+        "Creo que es útil."
+      ],
+      [
+        "In my opinion, it's too expensive.",
+        "in mai opínion, its tú ikspénsiv",
+        "En mi opinión, es demasiado caro."
+      ],
+      [
+        "I'm not sure about that.",
+        "aim not shúa abáut dat",
+        "No estoy segura de eso."
+      ]
+    ],
+    "examples": [
+      [
+        "I think English is important for my work.",
+        "ai zink ínglish iz impórtant fo mai uérk",
+        "Creo que el inglés es importante para mi trabajo."
+      ],
+      [
+        "In my opinion, short lessons are easier to follow.",
+        "in mai opínion, short lésons ar ísia tu fólou",
+        "En mi opinión, las lecciones breves son más fáciles de seguir."
+      ],
+      [
+        "I believe this approach could work.",
+        "ai bilív dis apróuch cud uérk",
+        "Creo que este enfoque podría funcionar."
+      ],
+      [
+        "From my point of view, we need more evidence.",
+        "from mai póint ov viú, ui níd móo évidens",
+        "Desde mi punto de vista, necesitamos más evidencia."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Which phrase introduces a personal opinion?",
+          "uich fréiz introdiúsiz a pérsonal opínion",
+          "¿Qué expresión introduce una opinión personal?"
+        ],
+        "options": [
+          [
+            "In my opinion…",
+            "in mai opínion",
+            "En mi opinión…"
+          ],
+          [
+            "Yesterday morning…",
+            "yéstadei mórning",
+            "Ayer por la mañana…"
+          ],
+          [
+            "At the station…",
+            "at de stéishon",
+            "En la estación…"
+          ]
+        ],
+        "answer": 0,
+        "hint": "In my opinion sitúa la perspectiva de quien habla."
+      },
+      {
+        "stem": [
+          "I think it's helpful ___ it saves time.",
+          "ai zink its hélpful ... it séivs táim",
+          "Creo que es útil porque ahorra tiempo."
+        ],
+        "options": [
+          [
+            "so",
+            "sóu",
+            "así que"
+          ],
+          [
+            "because",
+            "bikóz",
+            "porque"
+          ],
+          [
+            "although",
+            "ol dóu",
+            "aunque"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Because introduce el motivo."
+      },
+      {
+        "stem": [
+          "Which phrase expresses uncertainty?",
+          "uich fréiz iksprésiz ansértenti",
+          "¿Qué expresión comunica incertidumbre?"
+        ],
+        "options": [
+          [
+            "I'm certain.",
+            "aim sértan",
+            "Estoy segura."
+          ],
+          [
+            "I know for a fact.",
+            "ai nóu fo a fact",
+            "Lo sé con certeza."
+          ],
+          [
+            "I'm not sure.",
+            "aim not shúa",
+            "No estoy segura."
+          ]
+        ],
+        "answer": 2,
+        "hint": "I'm not sure permite reconocer que no existe certeza."
+      }
+    ],
+    "production": "Elige una actividad que te guste. Expresa una opinión, justifícala y menciona una cuestión sobre la que no tengas certeza.",
+    "takeaway": "Opinion → reason → example."
+  },
+  "B1.11.G02": {
+    "objective": [
+      "I can show agreement in a natural conversation.",
+      "ai can shóu agríment in a náchral converséishon",
+      "Mostrar acuerdo en una conversación natural."
+    ],
+    "visual": [
+      [
+        "I agree → direct agreement",
+        "ai agrí — dirékt agríment",
+        "Estoy de acuerdo → acuerdo directo"
+      ],
+      [
+        "So do I → same positive view",
+        "sóu du ai — séim pósitiv viú",
+        "Yo también → misma opinión afirmativa"
+      ],
+      [
+        "Neither do I → same negative view",
+        "náida du ai — séim négativ viú",
+        "Yo tampoco → misma opinión negativa"
+      ]
+    ],
+    "pattern": "Agree es un verbo: se dice I agree, no I am agree. Utiliza I agree with you, Exactly, That's true o I think so too. Para responder que compartes una afirmación se usa so + auxiliar + sujeto; para compartir una negativa, neither + auxiliar + sujeto. El auxiliar depende del verbo original: So do I, So am I, So can I; Neither do I, Neither am I, Neither can I. También puedes responder con Me too o Me neither en conversación informal.",
+    "pairs": [
+      [
+        "I agree with you.",
+        "ai agrí uiz iú",
+        "Estoy de acuerdo contigo."
+      ],
+      [
+        "So do I.",
+        "sóu du ai",
+        "Yo también."
+      ],
+      [
+        "Neither do I.",
+        "náida du ai",
+        "Yo tampoco."
+      ]
+    ],
+    "examples": [
+      [
+        "I think this is useful. — So do I.",
+        "ai zink dis iz iúsful — sóu du ai",
+        "Creo que esto es útil. — Yo también."
+      ],
+      [
+        "I can't attend tomorrow. — Neither can I.",
+        "ai cant aténd tumórou — náida can ai",
+        "No puedo asistir mañana. — Yo tampoco."
+      ],
+      [
+        "I'm ready. — So am I.",
+        "aim rédi — sóu am ai",
+        "Estoy preparada. — Yo también."
+      ],
+      [
+        "That's a good point. I agree.",
+        "dats a gud póint. ai agrí",
+        "Es una buena observación. Estoy de acuerdo."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I ___ with your opinion.",
+          "ai ... uiz io opínion",
+          "Estoy de acuerdo con tu opinión."
+        ],
+        "options": [
+          [
+            "am agree",
+            "am agrí",
+            "forma incorrecta"
+          ],
+          [
+            "agree",
+            "agrí",
+            "estoy de acuerdo"
+          ],
+          [
+            "agreeing",
+            "agríing",
+            "estando de acuerdo"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Agree funciona como verbo sin be."
+      },
+      {
+        "stem": [
+          "I like this idea. — So ___ I.",
+          "ai láik dis aidía — sóu ... ai",
+          "Me gusta esta idea. — A mí también."
+        ],
+        "options": [
+          [
+            "am",
+            "am",
+            "soy"
+          ],
+          [
+            "can",
+            "can",
+            "puedo"
+          ],
+          [
+            "do",
+            "du",
+            "auxiliar de present simple"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Like usa do en esta respuesta."
+      },
+      {
+        "stem": [
+          "I can't go today. — Neither ___ I.",
+          "ai cant góu tudéi — náida ... ai",
+          "No puedo ir hoy. — Yo tampoco."
+        ],
+        "options": [
+          [
+            "can",
+            "can",
+            "puedo"
+          ],
+          [
+            "do",
+            "du",
+            "auxiliar do"
+          ],
+          [
+            "am",
+            "am",
+            "estoy"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Repite el auxiliar can."
+      }
+    ],
+    "production": "Simula una conversación: responde a una opinión afirmativa, una negativa y una afirmación con be. Usa tres respuestas de acuerdo diferentes.",
+    "takeaway": "Agree → choose matching auxiliary."
+  },
+  "B1.11.G03": {
+    "objective": [
+      "I can disagree politely and explain a different point of view.",
+      "ai can disagrí poláitli an ekspléin a dífrent póint ov viú",
+      "Expresar desacuerdo con cortesía y explicar otra perspectiva."
+    ],
+    "visual": [
+      [
+        "Acknowledge → I see your point.",
+        "aknólidy — ai sí io póint",
+        "Reconocer → Entiendo tu punto de vista."
+      ],
+      [
+        "Contrast → but…",
+        "cóntrast — bat",
+        "Contrastar → pero…"
+      ],
+      [
+        "Alternative → I think…",
+        "oltérnativ — ai zink",
+        "Alternativa → Creo que…"
+      ]
+    ],
+    "pattern": "Disagree significa estar en desacuerdo. Para suavizarlo, puedes reconocer el punto de vista ajeno con I see your point, but… o usar I'm not sure I agree. I disagree with that es directo y puede ser apropiado si el contexto lo requiere. Expón tu razón sin atacar a la persona. Aceptar una parte de una idea no obliga a aceptar todas sus conclusiones.",
+    "pairs": [
+      [
+        "I'm not sure I agree.",
+        "aim not shúa ai agrí",
+        "No estoy segura de estar de acuerdo."
+      ],
+      [
+        "I see your point, but…",
+        "ai sí io póint, bat",
+        "Entiendo tu punto de vista, pero…"
+      ],
+      [
+        "I would look at it differently.",
+        "ai ud luk at it dífrentli",
+        "Yo lo vería de otra manera."
+      ]
+    ],
+    "examples": [
+      [
+        "I agree with part of your argument, but I have a question.",
+        "ai agrí uiz part ov io árgiument, bat ai hav a cuéschon",
+        "Estoy de acuerdo con parte de tu argumento, pero tengo una pregunta."
+      ],
+      [
+        "I'm afraid I disagree with that conclusion.",
+        "aim afréid ai disagrí uiz dat conclúshon",
+        "Me temo que no estoy de acuerdo con esa conclusión."
+      ],
+      [
+        "I see your point, but we need more information.",
+        "ai sí io póint, bat ui níd móo informéishon",
+        "Entiendo tu postura, pero necesitamos más información."
+      ],
+      [
+        "Could we consider another option?",
+        "cud ui consída anáda ópshon",
+        "¿Podríamos considerar otra opción?"
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Which reply communicates respectful disagreement?",
+          "uich riplái comiúniqueits rispéktful disagríment",
+          "¿Qué respuesta comunica desacuerdo respetuoso?"
+        ],
+        "options": [
+          [
+            "You're wrong about everything.",
+            "iur rong abáut évriting",
+            "Te equivocas en todo."
+          ],
+          [
+            "Exactly, I agree completely.",
+            "igzáktli, ai agrí complítli",
+            "Exactamente, estoy totalmente de acuerdo."
+          ],
+          [
+            "I see your point, but I have a different view.",
+            "ai sí io póint, bat ai hav a dífrent viú",
+            "Entiendo tu postura, pero tengo otra perspectiva."
+          ]
+        ],
+        "answer": 2,
+        "hint": "Reconoce la postura y expresa una diferencia."
+      },
+      {
+        "stem": [
+          "I disagree ___ that conclusion.",
+          "ai disagrí ... dat conclúshon",
+          "No estoy de acuerdo con esa conclusión."
+        ],
+        "options": [
+          [
+            "with",
+            "uiz",
+            "con"
+          ],
+          [
+            "to",
+            "tu",
+            "a"
+          ],
+          [
+            "at",
+            "at",
+            "en"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Disagree with + persona, idea o conclusión."
+      },
+      {
+        "stem": [
+          "I agree in part, ___ there's another issue.",
+          "ai agrí in part, ... deaz anáda íshu",
+          "Estoy de acuerdo en parte, pero hay otra cuestión."
+        ],
+        "options": [
+          [
+            "because",
+            "bikóz",
+            "porque"
+          ],
+          [
+            "but",
+            "bat",
+            "pero"
+          ],
+          [
+            "so",
+            "sóu",
+            "así que"
+          ]
+        ],
+        "answer": 1,
+        "hint": "But introduce contraste."
+      }
+    ],
+    "production": "Imagina que una compañera propone un método que no te convence. Reconoce una ventaja, explica una objeción y ofrece otra opción en tres frases.",
+    "takeaway": "Acknowledge → contrast → reason."
+  },
+  "B1.11.G04": {
+    "objective": [
+      "I can connect ideas to make my message clear.",
+      "ai can conékt aidías tu méik mai mésich clía",
+      "Conectar ideas para comunicar un mensaje claro."
+    ],
+    "visual": [
+      [
+        "Addition → and / also",
+        "adíshon — and / ólsou",
+        "Adición → y / también"
+      ],
+      [
+        "Contrast → but / however",
+        "cóntrast — bat / hauéva",
+        "Contraste → pero / sin embargo"
+      ],
+      [
+        "Cause → because · result → so",
+        "cóz — bikóz · rizált — sóu",
+        "Causa → porque · resultado → así que"
+      ]
+    ],
+    "pattern": "Los conectores muestran relaciones entre ideas. And y also añaden información; but y however introducen contraste; because introduce causa y so una consecuencia. However suele iniciar una nueva frase, seguido de coma, o aparecer entre pausas. First, then y finally organizan una secuencia. For example introduce un ejemplo. Escoge el conector por su función y evita acumularlos.",
+    "pairs": [
+      [
+        "I work and study.",
+        "ai uérk and stádi",
+        "Trabajo y estudio."
+      ],
+      [
+        "It's useful. However, it's expensive.",
+        "its iúsful. hauéva, its ikspénsiv",
+        "Es útil. Sin embargo, es caro."
+      ],
+      [
+        "First, check the instructions.",
+        "ferst, chek di instrákshons",
+        "Primero, comprueba las instrucciones."
+      ]
+    ],
+    "examples": [
+      [
+        "The report is short, but it contains the key facts.",
+        "de ripót iz short, bat it contéins de kí facts",
+        "El informe es breve, pero contiene los datos clave."
+      ],
+      [
+        "I study every day. I also practise speaking.",
+        "ai stádi évri déi. ai ólsou práktis spíking",
+        "Estudio todos los días. También practico hablar."
+      ],
+      [
+        "For example, we could review the access rules.",
+        "fo igzámpol, ui cud riviú di ákses rúls",
+        "Por ejemplo, podríamos revisar las normas de acceso."
+      ],
+      [
+        "First, identify the issue. Then, discuss the options.",
+        "ferst, aidéntifai di íshu. den, discás di ópshons",
+        "Primero, identifica el problema. Después, comenta las opciones."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "The tool is useful, ___ it is expensive.",
+          "de túl iz iúsful, ... it iz ikspénsiv",
+          "La herramienta es útil, pero es cara."
+        ],
+        "options": [
+          [
+            "so",
+            "sóu",
+            "así que"
+          ],
+          [
+            "but",
+            "bat",
+            "pero"
+          ],
+          [
+            "because",
+            "bikóz",
+            "porque"
+          ]
+        ],
+        "answer": 1,
+        "hint": "But conecta ideas en contraste."
+      },
+      {
+        "stem": [
+          "I study English. I ___ study networking.",
+          "ai stádi ínglish. ai ... stádi nétuérking",
+          "Estudio inglés. También estudio redes."
+        ],
+        "options": [
+          [
+            "however",
+            "hauéva",
+            "sin embargo"
+          ],
+          [
+            "finally",
+            "fáinali",
+            "finalmente"
+          ],
+          [
+            "also",
+            "ólsou",
+            "también"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Also añade información."
+      },
+      {
+        "stem": [
+          "Which word introduces the final step?",
+          "uich uérd introdiúsiz de fáinal step",
+          "¿Qué palabra introduce el último paso?"
+        ],
+        "options": [
+          [
+            "Finally",
+            "fáinali",
+            "Finalmente"
+          ],
+          [
+            "Because",
+            "bikóz",
+            "Porque"
+          ],
+          [
+            "However",
+            "hauéva",
+            "Sin embargo"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Finally cierra una secuencia."
+      }
+    ],
+    "production": "Explica cómo organizas una sesión de estudio en cuatro frases. Utiliza first, then, also y finally. Añade un contraste con however si procede.",
+    "takeaway": "Link → add, contrast, explain, sequence."
+  },
+  "B1.11.G05": {
+    "objective": [
+      "I can describe how I feel and respond to other people's feelings.",
+      "ai can diskráib háu ai fíl an rispónd tu áda pípols fílings",
+      "Describir cómo me siento y responder a las emociones de otras personas."
+    ],
+    "visual": [
+      [
+        "Feel + adjective",
+        "fíl plas ádyektiv",
+        "Sentirse + adjetivo"
+      ],
+      [
+        "Be + adjective + about",
+        "bí plas ádyektiv plas abáut",
+        "Estar + adjetivo + respecto a"
+      ],
+      [
+        "Response → acknowledge",
+        "rispóns — aknólidy",
+        "Respuesta → reconocer lo que expresa otra persona"
+      ]
+    ],
+    "pattern": "Usa I feel + adjetivo o I'm + adjetivo para describir tu estado: calm, worried, excited, frustrated. Worried about indica preocupación por algo; interested in, interés. Distingue bored (la persona siente aburrimiento) de boring (algo resulta aburrido), y excited de exciting. Preguntar How are you feeling? o escuchar sin asumir permite responder con respeto. No todas las personas expresan emociones del mismo modo.",
+    "pairs": [
+      [
+        "I feel calm.",
+        "ai fíl cam",
+        "Me siento tranquila."
+      ],
+      [
+        "I'm worried about the exam.",
+        "aim uórid abáut di igzám",
+        "Me preocupa el examen."
+      ],
+      [
+        "That sounds frustrating.",
+        "dat sáunds frustréiting",
+        "Eso parece frustrante."
+      ]
+    ],
+    "examples": [
+      [
+        "I'm excited about the new course.",
+        "aim iksáitid abáut de niú córs",
+        "Me ilusiona el nuevo curso."
+      ],
+      [
+        "This exercise is confusing.",
+        "dis éksasaiz iz confiúsing",
+        "Este ejercicio resulta confuso."
+      ],
+      [
+        "I feel confused about the instructions.",
+        "ai fíl confiúzd abáut di instrákshons",
+        "Estoy confusa respecto a las instrucciones."
+      ],
+      [
+        "I'm sorry to hear that. Do you want to talk?",
+        "aim sóri tu hía dat. du iú uont tu tók",
+        "Siento oír eso. ¿Quieres hablar?"
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "The lesson makes me feel bored. I am ___.",
+          "de léson méiks mí fíl bórd. ai am ...",
+          "La lección me hace sentir aburrida. Estoy aburrida."
+        ],
+        "options": [
+          [
+            "boring",
+            "bóring",
+            "aburrido, que provoca aburrimiento"
+          ],
+          [
+            "bored",
+            "bórd",
+            "aburrida"
+          ],
+          [
+            "bore",
+            "bór",
+            "aburrir"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Bored describe cómo se siente la persona."
+      },
+      {
+        "stem": [
+          "I'm worried ___ the result.",
+          "aim uórid ... de rizált",
+          "Me preocupa el resultado."
+        ],
+        "options": [
+          [
+            "in",
+            "in",
+            "en"
+          ],
+          [
+            "at",
+            "at",
+            "en"
+          ],
+          [
+            "about",
+            "abáut",
+            "por"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Worried about + motivo."
+      },
+      {
+        "stem": [
+          "Which reply acknowledges a person's frustration?",
+          "uich riplái aknólidyiz a pérsons frustréishon",
+          "¿Qué respuesta reconoce la frustración de una persona?"
+        ],
+        "options": [
+          [
+            "That sounds frustrating.",
+            "dat sáunds frustréiting",
+            "Eso parece frustrante."
+          ],
+          [
+            "You must feel happy.",
+            "iú mast fíl hápi",
+            "Debes sentirte feliz."
+          ],
+          [
+            "It's not important.",
+            "its not impórtant",
+            "No es importante."
+          ]
+        ],
+        "answer": 0,
+        "hint": "Reconoce la emoción sin imponer una interpretación."
+      }
+    ],
+    "production": "Escribe cómo te sientes en tres situaciones diferentes. Después formula una respuesta respetuosa a una persona que dice sentirse preocupada.",
+    "takeaway": "Feeling → context → acknowledgment."
+  },
+  "B1.11.G06": {
+    "objective": [
+      "I can ask for clarification when I do not understand.",
+      "ai can ask fo clarifikéishon uen ai du not anderstánd",
+      "Pedir aclaraciones cuando no entiendo algo."
+    ],
+    "visual": [
+      [
+        "Repeat → Could you say that again?",
+        "ripít — cud iú séi dat agén",
+        "Repetir → ¿Podrías decirlo de nuevo?"
+      ],
+      [
+        "Meaning → What do you mean by…?",
+        "míning — uot du iú mín bai",
+        "Significado → ¿Qué quieres decir con…?"
+      ],
+      [
+        "Check → Do you mean…?",
+        "chek — du iú mín",
+        "Comprobar → ¿Quieres decir…?"
+      ]
+    ],
+    "pattern": "Si no entiendes una frase, no necesitas fingir que la has entendido. Pide repetición, menor velocidad, un ejemplo o una explicación. What does X mean? pregunta por significado. What do you mean by X? pregunta por lo que la persona quiere decir. Do you mean…? o So, if I understand correctly… permiten comprobar tu interpretación. En preguntas indirectas se conserva el orden afirmativo: Could you tell me what this means?",
+    "pairs": [
+      [
+        "Could you repeat that, please?",
+        "cud iú ripít dat, plís",
+        "¿Podrías repetir eso, por favor?"
+      ],
+      [
+        "What does this word mean?",
+        "uot daz dis uérd mín",
+        "¿Qué significa esta palabra?"
+      ],
+      [
+        "Could you give me an example?",
+        "cud iú guiv mí an igzámpol",
+        "¿Podrías ponerme un ejemplo?"
+      ]
+    ],
+    "examples": [
+      [
+        "Could you speak a little more slowly?",
+        "cud iú spík a lítol móo slóuli",
+        "¿Podrías hablar un poco más despacio?"
+      ],
+      [
+        "What do you mean by access control?",
+        "uot du iú mín bai ákses contróul",
+        "¿Qué quieres decir con control de acceso?"
+      ],
+      [
+        "Could you explain what this message means?",
+        "cud iú ikspléin uot dis mésich míns",
+        "¿Podrías explicar qué significa este mensaje?"
+      ],
+      [
+        "So, if I understand correctly, we need to wait.",
+        "sóu, if ai anderstánd coréktli, ui níd tu uéit",
+        "Entonces, si he entendido bien, tenemos que esperar."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Which phrase asks someone to repeat something?",
+          "uich fréiz asks sámuan tu ripít sámzing",
+          "¿Qué expresión pide a alguien que repita algo?"
+        ],
+        "options": [
+          [
+            "Could you say that again, please?",
+            "cud iú séi dat agén, plís",
+            "¿Podrías decir eso de nuevo, por favor?"
+          ],
+          [
+            "I agree completely.",
+            "ai agrí complítli",
+            "Estoy totalmente de acuerdo."
+          ],
+          [
+            "See you tomorrow.",
+            "sí iú tumórou",
+            "Hasta mañana."
+          ]
+        ],
+        "answer": 0,
+        "hint": "Could you say that again? pide repetición."
+      },
+      {
+        "stem": [
+          "What do you mean ___ this term?",
+          "uot du iú mín ... dis term",
+          "¿Qué quieres decir con este término?"
+        ],
+        "options": [
+          [
+            "to",
+            "tu",
+            "a"
+          ],
+          [
+            "by",
+            "bai",
+            "con"
+          ],
+          [
+            "at",
+            "at",
+            "en"
+          ]
+        ],
+        "answer": 1,
+        "hint": "What do you mean by…?"
+      },
+      {
+        "stem": [
+          "Could you explain what ___?",
+          "cud iú ikspléin uot ...",
+          "¿Podrías explicar qué significa esto?"
+        ],
+        "options": [
+          [
+            "does this mean",
+            "daz dis mín",
+            "orden de pregunta directa"
+          ],
+          [
+            "this mean",
+            "dis mín",
+            "forma incorrecta"
+          ],
+          [
+            "this means",
+            "dis míns",
+            "esto significa"
+          ]
+        ],
+        "answer": 2,
+        "hint": "En pregunta indirecta: what + sujeto + verbo."
+      }
+    ],
+    "production": "Imagina que escuchas un término técnico desconocido. Pide que lo repitan, solicita un ejemplo y comprueba tu interpretación con Do you mean…?",
+    "takeaway": "Repeat → clarify → confirm."
+  },
+  "B1.11.G07": {
+    "objective": [
+      "I can use everyday social expressions in different situations.",
+      "ai can iúz évridei sóushal ikspréshons in dífrent sichuéishons",
+      "Utilizar expresiones sociales habituales en distintas situaciones."
+    ],
+    "visual": [
+      [
+        "Opening → greeting",
+        "óupening — gríting",
+        "Inicio → saludo"
+      ],
+      [
+        "Interaction → thanks / apologies",
+        "interákshon — zanks / apólodyis",
+        "Interacción → agradecimientos / disculpas"
+      ],
+      [
+        "Closing → farewell",
+        "clóuzing — feuél",
+        "Cierre → despedida"
+      ]
+    ],
+    "pattern": "Good morning y Hello funcionan en muchos contextos; Hi suele ser informal. Please, thank you y sorry facilitan peticiones y respuestas corteses. En inglés británico, Cheers puede significar gracias o una despedida informal. Excuse me sirve para llamar la atención o interrumpir; Sorry para disculparse. How are you? puede funcionar como saludo y admitir una respuesta breve; depende del contexto. Las convenciones varían según la cultura, el entorno y las preferencias personales.",
+    "pairs": [
+      [
+        "Nice to meet you.",
+        "náis tu mít iú",
+        "Encantada de conocerte."
+      ],
+      [
+        "Thanks for your help.",
+        "zanks fo io help",
+        "Gracias por tu ayuda."
+      ],
+      [
+        "See you later.",
+        "sí iú léita",
+        "Hasta luego."
+      ]
+    ],
+    "examples": [
+      [
+        "Excuse me, may I ask a question?",
+        "ikskiús mí, méi ai ask a cuéschon",
+        "Perdona, ¿puedo hacer una pregunta?"
+      ],
+      [
+        "Sorry I'm late.",
+        "sóri aim léit",
+        "Perdona por llegar tarde."
+      ],
+      [
+        "You're welcome.",
+        "iur uélcam",
+        "De nada."
+      ],
+      [
+        "Cheers, see you next week.",
+        "chíaz, sí iú nekst uík",
+        "Gracias, hasta la semana que viene."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "You need to get someone's attention politely. Say:",
+          "iú níd tu get sámuans aténshon poláitli. séi",
+          "Necesitas llamar la atención de alguien con cortesía. Di:"
+        ],
+        "options": [
+          [
+            "See you soon.",
+            "sí iú sún",
+            "Hasta pronto."
+          ],
+          [
+            "Excuse me.",
+            "ikskiús mí",
+            "Disculpa."
+          ],
+          [
+            "Good night.",
+            "gud náit",
+            "Buenas noches, al despedirse."
+          ]
+        ],
+        "answer": 1,
+        "hint": "Excuse me permite solicitar atención."
+      },
+      {
+        "stem": [
+          "Someone says 'Thank you'. A suitable response is:",
+          "sámuan ses zank iú. a sútabol rispóns iz",
+          "Alguien dice gracias. Una respuesta adecuada es:"
+        ],
+        "options": [
+          [
+            "I'm late.",
+            "aim léit",
+            "Llego tarde."
+          ],
+          [
+            "Never have I.",
+            "néva hav ai",
+            "Nunca he."
+          ],
+          [
+            "You're welcome.",
+            "iur uélcam",
+            "De nada."
+          ]
+        ],
+        "answer": 2,
+        "hint": "You're welcome responde a un agradecimiento."
+      },
+      {
+        "stem": [
+          "Which expression can informally mean thanks in British English?",
+          "uich ikspréshon can infórmali mín zanks in brítish ínglish",
+          "¿Qué expresión puede significar gracias informalmente en inglés británico?"
+        ],
+        "options": [
+          [
+            "Cheers.",
+            "chíaz",
+            "Gracias."
+          ],
+          [
+            "Good night.",
+            "gud náit",
+            "Buenas noches."
+          ],
+          [
+            "Excuse me.",
+            "ikskiús mí",
+            "Disculpa."
+          ]
+        ],
+        "answer": 0,
+        "hint": "Cheers es un agradecimiento informal frecuente."
+      }
+    ],
+    "production": "Construye un diálogo de seis intercambios al conocer a una compañera de curso: saludo, pregunta, petición cortés, agradecimiento, respuesta y despedida.",
+    "takeaway": "Greet → interact → close."
+  },
+  "B1.11.C01": {
+    "objective": [
+      "I can understand and explain simple technical instructions.",
+      "ai can anderstánd an ekspléin símpl téknikal instrákshons",
+      "Comprender y explicar instrucciones técnicas sencillas."
+    ],
+    "visual": [
+      [
+        "Prerequisite → before you start",
+        "prirékuizit — bifóo iú start",
+        "Requisito previo → antes de empezar"
+      ],
+      [
+        "Instruction → base verb",
+        "instrákshon — béis verb",
+        "Instrucción → verbo base"
+      ],
+      [
+        "Verification → check the result",
+        "verifikéishon — chek de rizált",
+        "Verificación → comprobar el resultado"
+      ]
+    ],
+    "pattern": "En una instrucción técnica, el imperativo empieza habitualmente con un verbo en forma base: Check, Open, Select. Don't + verbo base indica una prohibición. First, next, then y finally ordenan pasos; before y after sitúan requisitos o verificaciones. A prerequisite es una condición necesaria antes de iniciar una tarea. Expected result es lo que debería observarse. Si una instrucción implica cambios en un sistema, confirma que está autorizada y que se comprenden sus efectos.",
+    "pairs": [
+      [
+        "Check the prerequisites.",
+        "chek de prirékuizits",
+        "Comprueba los requisitos previos."
+      ],
+      [
+        "Follow the instructions.",
+        "fólou di instrákshons",
+        "Sigue las instrucciones."
+      ],
+      [
+        "Verify the result.",
+        "vérifai de rizált",
+        "Verifica el resultado."
+      ]
+    ],
+    "examples": [
+      [
+        "First, open the approved documentation.",
+        "ferst, óupen di aprúvd dokiumentéishon",
+        "Primero, abre la documentación aprobada."
+      ],
+      [
+        "Before you start, check the scope.",
+        "bifóo iú start, chek de scóup",
+        "Antes de empezar, comprueba el alcance."
+      ],
+      [
+        "Don't change the settings without authorisation.",
+        "dóunt chéindy de sétings uidáut ozoraizéishon",
+        "No cambies la configuración sin autorización."
+      ],
+      [
+        "Finally, record the expected and actual results.",
+        "fáinali, ricórd di ikspéktid an ákchual rizálts",
+        "Por último, registra los resultados esperados y reales."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Which word introduces a prerequisite?",
+          "uich uérd introdiúsiz a prirékuizit",
+          "¿Qué palabra introduce una condición previa?"
+        ],
+        "options": [
+          [
+            "Finally",
+            "fáinali",
+            "Por último"
+          ],
+          [
+            "Before",
+            "bifóo",
+            "Antes de"
+          ],
+          [
+            "Yesterday",
+            "yéstadei",
+            "Ayer"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Before sitúa una acción antes de otra."
+      },
+      {
+        "stem": [
+          "___ the documentation before starting.",
+          "... de dokiumentéishon bifóo stárting",
+          "Consulta la documentación antes de empezar."
+        ],
+        "options": [
+          [
+            "Reading",
+            "ríding",
+            "Leyendo"
+          ],
+          [
+            "Reads",
+            "rídz",
+            "Lee, tercera persona"
+          ],
+          [
+            "Read",
+            "ríd",
+            "Lee"
+          ]
+        ],
+        "answer": 2,
+        "hint": "El imperativo utiliza el verbo base."
+      },
+      {
+        "stem": [
+          "Which instruction prohibits an unauthorised change?",
+          "uich instrákshon proibíts an anózoraizd chéindy",
+          "¿Qué instrucción prohíbe un cambio no autorizado?"
+        ],
+        "options": [
+          [
+            "Don't modify the settings without permission.",
+            "dóunt módifai de sétings uidáut permíshon",
+            "No modifiques la configuración sin permiso."
+          ],
+          [
+            "Modify every setting.",
+            "módifai évri séting",
+            "Modifica todos los ajustes."
+          ],
+          [
+            "The settings are new.",
+            "de sétings ar niú",
+            "Los ajustes son nuevos."
+          ]
+        ],
+        "answer": 0,
+        "hint": "Don't + verbo base indica prohibición."
+      }
+    ],
+    "production": "Redacta cuatro instrucciones para revisar documentación de un laboratorio ficticio: requisito previo, lectura del alcance, registro de observaciones y comprobación final. Incluye una prohibición de cambios no autorizados.",
+    "takeaway": "Prerequisite → steps → verification."
+  },
+  "B1.11.C02": {
+    "objective": [
+      "I can ask for technical assistance and explain what I have tried.",
+      "ai can ask fo téknikal asístans an ekspléin uot ai hav tráid",
+      "Solicitar ayuda técnica y explicar qué he intentado."
+    ],
+    "visual": [
+      [
+        "Context → environment",
+        "cóntekst — inváironment",
+        "Contexto → entorno"
+      ],
+      [
+        "Issue → observed symptom",
+        "íshu — obsérvd símptom",
+        "Problema → síntoma observado"
+      ],
+      [
+        "Request → specific help",
+        "rikuést — spesífik help",
+        "Petición → ayuda concreta"
+      ]
+    ],
+    "pattern": "Al pedir soporte, indica el entorno relevante (sistema, versión y aplicación), describe el síntoma y menciona las comprobaciones realizadas. Present perfect permite explicar lo que ya has probado: I've checked…; past simple sitúa un hecho terminado en un momento concreto: It worked yesterday. Could you help me with…? y Could you explain…? son peticiones corteses. Comparte solo información necesaria y autorizada: nunca contraseñas, tokens ni datos sensibles en un mensaje de soporte.",
+    "pairs": [
+      [
+        "I'm having trouble with the application.",
+        "aim háving trábol uiz di aplikéishon",
+        "Tengo problemas con la aplicación."
+      ],
+      [
+        "I've already checked the documentation.",
+        "aiv olrédi chekt de dokiumentéishon",
+        "Ya he consultado la documentación."
+      ],
+      [
+        "Could you help me troubleshoot this issue?",
+        "cud iú help mí trábolshút dis íshu",
+        "¿Podrías ayudarme a diagnosticar este problema?"
+      ]
+    ],
+    "examples": [
+      [
+        "I'm using the test environment.",
+        "aim iúsing de test inváironment",
+        "Estoy utilizando el entorno de pruebas."
+      ],
+      [
+        "The application shows an error when I open it.",
+        "di aplikéishon shóus an éra uen ai óupen it",
+        "La aplicación muestra un error cuando la abro."
+      ],
+      [
+        "I've checked the version, but I haven't found the cause.",
+        "aiv chekt de vérshon, bat ai hávent fáund de cóz",
+        "He comprobado la versión, pero no he encontrado la causa."
+      ],
+      [
+        "Could you tell me what I should check next?",
+        "cud iú tel mí uot ai shud chek nekst",
+        "¿Podrías decirme qué debería comprobar a continuación?"
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Which sentence politely asks for technical help?",
+          "uich séntens poláitli asks fo téknikal help",
+          "¿Qué frase pide ayuda técnica con cortesía?"
+        ],
+        "options": [
+          [
+            "Fix it now.",
+            "fiks it náu",
+            "Arréglalo ahora."
+          ],
+          [
+            "I don't care.",
+            "ai dóunt kéa",
+            "No me importa."
+          ],
+          [
+            "Could you help me with this issue?",
+            "cud iú help mí uiz dis íshu",
+            "¿Podrías ayudarme con este problema?"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Could you help me…? es una petición cortés."
+      },
+      {
+        "stem": [
+          "I've already ___ the documentation.",
+          "aiv olrédi ... de dokiumentéishon",
+          "Ya he consultado la documentación."
+        ],
+        "options": [
+          [
+            "checked",
+            "chekt",
+            "consultado"
+          ],
+          [
+            "check",
+            "chek",
+            "consultar"
+          ],
+          [
+            "checking",
+            "chéking",
+            "consultando"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Present perfect: have + participio."
+      },
+      {
+        "stem": [
+          "Which detail should not be included in an ordinary support message?",
+          "uich díteil shud not bí inclúdid in an órdinari sapót mésich",
+          "¿Qué dato no debería incluirse en un mensaje de soporte corriente?"
+        ],
+        "options": [
+          [
+            "Application version.",
+            "aplikéishon vérshon",
+            "Versión de la aplicación."
+          ],
+          [
+            "My password.",
+            "mai pásuéd",
+            "Mi contraseña."
+          ],
+          [
+            "An authorised non-sensitive error message.",
+            "an ózoraizd non sénsitiv éra mésich",
+            "Un mensaje de error autorizado y no sensible."
+          ]
+        ],
+        "answer": 1,
+        "hint": "No compartas contraseñas ni secretos."
+      }
+    ],
+    "production": "Redacta una petición de soporte ficticia de cuatro frases: entorno, síntoma, comprobación ya realizada y pregunta concreta. Usa present perfect y Could you…? Emplea únicamente datos inventados no sensibles.",
+    "takeaway": "Context → symptom → checks → request."
+  },
+  "B1.11.C03": {
+    "objective": [
+      "I can report a technical problem clearly and objectively.",
+      "ai can ripót a téknikal próblem clíali an obyéktivli",
+      "Comunicar un problema técnico de forma clara y objetiva."
+    ],
+    "visual": [
+      [
+        "Expected behaviour → what should happen",
+        "ikspéktid bihéivia — uot shud hápen",
+        "Comportamiento esperado → qué debería ocurrir"
+      ],
+      [
+        "Actual behaviour → what happened",
+        "ákchual bihéivia — uot hápend",
+        "Comportamiento real → qué ocurrió"
+      ],
+      [
+        "Impact → who or what is affected",
+        "ímpakt — hú oo uot iz aféktid",
+        "Impacto → a quién o qué afecta"
+      ]
+    ],
+    "pattern": "Un informe de problema técnico describe el entorno, el momento, el comportamiento esperado y el observado, y el impacto confirmado. Si es seguro y está autorizado, incluye pasos de reproducción; en caso contrario, describe las observaciones existentes. Distingue incident (suceso o incidencia) de issue (problema general) y actual (real, no 'actual' en el sentido de presente). Usa observed, appears y may para distinguir evidencia e hipótesis. No incluyas secretos ni afirmes una causa raíz sin verificar.",
+    "pairs": [
+      [
+        "Expected behaviour.",
+        "ikspéktid bihéivia",
+        "Comportamiento esperado."
+      ],
+      [
+        "Actual behaviour.",
+        "ákchual bihéivia",
+        "Comportamiento observado o real."
+      ],
+      [
+        "The cause is not yet confirmed.",
+        "de cóz iz not yet conférmd",
+        "La causa aún no está confirmada."
+      ]
+    ],
+    "examples": [
+      [
+        "At nine o'clock, the test application displayed an error.",
+        "at náin oclók, de test aplikéishon displéid an éra",
+        "A las nueve, la aplicación de pruebas mostró un error."
+      ],
+      [
+        "The page should load, but it doesn't.",
+        "de péidy shud lóud, bat it dásent",
+        "La página debería cargarse, pero no lo hace."
+      ],
+      [
+        "Two users reported the same issue.",
+        "tú iúzas ripótid de séim íshu",
+        "Dos usuarios comunicaron el mismo problema."
+      ],
+      [
+        "The cause might be a configuration issue, but we need to verify it.",
+        "de cóz máit bí a configuiuréishon íshu, bat ui níd tu vérifai it",
+        "La causa podría ser un problema de configuración, pero necesitamos verificarlo."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Which section explains what should happen?",
+          "uich sékshon ikspléins uot shud hápen",
+          "¿Qué apartado explica lo que debería ocurrir?"
+        ],
+        "options": [
+          [
+            "Expected behaviour.",
+            "ikspéktid bihéivia",
+            "Comportamiento esperado."
+          ],
+          [
+            "Actual behaviour.",
+            "ákchual bihéivia",
+            "Comportamiento real."
+          ],
+          [
+            "Root cause.",
+            "rút cóz",
+            "Causa raíz."
+          ]
+        ],
+        "answer": 0,
+        "hint": "Expected significa esperado."
+      },
+      {
+        "stem": [
+          "Which sentence distinguishes an observation from a hypothesis?",
+          "uich séntens distínguishiz an observéishon from a haipózesis",
+          "¿Qué frase distingue una observación de una hipótesis?"
+        ],
+        "options": [
+          [
+            "The error proves every server is broken.",
+            "di éra prúvs évri sérva iz bróuken",
+            "El error demuestra que todos los servidores están averiados."
+          ],
+          [
+            "The application displays an error; the cause is unknown.",
+            "di aplikéishon displéis an éra; de cóz iz annóun",
+            "La aplicación muestra un error; la causa es desconocida."
+          ],
+          [
+            "The cause is definitely a cyberattack.",
+            "de cóz iz définitli a sáiberaták",
+            "La causa es sin duda un ciberataque."
+          ]
+        ],
+        "answer": 1,
+        "hint": "Describe lo observado y reconoce que falta identificar la causa."
+      },
+      {
+        "stem": [
+          "What does actual behaviour mean in a technical report?",
+          "uot daz ákchual bihéivia mín in a téknikal ripót",
+          "¿Qué significa actual behaviour en un informe técnico?"
+        ],
+        "options": [
+          [
+            "Future behaviour.",
+            "fiúcha bihéivia",
+            "Comportamiento futuro."
+          ],
+          [
+            "Expected behaviour.",
+            "ikspéktid bihéivia",
+            "Comportamiento esperado."
+          ],
+          [
+            "Observed behaviour.",
+            "obsérvd bihéivia",
+            "Comportamiento observado."
+          ]
+        ],
+        "answer": 2,
+        "hint": "Actual significa real, el comportamiento que se observa."
+      }
+    ],
+    "production": "Escribe un informe breve de una incidencia ficticia: entorno de pruebas, resultado esperado, resultado observado, impacto y siguiente paso. No inventes la causa; indica explícitamente si no está confirmada.",
+    "takeaway": "Expected → observed → impact → next step."
+  },
+  "B1.11.CP": {
+    "objective": [
+      "I can share opinions, ask questions and report a technical issue.",
+      "ai can shéa opínions, ask cuéschons an ripót a téknikal íshu",
+      "Compartir opiniones, solicitar aclaraciones y comunicar un problema técnico."
+    ],
+    "visual": [
+      [
+        "Opinion → reason",
+        "opínion — rízon",
+        "Opinión → razón"
+      ],
+      [
+        "Clarification → confirmation",
+        "clarifikéishon — conférméishon",
+        "Aclaración → confirmación"
+      ],
+      [
+        "Technical report → evidence and request",
+        "téknikal ripót — évidens an rikuést",
+        "Informe técnico → evidencia y petición"
+      ]
+    ],
+    "pattern": "Usa I think para una opinión, I agree para mostrar acuerdo y I see your point, but… para contrastar respetuosamente. Conecta ideas mediante because, however o so. Si algo no se entiende, solicita aclaración y comprueba el significado. En comunicación técnica distingue comportamiento esperado, observado e impacto; expresa hipótesis como posibilidades y pide un siguiente paso concreto sin compartir secretos.",
+    "pairs": [
+      [
+        "I think we need more evidence.",
+        "ai zink ui níd móo évidens",
+        "Creo que necesitamos más evidencia."
+      ],
+      [
+        "Could you clarify that?",
+        "cud iú clárifai dat",
+        "¿Podrías aclarar eso?"
+      ],
+      [
+        "The cause is not yet confirmed.",
+        "de cóz iz not yet conférmd",
+        "La causa aún no está confirmada."
+      ]
+    ],
+    "examples": [
+      [
+        "I see your point, but I'd like to check the facts.",
+        "ai sí io póint, bat aid láik tu chek de facts",
+        "Entiendo tu punto de vista, pero me gustaría comprobar los hechos."
+      ],
+      [
+        "Could you explain what the error message means?",
+        "cud iú ikspléin uot di éra mésich míns",
+        "¿Podrías explicar qué significa el mensaje de error?"
+      ],
+      [
+        "I've already checked the documentation.",
+        "aiv olrédi chekt de dokiumentéishon",
+        "Ya he consultado la documentación."
+      ],
+      [
+        "The expected result is a successful sign-in.",
+        "di ikspéktid rizált iz a saksésful sáin in",
+        "El resultado esperado es un inicio de sesión correcto."
+      ],
+      [
+        "The application shows an error, so we need to investigate further.",
+        "di aplikéishon shóus an éra, sóu ui níd tu invéstigueit férda",
+        "La aplicación muestra un error, así que necesitamos investigar más."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Which expression introduces an opinion?",
+          "uich ikspréshon introdiúsiz an opínion",
+          "¿Qué expresión introduce una opinión?"
+        ],
+        "options": [
+          [
+            "In my opinion…",
+            "in mai opínion",
+            "En mi opinión…"
+          ],
+          [
+            "At eight o'clock…",
+            "at éit oclók",
+            "A las ocho…"
+          ],
+          [
+            "On Monday…",
+            "on mándei",
+            "El lunes…"
+          ]
+        ],
+        "answer": 0,
+        "hint": "In my opinion señala una perspectiva personal."
+      },
+      {
+        "stem": [
+          "I agree in part, ___ I have a question.",
+          "ai agrí in part, ... ai hav a cuéschon",
+          "Estoy de acuerdo en parte, pero tengo una pregunta."
+        ],
+        "options": [
+          [
+            "so",
+            "sóu",
+            "así que"
+          ],
+          [
+            "but",
+            "bat",
+            "pero"
+          ],
+          [
+            "because",
+            "bikóz",
+            "porque"
+          ]
+        ],
+        "answer": 1,
+        "hint": "But introduce contraste."
+      },
+      {
+        "stem": [
+          "Could you explain what this ___?",
+          "cud iú ikspléin uot dis ...",
+          "¿Podrías explicar qué significa esto?"
+        ],
+        "options": [
+          [
+            "mean",
+            "mín",
+            "significar"
+          ],
+          [
+            "does mean",
+            "daz mín",
+            "forma incorrecta aquí"
+          ],
+          [
+            "means",
+            "míns",
+            "significa"
+          ]
+        ],
+        "answer": 2,
+        "hint": "En pregunta indirecta, this + means."
+      },
+      {
+        "stem": [
+          "I've already ___ the version.",
+          "aiv olrédi ... de vérshon",
+          "Ya he comprobado la versión."
+        ],
+        "options": [
+          [
+            "checked",
+            "chekt",
+            "comprobado"
+          ],
+          [
+            "check",
+            "chek",
+            "comprobar"
+          ],
+          [
+            "checking",
+            "chéking",
+            "comprobando"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Have + past participle."
+      },
+      {
+        "stem": [
+          "The result we observe is the ___ result.",
+          "de rizált ui obsérv iz di ... rizált",
+          "El resultado que observamos es el resultado real."
+        ],
+        "options": [
+          [
+            "expected",
+            "ikspéktid",
+            "esperado"
+          ],
+          [
+            "actual",
+            "ákchual",
+            "real"
+          ],
+          [
+            "imaginary",
+            "imádyinari",
+            "imaginario"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Actual significa real."
+      },
+      {
+        "stem": [
+          "Which is appropriate when the cause is uncertain?",
+          "uich iz apróupriet uen de cóz iz ansértan",
+          "¿Qué es apropiado si la causa es incierta?"
+        ],
+        "options": [
+          [
+            "We guarantee the cause.",
+            "ui garantí de cóz",
+            "Garantizamos la causa."
+          ],
+          [
+            "It is definitely an attack.",
+            "it iz définitli an aták",
+            "Sin duda es un ataque."
+          ],
+          [
+            "We need more evidence to confirm the cause.",
+            "ui níd móo évidens tu conférm de cóz",
+            "Necesitamos más evidencia para confirmar la causa."
+          ]
+        ],
+        "answer": 2,
+        "hint": "Distingue hipótesis y hechos comprobados."
+      }
+    ],
+    "production": "Representa una conversación ficticia con una compañera de soporte: una aplicación de laboratorio no carga. Saluda, expresa una opinión razonada, discrepa con cortesía de una hipótesis no comprobada, pide una aclaración, describe lo esperado y lo observado y acuerda un siguiente paso. Cierra agradeciendo la ayuda.",
+    "takeaway": "Listen → clarify → report → agree."
   }
 };

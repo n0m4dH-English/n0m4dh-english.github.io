@@ -23,7 +23,9 @@ n0m4dH English · General & Cybersecurity English.
 - Module 09 — Descriptions & Comparisons: 10 microunidades y checkpoint disponibles.
 - Module 09: contenido validado por la usuaria.
 - Module 10 — Conditions & Consequences: 10 microunidades y checkpoint disponibles.
-- Módulos 11–12: pendientes de desarrollo.
+- Module 10: contenido validado por la usuaria.
+- Module 11 — Opinions & Social Interaction: 10 microunidades y checkpoint disponibles.
+- Módulo 12: pendiente de desarrollo.
 - B1+, B2, B2+ y C1: planificados.
 
 ## Sitio estático
@@ -31,7 +33,7 @@ Abrir `index.html` o publicar la raíz de la rama `main` mediante GitHub Pages. 
 
 - `assets/curriculum.js`: índice curricular.
 - `assets/app.js`: navegación, motor de lecciones, progreso local y síntesis de voz.
-- `assets/lessons.js`: contenidos de los módulos 01–10 y sus checkpoints (G01 se conserva como piloto original).
+- `assets/lessons.js`: contenidos de los módulos 01–11 y sus checkpoints (G01 se conserva como piloto original).
 - `assets/style.css`: paleta y diseño adaptable.
 - `favicon.png`: emblema NHE aprobado.
 - `assets/social-card.jpg`: portada social de 1200 × 630 px, con emblema y paleta NHE; metadatos Open Graph y Twitter Card en `index.html`.
