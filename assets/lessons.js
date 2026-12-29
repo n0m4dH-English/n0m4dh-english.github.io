@@ -15123,5 +15123,1694 @@ window.NHE_LESSONS = {
     ],
     "production": "Un laboratorio ficticio tiene 15 equipos. La opción A cubre 50 equipos y necesita más tiempo de gestión; B cubre 20 y requiere menos tiempo. Describe las dos opciones, compara cobertura y facilidad de gestión, indica si ambas tienen capacidad suficiente y explica qué elegirías provisionalmente y qué comprobarías antes de decidir. Añade una comparación cotidiana de tu elección.",
     "takeaway": "Describe → compare → choose → justify."
+  },
+  "B1.10.G01": {
+    "objective": [
+      "I can describe general facts and predictable results.",
+      "ai can diskráib dyéneral facts an pridíktabol rizálts",
+      "Describir hechos generales y resultados previsibles."
+    ],
+    "visual": [
+      [
+        "If + present simple → condition",
+        "if plas présent símpl — condíshon",
+        "If + presente simple → condición"
+      ],
+      [
+        "Present simple → result",
+        "présent símpl — rizált",
+        "Presente simple → resultado"
+      ],
+      [
+        "General rule → repeated result",
+        "dyéneral rúl — ripítid rizált",
+        "Regla general → resultado repetido"
+      ]
+    ],
+    "pattern": "El zero conditional expresa hechos generales, reglas, hábitos o resultados que se repiten cuando se cumple una condición. Su patrón habitual es if + present simple, present simple. Se puede invertir el orden; usa coma cuando la condición va primero. When puede sustituir a if si hablamos de situaciones habituales que se producen.",
+    "pairs": [
+      [
+        "If you heat ice, it melts.",
+        "if iú hít áis, it melts",
+        "Si calientas el hielo, se derrite."
+      ],
+      [
+        "If I'm tired, I take a break.",
+        "if aim táiad, ai téik a bréik",
+        "Si estoy cansada, hago una pausa."
+      ],
+      [
+        "Plants need water to grow.",
+        "plants níd uóta tu gróu",
+        "Las plantas necesitan agua para crecer."
+      ]
+    ],
+    "examples": [
+      [
+        "If water reaches its freezing point, it can freeze.",
+        "if uóta ríchiz its frízing póint, it can fríz",
+        "Si el agua alcanza su punto de congelación, puede congelarse."
+      ],
+      [
+        "If you press this switch, the light comes on.",
+        "if iú pres dis suích, de láit cams on",
+        "Si pulsas este interruptor, se enciende la luz."
+      ],
+      [
+        "I feel better when I rest.",
+        "ai fíl béta uen ai rest",
+        "Me siento mejor cuando descanso."
+      ],
+      [
+        "If a file is read-only for a user, that user can't edit it.",
+        "if a fáil iz ríd óunli fo a iúza, dat iúza cant édit it",
+        "Si un archivo es de solo lectura para este usuario, no puede editarlo."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "If you heat ice, it ___.",
+          "if iú hít áis, it ...",
+          "Si calientas el hielo, se derrite."
+        ],
+        "options": [
+          [
+            "melted",
+            "méltid",
+            "se derritió"
+          ],
+          [
+            "melts",
+            "melts",
+            "se derrite"
+          ],
+          [
+            "would melt",
+            "ud melt",
+            "se derretiría"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Hecho general: present simple."
+      },
+      {
+        "stem": [
+          "If she ___ tired, she rests.",
+          "if shi ... táiad, shi rests",
+          "Si está cansada, descansa."
+        ],
+        "options": [
+          [
+            "is",
+            "iz",
+            "está"
+          ],
+          [
+            "will be",
+            "uil bí",
+            "estará"
+          ],
+          [
+            "are",
+            "ar",
+            "están"
+          ]
+        ],
+        "answer": 0,
+        "hint": "She + is en presente."
+      },
+      {
+        "stem": [
+          "Which sentence describes a general rule?",
+          "uich séntens diskráibs a dyéneral rúl",
+          "¿Qué frase describe una regla general?"
+        ],
+        "options": [
+          [
+            "I went home yesterday.",
+            "ai uent hóum yéstadei",
+            "Ayer me fui a casa."
+          ],
+          [
+            "I will call tomorrow.",
+            "ai uil cól tumórou",
+            "Llamaré mañana."
+          ],
+          [
+            "If I'm cold, I put on a jumper.",
+            "if aim cóuld, ai put on a yámpa",
+            "Si tengo frío, me pongo un jersey."
+          ]
+        ],
+        "answer": 2,
+        "hint": "Condición habitual y resultado habitual."
+      }
+    ],
+    "production": "Escribe tres reglas de tu vida cotidiana usando if + presente y un resultado en presente.",
+    "takeaway": "Condition → predictable result."
+  },
+  "B1.10.G02": {
+    "objective": [
+      "I can talk about realistic future conditions and results.",
+      "ai can tók abáut rialístik fiúcha condíshons an rizálts",
+      "Hablar de condiciones futuras posibles y sus resultados."
+    ],
+    "visual": [
+      [
+        "If + present simple",
+        "if plas présent símpl",
+        "Si + presente simple"
+      ],
+      [
+        "Will + base verb",
+        "uil plas béis verb",
+        "Will + verbo base"
+      ],
+      [
+        "Possible event → future consequence",
+        "pósabol ivént — fiúcha cónsicuens",
+        "Suceso posible → consecuencia futura"
+      ]
+    ],
+    "pattern": "El first conditional expresa una condición futura realista y su posible consecuencia. Patrón típico: if + present simple, will + verbo base. También pueden aparecer can, may, might o un imperativo en el resultado, según el grado de certeza o intención. Normalmente no se usa will en la cláusula de condición. La traducción al castellano puede utilizar el presente tras si.",
+    "pairs": [
+      [
+        "If it rains, we'll stay in.",
+        "if it réins, uil stéi in",
+        "Si llueve, nos quedaremos en casa."
+      ],
+      [
+        "If you finish early, call me.",
+        "if iú fínish érli, cól mí",
+        "Si terminas pronto, llámame."
+      ],
+      [
+        "If she's free, she might join us.",
+        "if shis frí, shi máit dyóin as",
+        "Si está libre, quizá se una a nosotros."
+      ]
+    ],
+    "examples": [
+      [
+        "If you study regularly, you'll improve.",
+        "if iú stádi régiularli, iul imprúv",
+        "Si estudias con regularidad, mejorarás."
+      ],
+      [
+        "I'll send the report if I finish it today.",
+        "ail send de ripót if ai fínish it tudéi",
+        "Enviaré el informe si lo termino hoy."
+      ],
+      [
+        "If the service fails, we'll notify the team.",
+        "if de sérvis féils, uil nóutifai de tím",
+        "Si falla el servicio, avisaremos al equipo."
+      ],
+      [
+        "If we need help, we can ask a colleague.",
+        "if ui níd help, ui can ask a cólig",
+        "Si necesitamos ayuda, podemos pedírsela a una compañera."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "If it ___ tomorrow, we'll stay home.",
+          "if it ... tumórou, uil stéi hóum",
+          "Si llueve mañana, nos quedaremos en casa."
+        ],
+        "options": [
+          [
+            "will rain",
+            "uil réin",
+            "lloverá"
+          ],
+          [
+            "rained",
+            "réind",
+            "llovió"
+          ],
+          [
+            "rains",
+            "réins",
+            "llueve"
+          ]
+        ],
+        "answer": 2,
+        "hint": "If + present simple para una condición futura posible."
+      },
+      {
+        "stem": [
+          "If I finish early, I ___ call you.",
+          "if ai fínish érli, ai ... cól iú",
+          "Si termino pronto, te llamaré."
+        ],
+        "options": [
+          [
+            "will",
+            "uil",
+            "auxiliar de futuro"
+          ],
+          [
+            "was",
+            "uoz",
+            "era"
+          ],
+          [
+            "am",
+            "am",
+            "estoy"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Will + verbo base en el resultado."
+      },
+      {
+        "stem": [
+          "If we find a problem, we'll ___ it.",
+          "if ui fáind a próblem, uil ... it",
+          "Si encontramos un problema, informaremos de él."
+        ],
+        "options": [
+          [
+            "reported",
+            "ripótid",
+            "informamos en pasado"
+          ],
+          [
+            "report",
+            "ripót",
+            "informar"
+          ],
+          [
+            "reporting",
+            "ripóting",
+            "informando"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Después de will, verbo base."
+      }
+    ],
+    "production": "Imagina tres situaciones que pueden ocurrir mañana. Explica qué harás en cada caso con if y will.",
+    "takeaway": "Possible condition → future result."
+  },
+  "B1.10.G03": {
+    "objective": [
+      "I can imagine hypothetical situations and their consequences.",
+      "ai can imádyin haipozétikal sichuéishons an dea cónsicuensis",
+      "Imaginar situaciones hipotéticas y sus consecuencias."
+    ],
+    "visual": [
+      [
+        "If + past simple",
+        "if plas past símpl",
+        "Si + pasado simple"
+      ],
+      [
+        "Would + base verb",
+        "ud plas béis verb",
+        "Would + verbo base"
+      ],
+      [
+        "Imaginary situation → imagined result",
+        "imádyinari sichuéishon — imádyind rizált",
+        "Situación imaginaria → resultado hipotético"
+      ]
+    ],
+    "pattern": "El second conditional plantea situaciones imaginarias, poco probables o contrarias a la realidad presente. Se construye normalmente con if + past simple, would + verbo base. El pasado señala distancia hipotética, no necesariamente tiempo pasado. Con be, were es tradicional con todos los sujetos en hipótesis, especialmente If I were you; was también se oye con I/he/she/it en contextos informales. Could o might pueden expresar capacidad o posibilidad hipotéticas.",
+    "pairs": [
+      [
+        "If I had more time, I'd travel.",
+        "if ai had móo táim, aid trável",
+        "Si tuviera más tiempo, viajaría."
+      ],
+      [
+        "If I were you, I'd ask.",
+        "if ai uer iú, aid ask",
+        "Si yo fuera tú, preguntaría."
+      ],
+      [
+        "If we lived nearby, we could meet.",
+        "if ui livd niabái, ui cud mít",
+        "Si viviéramos cerca, podríamos quedar."
+      ]
+    ],
+    "examples": [
+      [
+        "If I knew the answer, I'd tell you.",
+        "if ai niú di ánsa, aid tel iú",
+        "Si supiera la respuesta, te la diría."
+      ],
+      [
+        "If we had a bigger budget, we'd buy new equipment.",
+        "if ui had a bíga bádyit, uid bai niú icuípment",
+        "Si tuviéramos más presupuesto, compraríamos equipos nuevos."
+      ],
+      [
+        "I'd choose a different option if I were in your position.",
+        "aid chúz a dífrent ópshon if ai uer in io pozíshon",
+        "Elegiría una opción diferente si estuviera en tu lugar."
+      ],
+      [
+        "If the backup were unavailable, recovery might take longer.",
+        "if de bácap uer anavéilabol, ricáveri máit téik lónga",
+        "Si la copia de seguridad no estuviera disponible, la recuperación podría tardar más."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "If I ___ more time, I'd learn another language.",
+          "if ai ... móo táim, aid lern anáda lánguidy",
+          "Si tuviera más tiempo, aprendería otro idioma."
+        ],
+        "options": [
+          [
+            "have",
+            "hav",
+            "tengo"
+          ],
+          [
+            "had",
+            "had",
+            "tuviera"
+          ],
+          [
+            "will have",
+            "uil hav",
+            "tendré"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Second conditional: if + past simple."
+      },
+      {
+        "stem": [
+          "If I were you, I ___ ask for help.",
+          "if ai uer iú, ai ... ask fo help",
+          "Si yo fuera tú, pediría ayuda."
+        ],
+        "options": [
+          [
+            "will",
+            "uil",
+            "auxiliar de futuro"
+          ],
+          [
+            "am",
+            "am",
+            "soy"
+          ],
+          [
+            "would",
+            "ud",
+            "auxiliar de condicional"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Would + verbo base."
+      },
+      {
+        "stem": [
+          "Which sentence expresses a hypothetical situation?",
+          "uich séntens iksprésiz a haipozétikal sichuéishon",
+          "¿Qué frase expresa una situación hipotética?"
+        ],
+        "options": [
+          [
+            "If I won, I'd celebrate.",
+            "if ai uan, aid sélebreit",
+            "Si ganara, lo celebraría."
+          ],
+          [
+            "I celebrate every year.",
+            "ai sélebreit évri yía",
+            "Lo celebro todos los años."
+          ],
+          [
+            "I celebrated yesterday.",
+            "ai sélebreitid yéstadei",
+            "Lo celebré ayer."
+          ]
+        ],
+        "answer": 0,
+        "hint": "If + past simple, would + verbo base."
+      }
+    ],
+    "production": "Imagina que tienes más tiempo, más recursos o una habilidad nueva. Escribe tres hipótesis y explica sus consecuencias.",
+    "takeaway": "Hypothetical condition → would + result."
+  },
+  "B1.10.G04": {
+    "objective": [
+      "I can link causes and consequences using because and so.",
+      "ai can link cóziz an cónsicuensis iúsing bikóz an sóu",
+      "Relacionar causas y consecuencias con because y so."
+    ],
+    "visual": [
+      [
+        "Result + because + reason",
+        "rizált plas bikóz plas rízon",
+        "Resultado + porque + razón"
+      ],
+      [
+        "Cause + so + result",
+        "cóz plas sóu plas rizált",
+        "Causa + así que + resultado"
+      ],
+      [
+        "Because of + noun",
+        "bikóz ov plas náun",
+        "Debido a + sustantivo"
+      ]
+    ],
+    "pattern": "Because introduce una causa o explicación, normalmente con sujeto y verbo. So introduce un resultado o consecuencia. Because of va seguido de un sustantivo o grupo nominal. Puedes colocar la cláusula con because antes del resultado, normalmente con coma. Evita usar because y so como conectores duplicados para la misma relación.",
+    "pairs": [
+      [
+        "I stayed home because it rained.",
+        "ai stéid hóum bikóz it réind",
+        "Me quedé en casa porque llovió."
+      ],
+      [
+        "It rained, so I stayed home.",
+        "it réind, sóu ai stéid hóum",
+        "Llovió, así que me quedé en casa."
+      ],
+      [
+        "The match was cancelled because of the rain.",
+        "de mach uoz cánseld bikóz ov de réin",
+        "El partido se canceló por la lluvia."
+      ]
+    ],
+    "examples": [
+      [
+        "She left early because she was tired.",
+        "shi left érli bikóz shi uoz táiad",
+        "Se marchó pronto porque estaba cansada."
+      ],
+      [
+        "The shop was closed, so we went home.",
+        "de shop uoz clóuzd, sóu ui uent hóum",
+        "La tienda estaba cerrada, así que nos fuimos a casa."
+      ],
+      [
+        "Because the network was unavailable, we postponed the meeting.",
+        "bikóz de nétuérk uoz anavéilabol, ui pouspóund de míting",
+        "Como la red no estaba disponible, aplazamos la reunión."
+      ],
+      [
+        "The service stopped because of a power cut.",
+        "de sérvis stopt bikóz ov a páua cat",
+        "El servicio se detuvo debido a un corte eléctrico."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I wore a coat ___ it was cold.",
+          "ai uóo a cóut ... it uoz cóuld",
+          "Me puse un abrigo porque hacía frío."
+        ],
+        "options": [
+          [
+            "so",
+            "sóu",
+            "así que"
+          ],
+          [
+            "because of",
+            "bikóz ov",
+            "debido a"
+          ],
+          [
+            "because",
+            "bikóz",
+            "porque"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Because introduce una cláusula con sujeto y verbo."
+      },
+      {
+        "stem": [
+          "It was late, ___ we went home.",
+          "it uoz léit, ... ui uent hóum",
+          "Era tarde, así que nos fuimos a casa."
+        ],
+        "options": [
+          [
+            "so",
+            "sóu",
+            "así que"
+          ],
+          [
+            "because",
+            "bikóz",
+            "porque"
+          ],
+          [
+            "if",
+            "if",
+            "si"
+          ]
+        ],
+        "answer": 0,
+        "hint": "So introduce el resultado."
+      },
+      {
+        "stem": [
+          "The train was delayed ___ the storm.",
+          "de tréin uoz diléid ... de storm",
+          "El tren se retrasó debido a la tormenta."
+        ],
+        "options": [
+          [
+            "because",
+            "bikóz",
+            "porque"
+          ],
+          [
+            "because of",
+            "bikóz ov",
+            "debido a"
+          ],
+          [
+            "so",
+            "sóu",
+            "así que"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Because of precede a un grupo nominal."
+      }
+    ],
+    "production": "Escribe una causa y su consecuencia. Exprésalas primero con because y después con so, conservando el sentido.",
+    "takeaway": "Because → reason · So → consequence."
+  },
+  "B1.10.G05": {
+    "objective": [
+      "I can distinguish when from if in time and condition clauses.",
+      "ai can distínguish uen from if in táim an condíshon clóziz",
+      "Distinguir when de if en cláusulas temporales y condicionales."
+    ],
+    "visual": [
+      [
+        "When → expected time",
+        "uen — ikspéktid táim",
+        "When → momento esperado"
+      ],
+      [
+        "If → uncertain condition",
+        "if — ansértan condíshon",
+        "If → condición incierta"
+      ],
+      [
+        "Future time clause → present simple",
+        "fiúcha táim clóz — présent símpl",
+        "Cláusula temporal futura → presente simple"
+      ]
+    ],
+    "pattern": "When se refiere al momento en que ocurre algo, normalmente esperado o habitual. If presenta una condición cuya realización no se da por segura. En cláusulas temporales futuras, usamos habitualmente el presente tras when: When I arrive, I'll call. En las condiciones futuras con if también se utiliza el presente. En hechos habituales, if y when pueden coincidir; en preguntas indirectas, if puede significar si, como en I don't know if...",
+    "pairs": [
+      [
+        "When I arrive, I'll call.",
+        "uen ai arráiv, ail cól",
+        "Cuando llegue, llamaré."
+      ],
+      [
+        "If I arrive early, I'll call.",
+        "if ai arráiv érli, ail cól",
+        "Si llego pronto, llamaré."
+      ],
+      [
+        "When I work, I focus.",
+        "uen ai uérk, ai fóucas",
+        "Cuando trabajo, me concentro."
+      ]
+    ],
+    "examples": [
+      [
+        "When the meeting ends, we'll have lunch.",
+        "uen de míting ends, uil hav lanch",
+        "Cuando termine la reunión, comeremos."
+      ],
+      [
+        "If the meeting ends early, we'll go for a walk.",
+        "if de míting ends érli, uil góu fo a uók",
+        "Si termina pronto la reunión, daremos un paseo."
+      ],
+      [
+        "I'll check the message when I get home.",
+        "ail chek de mésich uen ai get hóum",
+        "Comprobaré el mensaje cuando llegue a casa."
+      ],
+      [
+        "If the connection drops, we'll contact support.",
+        "if de conékshon drops, uil cóntakt sapót",
+        "Si se interrumpe la conexión, contactaremos con soporte."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I'm definitely coming home tonight. ___ I get home, I'll call you.",
+          "aim définitli cáming hóum tunáit. ... ai get hóum, ail cól iú",
+          "Sin duda volveré a casa esta noche. Cuando llegue, te llamaré."
+        ],
+        "options": [
+          [
+            "If",
+            "if",
+            "si"
+          ],
+          [
+            "When",
+            "uen",
+            "cuando"
+          ],
+          [
+            "Because of",
+            "bikóz ov",
+            "debido a"
+          ]
+        ],
+        "answer": 1,
+        "hint": "When indica un acontecimiento esperado."
+      },
+      {
+        "stem": [
+          "I'm not sure it's going to rain. ___ it rains, we'll stay inside.",
+          "aim not shúa its góuing tu réin. ... it réins, uil stéi insáid",
+          "No sé si lloverá. Si llueve, nos quedaremos dentro."
+        ],
+        "options": [
+          [
+            "Because",
+            "bikóz",
+            "porque"
+          ],
+          [
+            "So",
+            "sóu",
+            "así que"
+          ],
+          [
+            "If",
+            "if",
+            "si"
+          ]
+        ],
+        "answer": 2,
+        "hint": "If expresa una condición incierta."
+      },
+      {
+        "stem": [
+          "When she ___ tomorrow, we'll start.",
+          "uen shi ... tumórou, uil start",
+          "Cuando llegue mañana, empezaremos."
+        ],
+        "options": [
+          [
+            "arrives",
+            "arráivs",
+            "llegue"
+          ],
+          [
+            "will arrive",
+            "uil arráiv",
+            "llegará"
+          ],
+          [
+            "arrived",
+            "arráivd",
+            "llegó"
+          ]
+        ],
+        "answer": 0,
+        "hint": "When + presente en cláusulas temporales futuras."
+      }
+    ],
+    "production": "Piensa en una cita prevista y una posibilidad incierta. Escribe una frase con when y otra con if.",
+    "takeaway": "When → expected event · If → uncertain condition."
+  },
+  "B1.10.G06": {
+    "objective": [
+      "I can make suggestions and respond to them naturally.",
+      "ai can méik sayéschons an rispónd tu dem náchrali",
+      "Hacer sugerencias y responder de forma natural."
+    ],
+    "visual": [
+      [
+        "Let's + base verb",
+        "lets plas béis verb",
+        "Vamos a + infinitivo"
+      ],
+      [
+        "Why don't we + base verb?",
+        "uai dóunt ui plas béis verb",
+        "¿Por qué no + verbo?"
+      ],
+      [
+        "How about + -ing?",
+        "háu abáut plas ing",
+        "¿Qué tal si + verbo?"
+      ]
+    ],
+    "pattern": "Para sugerir una actividad conjunta, usa Let's + verbo base, Shall we + verbo base? o Why don't we + verbo base? How about y What about admiten un sustantivo o un verbo en -ing. We could + verbo base propone una posibilidad. Responde aceptando, rechazando con cortesía o proponiendo otra opción.",
+    "pairs": [
+      [
+        "Let's take a break.",
+        "lets téik a bréik",
+        "Hagamos una pausa."
+      ],
+      [
+        "Why don't we start now?",
+        "uai dóunt ui start náu",
+        "¿Por qué no empezamos ahora?"
+      ],
+      [
+        "How about meeting later?",
+        "háu abáut míting léita",
+        "¿Qué tal si quedamos más tarde?"
+      ]
+    ],
+    "examples": [
+      [
+        "Shall we have a look together?",
+        "shal ui hav a luk tugéda",
+        "¿Lo miramos juntas?"
+      ],
+      [
+        "We could try a different method.",
+        "ui cud trai a dífrent mézod",
+        "Podríamos probar otro método."
+      ],
+      [
+        "That sounds like a good idea.",
+        "dat sáunds láik a gud aidía",
+        "Me parece una buena idea."
+      ],
+      [
+        "I'd rather wait until tomorrow.",
+        "aid ráda uéit antíl tumórou",
+        "Preferiría esperar hasta mañana."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Let's ___ a break.",
+          "lets ... a bréik",
+          "Hagamos una pausa."
+        ],
+        "options": [
+          [
+            "taking",
+            "téiking",
+            "haciendo"
+          ],
+          [
+            "to take",
+            "tu téik",
+            "hacer con to"
+          ],
+          [
+            "take",
+            "téik",
+            "hacer"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Let's + verbo base."
+      },
+      {
+        "stem": [
+          "How about ___ the report together?",
+          "háu abáut ... de ripót tugéda",
+          "¿Qué tal si revisamos el informe juntas?"
+        ],
+        "options": [
+          [
+            "reviewing",
+            "riviúing",
+            "revisar"
+          ],
+          [
+            "review",
+            "riviú",
+            "revisar sin -ing"
+          ],
+          [
+            "reviewed",
+            "riviúd",
+            "revisado"
+          ]
+        ],
+        "answer": 0,
+        "hint": "How about + -ing."
+      },
+      {
+        "stem": [
+          "___ we try again?",
+          "... ui trai agén",
+          "¿Volvemos a intentarlo?"
+        ],
+        "options": [
+          [
+            "Did",
+            "did",
+            "auxiliar de pasado"
+          ],
+          [
+            "Shall",
+            "shal",
+            "auxiliar de sugerencia"
+          ],
+          [
+            "Are",
+            "ar",
+            "estamos"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Shall we…? propone una acción conjunta."
+      }
+    ],
+    "production": "Propón tres actividades distintas a una compañera. Utiliza Let's, How about y We could; responde a cada propuesta.",
+    "takeaway": "Suggestion → response → alternative."
+  },
+  "B1.10.G07": {
+    "objective": [
+      "I can discuss a problem and agree on a next step.",
+      "ai can discás a próblem an agrí on a nekst step",
+      "Conversar sobre un problema y acordar un siguiente paso."
+    ],
+    "visual": [
+      [
+        "Identify → what happened?",
+        "aidéntifai — uot hápend",
+        "Identificar → ¿qué ocurrió?"
+      ],
+      [
+        "Explore → possible causes",
+        "iksplóo — pósabol cóziz",
+        "Explorar → causas posibles"
+      ],
+      [
+        "Agree → next step",
+        "agrí — nekst step",
+        "Acordar → siguiente paso"
+      ]
+    ],
+    "pattern": "Una conversación para resolver un problema empieza por describir lo observado, preguntar y distinguir hechos de hipótesis. Después, se proponen alternativas con could o should, consecuencias con if y una decisión con will o let's. Usa What seems to be the problem? para aclarar y What if...? para explorar una posibilidad.",
+    "pairs": [
+      [
+        "What's the problem?",
+        "uots de próblem",
+        "¿Cuál es el problema?"
+      ],
+      [
+        "It might be a connection issue.",
+        "it máit bí a conékshon íshu",
+        "Podría ser un problema de conexión."
+      ],
+      [
+        "Let's check the information first.",
+        "lets chek di informéishon ferst",
+        "Comprobemos primero la información."
+      ]
+    ],
+    "examples": [
+      [
+        "What happened before the error?",
+        "uot hápend bifóo di éra",
+        "¿Qué ocurrió antes del error?"
+      ],
+      [
+        "We don't know the cause yet.",
+        "ui dóunt nóu de cóz yet",
+        "Todavía no conocemos la causa."
+      ],
+      [
+        "We could ask the support team.",
+        "ui cud ask de sapót tím",
+        "Podríamos preguntar al equipo de soporte."
+      ],
+      [
+        "If that doesn't help, we'll review the other options.",
+        "if dat dásent help, uil riviú di áda ópshons",
+        "Si eso no ayuda, revisaremos las otras opciones."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Which question helps clarify what happened?",
+          "uich cuéschon helps clárifai uot hápend",
+          "¿Qué pregunta ayuda a aclarar qué ocurrió?"
+        ],
+        "options": [
+          [
+            "What did you notice?",
+            "uot did iú nóutis",
+            "¿Qué observaste?"
+          ],
+          [
+            "It is definitely your fault.",
+            "it iz définitli io fólt",
+            "Sin duda es culpa tuya."
+          ],
+          [
+            "Never mind.",
+            "néva máind",
+            "No importa."
+          ]
+        ],
+        "answer": 0,
+        "hint": "Pregunta por observaciones antes de atribuir causas."
+      },
+      {
+        "stem": [
+          "We don't know the cause, but it ___ be a network issue.",
+          "ui dóunt nóu de cóz, bat it ... bí a nétuérk íshu",
+          "No conocemos la causa, pero podría ser un problema de red."
+        ],
+        "options": [
+          [
+            "mustn't",
+            "másent",
+            "no debe"
+          ],
+          [
+            "is",
+            "iz",
+            "es"
+          ],
+          [
+            "might",
+            "máit",
+            "podría"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Might expresa una hipótesis."
+      },
+      {
+        "stem": [
+          "If the problem continues, we'll ___ support.",
+          "if de próblem contínius, uil ... sapót",
+          "Si continúa el problema, contactaremos con soporte."
+        ],
+        "options": [
+          [
+            "contacting",
+            "cóntakting",
+            "contactando"
+          ],
+          [
+            "contact",
+            "cóntakt",
+            "contactar"
+          ],
+          [
+            "contacted",
+            "cóntaktid",
+            "contactamos"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Will + verbo base."
+      }
+    ],
+    "production": "Representa una conversación breve: una aplicación no abre. Describe lo observado, pregunta por antecedentes, plantea una causa posible, propone una acción segura y acuerda el siguiente paso.",
+    "takeaway": "Observe → ask → suggest → agree."
+  },
+  "B1.10.C01": {
+    "objective": [
+      "I can identify assets and describe potential threats.",
+      "ai can aidéntifai ásets an diskráib poténshal zrets",
+      "Identificar activos y describir amenazas potenciales."
+    ],
+    "visual": [
+      [
+        "Asset → something valuable",
+        "áset — sámzing váliuabol",
+        "Activo → elemento de valor"
+      ],
+      [
+        "Threat → potential cause of harm",
+        "zret — poténshal cóz ov harm",
+        "Amenaza → posible causa de daño"
+      ],
+      [
+        "Impact → possible consequence",
+        "ímpakt — pósabol cónsicuens",
+        "Impacto → posible consecuencia"
+      ]
+    ],
+    "pattern": "An asset es algo que tiene valor para una organización, como información, un servicio o un equipo. A threat es una posible causa de daño; puede ser intencionada, accidental o ambiental. A threat event es un suceso que puede producir daño. No confundas una amenaza con una vulnerabilidad: la amenaza puede aprovechar una debilidad, mientras que el impacto describe sus consecuencias. Utiliza if, could y might para describir escenarios sin afirmar que ya han ocurrido.",
+    "pairs": [
+      [
+        "An important asset.",
+        "an impórtant áset",
+        "Un activo importante."
+      ],
+      [
+        "A potential threat.",
+        "a poténshal zret",
+        "Una amenaza potencial."
+      ],
+      [
+        "A loss of availability.",
+        "a los ov availabíliti",
+        "Una pérdida de disponibilidad."
+      ]
+    ],
+    "examples": [
+      [
+        "The customer database is an information asset.",
+        "de cástoma déitabeis iz an informéishon áset",
+        "La base de datos de clientes es un activo de información."
+      ],
+      [
+        "A power failure could interrupt the service.",
+        "a páua féilia cud interrápt de sérvis",
+        "Un fallo eléctrico podría interrumpir el servicio."
+      ],
+      [
+        "Accidental deletion is a potential threat event.",
+        "aksidéntal dilíshon iz a poténshal zret ivént",
+        "Un borrado accidental es un posible suceso de amenaza."
+      ],
+      [
+        "If the service becomes unavailable, users might not be able to work.",
+        "if de sérvis bicáms anavéilabol, iúzas máit not bí éibol tu uérk",
+        "Si el servicio deja de estar disponible, puede que los usuarios no puedan trabajar."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Which is an information asset?",
+          "uich iz an informéishon áset",
+          "¿Cuál es un activo de información?"
+        ],
+        "options": [
+          [
+            "A database of business records.",
+            "a déitabeis ov bíznis récoods",
+            "Una base de datos de registros empresariales."
+          ],
+          [
+            "A power cut.",
+            "a páua cat",
+            "Un corte eléctrico."
+          ],
+          [
+            "Accidental deletion.",
+            "aksidéntal dilíshon",
+            "Borrado accidental."
+          ]
+        ],
+        "answer": 0,
+        "hint": "Un activo tiene valor; los otros son posibles sucesos de amenaza."
+      },
+      {
+        "stem": [
+          "A threat is a potential cause of ___.",
+          "a zret iz a poténshal cóz ov ...",
+          "Una amenaza es una causa potencial de daño."
+        ],
+        "options": [
+          [
+            "storage",
+            "stórich",
+            "almacenamiento"
+          ],
+          [
+            "harm",
+            "harm",
+            "daño"
+          ],
+          [
+            "permission",
+            "permíshon",
+            "permiso"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Harm significa daño."
+      },
+      {
+        "stem": [
+          "If the power fails, the service ___ stop.",
+          "if de páua féils, de sérvis ... stop",
+          "Si falla la electricidad, el servicio podría detenerse."
+        ],
+        "options": [
+          [
+            "stops",
+            "stops",
+            "se detiene"
+          ],
+          [
+            "stopped",
+            "stopt",
+            "se detuvo"
+          ],
+          [
+            "might",
+            "máit",
+            "podría"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Might + verbo base expresa una posibilidad."
+      }
+    ],
+    "production": "Elige tres activos de un laboratorio ficticio (datos, servicio y equipo). Asocia una amenaza potencial a cada uno y explica en inglés una posible consecuencia utilizando if y could o might.",
+    "takeaway": "Asset → threat → possible impact."
+  },
+  "B1.10.C02": {
+    "objective": [
+      "I can distinguish vulnerabilities from security risks.",
+      "ai can distínguish valnerabílitis from sikiúriti risks",
+      "Distinguir vulnerabilidades de riesgos de seguridad."
+    ],
+    "visual": [
+      [
+        "Vulnerability → weakness",
+        "valnerabíliti — uíknes",
+        "Vulnerabilidad → debilidad"
+      ],
+      [
+        "Threat + vulnerability → possible event",
+        "zret plas valnerabíliti — pósabol ivént",
+        "Amenaza + vulnerabilidad → posible suceso"
+      ],
+      [
+        "Risk → likelihood and impact",
+        "risk — láiklihud an ímpakt",
+        "Riesgo → probabilidad e impacto"
+      ]
+    ],
+    "pattern": "A vulnerability es una debilidad que puede ser aprovechada o contribuir a un incidente. Risk describe la incertidumbre sobre un posible daño; suele evaluarse considerando likelihood (probabilidad) e impact (impacto). Severity de una vulnerabilidad y risk para una organización no son equivalentes: importan exposición, activos, amenazas y controles existentes. Describe condiciones y consecuencias sin convertir posibilidades en certezas.",
+    "pairs": [
+      [
+        "An unpatched system.",
+        "an anpacht sístem",
+        "Un sistema sin actualizar."
+      ],
+      [
+        "A weak access control.",
+        "a uík ákses contróul",
+        "Un control de acceso débil."
+      ],
+      [
+        "A risk assessment.",
+        "a risk asésment",
+        "Una evaluación de riesgos."
+      ]
+    ],
+    "examples": [
+      [
+        "Outdated software may contain known vulnerabilities.",
+        "áutdéitid sóftuea méi contéin nóun valnerabílitis",
+        "El software desactualizado puede contener vulnerabilidades conocidas."
+      ],
+      [
+        "If access controls are weak, unauthorised access could occur.",
+        "if ákses contróuls ar uík, anózoraizd ákses cud océr",
+        "Si los controles de acceso son débiles, podría producirse un acceso no autorizado."
+      ],
+      [
+        "The impact depends on the affected asset.",
+        "di ímpakt dipénds on di aféktid áset",
+        "El impacto depende del activo afectado."
+      ],
+      [
+        "If the system were isolated, the risk might be different.",
+        "if de sístem uer áisoleitid, de risk máit bí dífrent",
+        "Si el sistema estuviera aislado, el riesgo podría ser distinto."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "A vulnerability is a ___.",
+          "a valnerabíliti iz a ...",
+          "Una vulnerabilidad es una debilidad."
+        ],
+        "options": [
+          [
+            "business objective",
+            "bíznis obyéktiv",
+            "objetivo empresarial"
+          ],
+          [
+            "weakness",
+            "uíknes",
+            "debilidad"
+          ],
+          [
+            "backup",
+            "bácap",
+            "copia de seguridad"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Vulnerability identifica una debilidad."
+      },
+      {
+        "stem": [
+          "Which two factors are commonly considered in risk assessment?",
+          "uich tú fáktas ar cómonli consíderd in risk asésment",
+          "¿Qué dos factores suelen considerarse al evaluar riesgos?"
+        ],
+        "options": [
+          [
+            "Colour and weight.",
+            "cála an uéit",
+            "Color y peso."
+          ],
+          [
+            "Username and password.",
+            "iúzaneim an pásuéd",
+            "Usuario y contraseña."
+          ],
+          [
+            "Likelihood and impact.",
+            "láiklihud an ímpakt",
+            "Probabilidad e impacto."
+          ]
+        ],
+        "answer": 2,
+        "hint": "Risk assessment considera la posibilidad y consecuencias de un daño."
+      },
+      {
+        "stem": [
+          "If the controls were stronger, the risk ___ be lower.",
+          "if de contróuls uer strónga, de risk ... bí lóua",
+          "Si los controles fueran más sólidos, el riesgo podría ser menor."
+        ],
+        "options": [
+          [
+            "might",
+            "máit",
+            "podría"
+          ],
+          [
+            "is",
+            "iz",
+            "es"
+          ],
+          [
+            "has",
+            "haz",
+            "tiene"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Second conditional con might expresa un resultado hipotético."
+      }
+    ],
+    "production": "En un escenario ficticio, un equipo con software desactualizado presta un servicio importante. Distingue el activo, la posible vulnerabilidad, un suceso de amenaza y el posible impacto. Escribe dos frases condicionales y menciona qué datos faltan para evaluar el riesgo.",
+    "takeaway": "Weakness + threat scenario → likelihood and impact."
+  },
+  "B1.10.C03": {
+    "objective": [
+      "I can make clear security recommendations and explain their purpose.",
+      "ai can méik clía sikiúriti recomendéishons an ekspléin dea pérpas",
+      "Formular recomendaciones de seguridad claras y explicar su finalidad."
+    ],
+    "visual": [
+      [
+        "Finding → observed issue",
+        "fáinding — obsérvd íshu",
+        "Hallazgo → problema observado"
+      ],
+      [
+        "Recommendation → proposed action",
+        "recomendéishon — propóuzd ákshon",
+        "Recomendación → acción propuesta"
+      ],
+      [
+        "Expected benefit → reduced risk",
+        "ikspéktid bénifit — ridiúst risk",
+        "Beneficio esperado → reducción de riesgo"
+      ]
+    ],
+    "pattern": "A recommendation propone una medida relacionada con un hallazgo y explica el beneficio esperado. Remediation trata de corregir la causa o debilidad; mitigation reduce la probabilidad o el impacto del riesgo. Al redactar, utiliza should para recomendar, because para justificar e if para describir el resultado esperado bajo condiciones. No prometas eliminación total del riesgo: hay que verificar la medida y considerar el riesgo residual.",
+    "pairs": [
+      [
+        "We recommend reviewing access permissions.",
+        "ui recomend riviúing ákses permíshons",
+        "Recomendamos revisar los permisos de acceso."
+      ],
+      [
+        "The team should test the backup.",
+        "de tím shud test de bácap",
+        "El equipo debería probar la copia de seguridad."
+      ],
+      [
+        "Verify that the control works.",
+        "vérifai dat de contróul uérks",
+        "Comprueba que el control funciona."
+      ]
+    ],
+    "examples": [
+      [
+        "The organisation should review unnecessary permissions because they increase exposure.",
+        "di organaizéishon shud riviú anésesari permíshons bikóz déi incrís ikspóusha",
+        "La organización debería revisar los permisos innecesarios porque aumentan la exposición."
+      ],
+      [
+        "If the team applies the approved update, the known weakness may be corrected.",
+        "if de tím apláis di aprúvd apdéit, de nóun uíknes méi bí coréktid",
+        "Si el equipo aplica la actualización aprobada, puede corregirse la debilidad conocida."
+      ],
+      [
+        "Let's verify the recovery procedure before closing the finding.",
+        "lets vérifai de ricáveri prosídya bifóo clóuzing de fáinding",
+        "Verifiquemos el procedimiento de recuperación antes de cerrar el hallazgo."
+      ],
+      [
+        "The control may reduce risk, but some risk can remain.",
+        "de contróul méi ridiús risk, bat sam risk can riméin",
+        "El control puede reducir el riesgo, pero puede quedar riesgo residual."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "The team ___ review the permissions. This is a recommendation.",
+          "de tím ... riviú de permíshons. dis iz a recomendéishon",
+          "El equipo debería revisar los permisos. Es una recomendación."
+        ],
+        "options": [
+          [
+            "shouldn't",
+            "shúdent",
+            "no debería"
+          ],
+          [
+            "was",
+            "uoz",
+            "era"
+          ],
+          [
+            "should",
+            "shud",
+            "debería"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Should expresa una recomendación."
+      },
+      {
+        "stem": [
+          "We recommend ___ the backup.",
+          "ui recomend ... de bácap",
+          "Recomendamos probar la copia de seguridad."
+        ],
+        "options": [
+          [
+            "testing",
+            "tésting",
+            "probar"
+          ],
+          [
+            "test",
+            "test",
+            "probar sin -ing"
+          ],
+          [
+            "tested",
+            "téstid",
+            "probado"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Recommend + -ing es un patrón natural."
+      },
+      {
+        "stem": [
+          "Which sentence avoids an unsupported guarantee?",
+          "uich séntens avóids an ansapóotid garantí",
+          "¿Qué frase evita una garantía sin fundamento?"
+        ],
+        "options": [
+          [
+            "This will eliminate every risk.",
+            "dis uil ilímineit évri risk",
+            "Esto eliminará todos los riesgos."
+          ],
+          [
+            "This may reduce the risk if it works as intended.",
+            "dis méi ridiús de risk if it uérks as inténdid",
+            "Esto puede reducir el riesgo si funciona como se pretende."
+          ],
+          [
+            "No incidents can ever happen again.",
+            "nóu ínsidents can éva hápen agén",
+            "Nunca podrá volver a ocurrir ningún incidente."
+          ]
+        ],
+        "answer": 1,
+        "hint": "May y la condición reconocen la incertidumbre."
+      }
+    ],
+    "production": "Un informe ficticio indica que no se ha verificado la recuperación de una copia de seguridad. Redacta una recomendación breve con should o recommend + -ing, explica su finalidad con because y añade una condición con if para verificar su eficacia.",
+    "takeaway": "Finding → recommendation → verification."
+  },
+  "B1.10.CP": {
+    "objective": [
+      "I can explain conditions, consequences and recommendations in a security scenario.",
+      "ai can ekspléin condíshons, cónsicuensis an recomendéishons in a sikiúriti sinário",
+      "Explicar condiciones, consecuencias y recomendaciones en un escenario de seguridad."
+    ],
+    "visual": [
+      [
+        "Zero → general rule",
+        "zírou — dyéneral rúl",
+        "Cero → regla general"
+      ],
+      [
+        "First → realistic possibility",
+        "ferst — rialístik posibíliti",
+        "Primero → posibilidad realista"
+      ],
+      [
+        "Second → hypothetical situation",
+        "sékond — haipozétikal sichuéishon",
+        "Segundo → situación hipotética"
+      ]
+    ],
+    "pattern": "Elige el condicional según la situación: zero para reglas generales, first para posibilidades futuras y second para hipótesis imaginarias. Because explica causas y so conecta consecuencias; when introduce momentos esperados e if condiciones inciertas. En un escenario de seguridad, distingue activo, amenaza, vulnerabilidad, riesgo y recomendación. Verifica hechos antes de afirmar una causa o cerrar un hallazgo.",
+    "pairs": [
+      [
+        "If I need help, I ask.",
+        "if ai níd help, ai ask",
+        "Si necesito ayuda, pregunto."
+      ],
+      [
+        "If we find a weakness, we'll report it.",
+        "if ui fáind a uíknes, uil ripót it",
+        "Si encontramos una debilidad, informaremos de ella."
+      ],
+      [
+        "If we had more time, we'd review the other assets.",
+        "if ui had móo táim, uid riviú di áda ásets",
+        "Si tuviéramos más tiempo, revisaríamos los otros activos."
+      ]
+    ],
+    "examples": [
+      [
+        "When the review ends, we'll discuss the findings.",
+        "uen de riviú ends, uil discás de fáindings",
+        "Cuando termine la revisión, analizaremos los hallazgos."
+      ],
+      [
+        "The backup was not tested, so we can't confirm recovery.",
+        "de bácap uoz not téstid, sóu ui cant conférm ricáveri",
+        "La copia no se probó, así que no podemos confirmar la recuperación."
+      ],
+      [
+        "How about reviewing the access permissions?",
+        "háu abáut riviúing di ákses permíshons",
+        "¿Qué tal si revisamos los permisos de acceso?"
+      ],
+      [
+        "A power failure could affect availability.",
+        "a páua féilia cud afékt availabíliti",
+        "Un fallo eléctrico podría afectar a la disponibilidad."
+      ],
+      [
+        "We should verify the controls before closing the finding.",
+        "ui shud vérifai de contróuls bifóo clóuzing de fáinding",
+        "Deberíamos verificar los controles antes de cerrar el hallazgo."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "If you heat ice above its melting point, it ___.",
+          "if iú hít áis abáv its mélting póint, it ...",
+          "Si calientas el hielo por encima de su punto de fusión, se derrite."
+        ],
+        "options": [
+          [
+            "melts",
+            "melts",
+            "se derrite"
+          ],
+          [
+            "melted",
+            "méltid",
+            "se derritió"
+          ],
+          [
+            "would melt",
+            "ud melt",
+            "se derretiría"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Zero conditional expresa una regla general."
+      },
+      {
+        "stem": [
+          "If we ___ a problem tomorrow, we'll report it.",
+          "if ui ... a próblem tumórou, uil ripót it",
+          "Si encontramos un problema mañana, informaremos de él."
+        ],
+        "options": [
+          [
+            "will find",
+            "uil fáind",
+            "encontraremos"
+          ],
+          [
+            "find",
+            "fáind",
+            "encontramos"
+          ],
+          [
+            "found",
+            "fáund",
+            "encontramos en pasado"
+          ]
+        ],
+        "answer": 1,
+        "hint": "First conditional: if + present simple."
+      },
+      {
+        "stem": [
+          "If we had more resources, we ___ review more assets.",
+          "if ui had móo risóosis, ui ... riviú móo ásets",
+          "Si tuviéramos más recursos, revisaríamos más activos."
+        ],
+        "options": [
+          [
+            "will",
+            "uil",
+            "auxiliar de futuro"
+          ],
+          [
+            "are",
+            "ar",
+            "estamos"
+          ],
+          [
+            "would",
+            "ud",
+            "auxiliar de condicional"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Second conditional: would + verbo base."
+      },
+      {
+        "stem": [
+          "The service was unavailable, ___ we postponed the review.",
+          "de sérvis uoz anavéilabol, ... ui pouspóund de riviú",
+          "El servicio no estaba disponible, así que aplazamos la revisión."
+        ],
+        "options": [
+          [
+            "so",
+            "sóu",
+            "así que"
+          ],
+          [
+            "because",
+            "bikóz",
+            "porque"
+          ],
+          [
+            "if",
+            "if",
+            "si"
+          ]
+        ],
+        "answer": 0,
+        "hint": "So introduce la consecuencia."
+      },
+      {
+        "stem": [
+          "Which word describes a weakness that can contribute to harm?",
+          "uich uérd diskráibs a uíknes dat can contríbiut tu harm",
+          "¿Qué palabra describe una debilidad que puede contribuir al daño?"
+        ],
+        "options": [
+          [
+            "Asset.",
+            "áset",
+            "Activo."
+          ],
+          [
+            "Vulnerability.",
+            "valnerabíliti",
+            "Vulnerabilidad."
+          ],
+          [
+            "Backup.",
+            "bácap",
+            "Copia de seguridad."
+          ]
+        ],
+        "answer": 1,
+        "hint": "Una vulnerabilidad es una debilidad."
+      },
+      {
+        "stem": [
+          "Which is a clear recommendation?",
+          "uich iz a clía recomendéishon",
+          "¿Cuál es una recomendación clara?"
+        ],
+        "options": [
+          [
+            "Every risk has disappeared.",
+            "évri risk haz disapíad",
+            "Todos los riesgos han desaparecido."
+          ],
+          [
+            "The system will never fail.",
+            "de sístem uil néva féil",
+            "El sistema nunca fallará."
+          ],
+          [
+            "We should test the recovery procedure.",
+            "ui shud test de ricáveri prosídya",
+            "Deberíamos probar el procedimiento de recuperación."
+          ]
+        ],
+        "answer": 2,
+        "hint": "Should expresa una acción recomendada."
+      }
+    ],
+    "production": "Imagina una auditoría autorizada de laboratorio: un servicio importante depende de un servidor y no hay evidencia reciente de pruebas de recuperación. Identifica el activo, una amenaza, una posible debilidad y el impacto. Redacta una causa y consecuencia, tres condicionales (regla, futuro posible e hipótesis), una sugerencia y una recomendación verificable. Utiliza solo el escenario ficticio.",
+    "takeaway": "Condition → consequence → risk → recommendation."
   }
 };
