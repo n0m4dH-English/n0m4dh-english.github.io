@@ -10056,5 +10056,1694 @@ window.NHE_LESSONS = {
     ],
     "production": "Presenta un breve perfil profesional: tres logros reales, una experiencia que aún no has tenido, una competencia actual y el tiempo que llevas estudiando. Después imagina un tablero de proyecto y redacta tres frases de estado: una tarea completada, otra recién iniciada y otra pendiente de verificación. Usa al menos un ejemplo de ever/never, just/already/yet y for/since.",
     "takeaway": "Experience → achievement → evidence → status."
+  },
+  "B1.07.G01": {
+    "objective": [
+      "I can make offers, promises and spontaneous decisions.",
+      "ai can méik ófas, prómisiz an spontéinias disíshons",
+      "Expresar ofrecimientos, promesas y decisiones espontáneas con will."
+    ],
+    "visual": [
+      [
+        "Situation → decision now",
+        "situéishon — disíshon náu",
+        "Situación → decisión en el momento"
+      ],
+      [
+        "I will help → offer",
+        "ai uil help — ófa",
+        "Te ayudaré → ofrecimiento"
+      ],
+      [
+        "I won't forget → promise",
+        "ai uóunt faguét — prómis",
+        "No lo olvidaré → promesa"
+      ]
+    ],
+    "pattern": "Will + verbo base expresa, entre otros usos, una decisión que tomas en el momento de hablar, una promesa o un ofrecimiento. La forma es igual para todas las personas. En conversación contraemos will como ’ll y will not como won't. Para preguntar, anteponemos will al sujeto. No añadimos to ni -s después de will.",
+    "pairs": [
+      [
+        "I'll call you.",
+        "ail cól iú",
+        "Te llamaré."
+      ],
+      [
+        "She won't be late.",
+        "shi uóunt bí léit",
+        "No llegará tarde."
+      ],
+      [
+        "Will you help me?",
+        "uil iú help mi",
+        "¿Me ayudarás?"
+      ]
+    ],
+    "examples": [
+      [
+        "I'm thirsty. I'll get some water.",
+        "aim zérsti. ail get sam uóta",
+        "Tengo sed. Voy a por agua."
+      ],
+      [
+        "Don't worry. I'll help you.",
+        "dóunt uári. ail help iú",
+        "No te preocupes. Te ayudaré."
+      ],
+      [
+        "I promise I won't forget.",
+        "ai prómis ai uóunt faguét",
+        "Prometo que no lo olvidaré."
+      ],
+      [
+        "Will you send me the address?",
+        "uil iú send mi di adrés",
+        "¿Me enviarás la dirección?"
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I'm cold. I ___ close the window.",
+          "aim cóuld. ai ... clóuz de uíndou",
+          "Tengo frío. Cerraré la ventana."
+        ],
+        "options": [
+          [
+            "did",
+            "did",
+            "auxiliar de pasado"
+          ],
+          [
+            "will",
+            "uil",
+            "auxiliar de futuro"
+          ],
+          [
+            "am",
+            "am",
+            "estoy"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Una decisión inmediata puede expresarse con will."
+      },
+      {
+        "stem": [
+          "I won't ___ late.",
+          "ai uóunt ... léit",
+          "No llegaré tarde."
+        ],
+        "options": [
+          [
+            "be",
+            "bí",
+            "estar"
+          ],
+          [
+            "being",
+            "bíing",
+            "estando"
+          ],
+          [
+            "was",
+            "uoz",
+            "estaba"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Won't va seguido de la forma base."
+      },
+      {
+        "stem": [
+          "___ you call me tomorrow?",
+          "... iú cól mi tumórou",
+          "¿Me llamarás mañana?"
+        ],
+        "options": [
+          [
+            "Did",
+            "did",
+            "auxiliar de pasado"
+          ],
+          [
+            "Are",
+            "ar",
+            "estás"
+          ],
+          [
+            "Will",
+            "uil",
+            "auxiliar de futuro"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Will va delante del sujeto en la pregunta."
+      }
+    ],
+    "production": "Imagina que una amiga necesita ayuda, otra tiene frío y una tercera te pide que la llames. Responde con dos ofrecimientos y una promesa usando I'll o won't.",
+    "takeaway": "Will / won't + base verb."
+  },
+  "B1.07.G02": {
+    "objective": [
+      "I can express intentions with going to.",
+      "ai can eksprés inténshons uiz góuing tu",
+      "Expresar intenciones previas con be going to."
+    ],
+    "visual": [
+      [
+        "Intention formed now or earlier → future action",
+        "inténshon fomd náu or érlia — fiúcha ákshon",
+        "Intención ya formada → acción futura"
+      ],
+      [
+        "I am going to study.",
+        "ai am góuing tu stádi",
+        "Voy a estudiar."
+      ],
+      [
+        "They are going to travel.",
+        "dei ar góuing tu trável",
+        "Van a viajar."
+      ]
+    ],
+    "pattern": "Be going to + verbo base expresa una intención o plan ya formado. Ajusta be al sujeto: am/is/are. Para negar, usa not con be; para preguntar, antepone be al sujeto. También se usa para predicciones basadas en indicios presentes, que veremos en G05. Going to no obliga a que el plan ya esté reservado.",
+    "pairs": [
+      [
+        "I'm going to study.",
+        "aim góuing tu stádi",
+        "Voy a estudiar."
+      ],
+      [
+        "She isn't going to drive.",
+        "shi ízent góuing tu dráiv",
+        "No va a conducir."
+      ],
+      [
+        "Are you going to cook?",
+        "ar iú góuing tu cuk",
+        "¿Vas a cocinar?"
+      ]
+    ],
+    "examples": [
+      [
+        "I'm going to learn a new skill.",
+        "aim góuing tu lern a niú skil",
+        "Voy a aprender una nueva habilidad."
+      ],
+      [
+        "We're going to visit a museum.",
+        "uír góuing tu vízit a miuzíam",
+        "Vamos a visitar un museo."
+      ],
+      [
+        "He's not going to buy a car.",
+        "hís not góuing tu bái a cá",
+        "No va a comprar un coche."
+      ],
+      [
+        "What are you going to do this weekend?",
+        "uot ar iú góuing tu du dis uíkend",
+        "¿Qué vas a hacer este fin de semana?"
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "She ___ going to study tonight.",
+          "shi ... góuing tu stádi tunáit",
+          "Va a estudiar esta noche."
+        ],
+        "options": [
+          [
+            "am",
+            "am",
+            "soy"
+          ],
+          [
+            "are",
+            "ar",
+            "están"
+          ],
+          [
+            "is",
+            "iz",
+            "está"
+          ]
+        ],
+        "answer": 2,
+        "hint": "She concuerda con is."
+      },
+      {
+        "stem": [
+          "We're going to ___ a course.",
+          "uír góuing tu ... a cós",
+          "Vamos a comenzar un curso."
+        ],
+        "options": [
+          [
+            "started",
+            "stártid",
+            "empezó"
+          ],
+          [
+            "start",
+            "start",
+            "empezar"
+          ],
+          [
+            "starting",
+            "stárting",
+            "empezando"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Going to + verbo base."
+      },
+      {
+        "stem": [
+          "___ you going to travel next month?",
+          "... iú góuing tu trável nekst manz",
+          "¿Vas a viajar el mes que viene?"
+        ],
+        "options": [
+          [
+            "Are",
+            "ar",
+            "auxiliar be"
+          ],
+          [
+            "Do",
+            "du",
+            "auxiliar do"
+          ],
+          [
+            "Will",
+            "uil",
+            "auxiliar will"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Invierte are y you."
+      }
+    ],
+    "production": "Escribe tres intenciones para esta semana. Expresa una en negativa y pregunta a otra persona por sus planes.",
+    "takeaway": "Am/is/are + going to + base verb."
+  },
+  "B1.07.G03": {
+    "objective": [
+      "I can talk about arranged future activities.",
+      "ai can tók abáut arréindchd fiúcha actívitiz",
+      "Expresar actividades futuras ya organizadas con present continuous."
+    ],
+    "visual": [
+      [
+        "Now → arrangement made",
+        "náu — arréinyment méid",
+        "Ahora → acuerdo o cita fijada"
+      ],
+      [
+        "Tomorrow → I'm meeting a friend.",
+        "tumórou — aim míting a frend",
+        "Mañana → he quedado con una amiga."
+      ],
+      [
+        "Time / place → confirmed detail",
+        "táim / pléis — conférmd díteil",
+        "Hora / lugar → dato acordado"
+      ]
+    ],
+    "pattern": "El present continuous (am/is/are + -ing) también expresa planes futuros concretos, a menudo con una hora, lugar o acuerdo. Añade una expresión de futuro para distinguirlo de lo que sucede ahora. Going to enfatiza intención; present continuous enfatiza una actividad organizada. Ambos pueden ser naturales en algunos contextos.",
+    "pairs": [
+      [
+        "I'm meeting Ana tomorrow.",
+        "aim míting ána tumórou",
+        "He quedado con Ana mañana."
+      ],
+      [
+        "We're leaving on Friday.",
+        "uír líving on fráidei",
+        "Nos vamos el viernes."
+      ],
+      [
+        "Are you coming tonight?",
+        "ar iú cáming tunáit",
+        "¿Vienes esta noche?"
+      ]
+    ],
+    "examples": [
+      [
+        "I'm seeing the dentist on Monday.",
+        "aim síing de déntist on mándei",
+        "Tengo cita con el dentista el lunes."
+      ],
+      [
+        "We're having lunch at one o'clock tomorrow.",
+        "uír háving lanch at uan oclók tumórou",
+        "Mañana hemos quedado para comer a la una."
+      ],
+      [
+        "She's flying to London next week.",
+        "shís fláying tu lándon nekst uík",
+        "Vuela a Londres la semana que viene."
+      ],
+      [
+        "What are you doing this evening?",
+        "uot ar iú dúing dis ívning",
+        "¿Qué haces esta tarde-noche?"
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I'm ___ a friend at six tomorrow.",
+          "aim ... a frend at siks tumórou",
+          "He quedado con una amiga mañana a las seis."
+        ],
+        "options": [
+          [
+            "meeting",
+            "míting",
+            "quedando"
+          ],
+          [
+            "meet",
+            "mít",
+            "encontrarse"
+          ],
+          [
+            "met",
+            "met",
+            "quedé"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Present continuous usa -ing."
+      },
+      {
+        "stem": [
+          "We ___ travelling on Friday.",
+          "ui ... tráveling on fráidei",
+          "Viajamos el viernes."
+        ],
+        "options": [
+          [
+            "is",
+            "iz",
+            "está"
+          ],
+          [
+            "am",
+            "am",
+            "estoy"
+          ],
+          [
+            "are",
+            "ar",
+            "estamos"
+          ]
+        ],
+        "answer": 2,
+        "hint": "We concuerda con are."
+      },
+      {
+        "stem": [
+          "___ she coming tonight?",
+          "... shi cáming tunáit",
+          "¿Viene esta noche?"
+        ],
+        "options": [
+          [
+            "Does",
+            "daz",
+            "auxiliar do"
+          ],
+          [
+            "Is",
+            "iz",
+            "auxiliar be"
+          ],
+          [
+            "Did",
+            "did",
+            "auxiliar de pasado"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Is va delante de she."
+      }
+    ],
+    "production": "Dibuja tres citas imaginarias en un calendario: una mañana, otra el lunes y otra el próximo fin de semana. Cuéntalas usando present continuous.",
+    "takeaway": "Arrangement + future time."
+  },
+  "B1.07.G04": {
+    "objective": [
+      "I can use time expressions to locate future events.",
+      "ai can iúz táim ekspréshons tu loukéit fiúcha ivénts",
+      "Situar actividades futuras mediante expresiones temporales."
+    ],
+    "visual": [
+      [
+        "At six → exact time",
+        "at siks — igzákt táim",
+        "A las seis → hora exacta"
+      ],
+      [
+        "On Monday → day",
+        "on mándei — déi",
+        "El lunes → día"
+      ],
+      [
+        "In January → month",
+        "in yániuari — manz",
+        "En enero → mes"
+      ]
+    ],
+    "pattern": "Usa at para horas, on para días y fechas, e in para meses, años o periodos. Tomorrow, next week, this evening y tonight no llevan preposición. In two days indica dentro de dos días; by Friday significa a más tardar el viernes, mientras que until Friday indica continuidad hasta el viernes.",
+    "pairs": [
+      [
+        "Tomorrow morning",
+        "tumórou móning",
+        "Mañana por la mañana"
+      ],
+      [
+        "In two days",
+        "in tú déis",
+        "Dentro de dos días"
+      ],
+      [
+        "By Friday",
+        "bai fráidei",
+        "A más tardar el viernes"
+      ]
+    ],
+    "examples": [
+      [
+        "I'll call you at nine.",
+        "ail cól iú at náin",
+        "Te llamaré a las nueve."
+      ],
+      [
+        "We're meeting on Wednesday.",
+        "uír míting on uénzdei",
+        "Hemos quedado el miércoles."
+      ],
+      [
+        "I'm going to start in January.",
+        "aim góuing tu start in yániuari",
+        "Voy a empezar en enero."
+      ],
+      [
+        "I'll finish the book by Friday.",
+        "ail fínish de buk bai fráidei",
+        "Terminaré el libro como muy tarde el viernes."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "We're meeting ___ Tuesday.",
+          "uír míting ... tiúsdei",
+          "Hemos quedado el martes."
+        ],
+        "options": [
+          [
+            "at",
+            "at",
+            "a"
+          ],
+          [
+            "in",
+            "in",
+            "en"
+          ],
+          [
+            "on",
+            "on",
+            "el / en"
+          ]
+        ],
+        "answer": 2,
+        "hint": "On precede a días concretos."
+      },
+      {
+        "stem": [
+          "I'll call you ___ tomorrow.",
+          "ail cól iú ... tumórou",
+          "Te llamaré mañana."
+        ],
+        "options": [
+          [
+            "(no preposition)",
+            "nóu prepozíshon",
+            "sin preposición"
+          ],
+          [
+            "on",
+            "on",
+            "el"
+          ],
+          [
+            "at",
+            "at",
+            "a"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Tomorrow no necesita preposición."
+      },
+      {
+        "stem": [
+          "Please finish the report ___ Friday at the latest.",
+          "plís fínish de ripót ... fráidei at de léitest",
+          "Termina el informe como muy tarde el viernes."
+        ],
+        "options": [
+          [
+            "until",
+            "antíl",
+            "hasta"
+          ],
+          [
+            "by",
+            "bai",
+            "a más tardar"
+          ],
+          [
+            "in",
+            "in",
+            "en"
+          ]
+        ],
+        "answer": 1,
+        "hint": "By expresa fecha límite."
+      }
+    ],
+    "production": "Dibuja una línea temporal para la semana próxima. Sitúa una actividad a una hora concreta, otra en un día y una fecha límite. Explícalas usando at, on y by.",
+    "takeaway": "At → time. On → day. In → period. By → deadline."
+  },
+  "B1.07.G05": {
+    "objective": [
+      "I can make predictions about the future.",
+      "ai can méik pridíkshons abáut de fiúcha",
+      "Expresar predicciones y su grado de certeza."
+    ],
+    "visual": [
+      [
+        "Opinion → I think it will rain.",
+        "opínion — ai zink it uil réin",
+        "Opinión → creo que lloverá."
+      ],
+      [
+        "Present evidence → It's going to rain.",
+        "présent évidens — its góuing tu réin",
+        "Indicios actuales → va a llover."
+      ],
+      [
+        "Possibility → It might rain.",
+        "posibíliti — it máit réin",
+        "Posibilidad → puede que llueva."
+      ]
+    ],
+    "pattern": "Will se utiliza para predicciones, especialmente cuando expresamos una opinión o expectativa. Be going to es frecuente si vemos indicios actuales de lo que va a suceder. Might + verbo base expresa posibilidad sin certeza. No son reglas absolutas; el contexto importa. Usa I think o probably para indicar que estás estimando.",
+    "pairs": [
+      [
+        "I think it will be sunny.",
+        "ai zink it uil bí sáni",
+        "Creo que hará sol."
+      ],
+      [
+        "Look at those clouds. It's going to rain.",
+        "luk at dóuz cláuds. its góuing tu réin",
+        "Mira esas nubes. Va a llover."
+      ],
+      [
+        "It might be cold tomorrow.",
+        "it máit bí cóuld tumórou",
+        "Puede que mañana haga frío."
+      ]
+    ],
+    "examples": [
+      [
+        "I think the train will arrive on time.",
+        "ai zink de tréin uil arráiv on táim",
+        "Creo que el tren llegará a tiempo."
+      ],
+      [
+        "That glass is falling. It's going to break.",
+        "dat glas iz fóling. its góuing tu bréik",
+        "Ese vaso está cayendo. Va a romperse."
+      ],
+      [
+        "We might need more time.",
+        "ui máit nid mó táim",
+        "Puede que necesitemos más tiempo."
+      ],
+      [
+        "It will probably be busy tomorrow.",
+        "it uil próbabli bí bízi tumórou",
+        "Mañana probablemente habrá mucha gente."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Look at those dark clouds. It's going to ___.",
+          "luk at dóuz dark cláuds. its góuing tu ...",
+          "Mira esas nubes oscuras. Va a llover."
+        ],
+        "options": [
+          [
+            "raining",
+            "réining",
+            "lloviendo"
+          ],
+          [
+            "rain",
+            "réin",
+            "llover"
+          ],
+          [
+            "rained",
+            "réind",
+            "llovió"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Going to requiere verbo base."
+      },
+      {
+        "stem": [
+          "I don't know for sure. We ___ need more time.",
+          "ai dóunt nóu fo shúa. ui ... nid mó táim",
+          "No lo sé con certeza. Puede que necesitemos más tiempo."
+        ],
+        "options": [
+          [
+            "must",
+            "mast",
+            "debemos"
+          ],
+          [
+            "are",
+            "ar",
+            "estamos"
+          ],
+          [
+            "might",
+            "máit",
+            "puede que"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Might expresa posibilidad."
+      },
+      {
+        "stem": [
+          "I think the train ___ arrive on time.",
+          "ai zink de tréin ... arráiv on táim",
+          "Creo que el tren llegará a tiempo."
+        ],
+        "options": [
+          [
+            "will",
+            "uil",
+            "auxiliar futuro"
+          ],
+          [
+            "did",
+            "did",
+            "auxiliar pasado"
+          ],
+          [
+            "was",
+            "uoz",
+            "estaba"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Will puede expresar una predicción."
+      }
+    ],
+    "production": "Describe tres predicciones: una que se basa en lo que observas, otra que es tu opinión y una posibilidad incierta. Utiliza going to, will y might.",
+    "takeaway": "Evidence → going to. Opinion → will. Possibility → might."
+  },
+  "B1.07.G06": {
+    "objective": [
+      "I can make a simple plan with someone.",
+      "ai can méik a símpl plan uiz sámuan",
+      "Proponer, acordar y organizar un plan."
+    ],
+    "visual": [
+      [
+        "Suggest → Shall we meet?",
+        "sayést — shal ui mít",
+        "Proponer → ¿quedamos?"
+      ],
+      [
+        "Respond → That sounds good.",
+        "rispónd — dat sáunds gud",
+        "Responder → suena bien."
+      ],
+      [
+        "Confirm → See you at six.",
+        "conférm — sí iú at siks",
+        "Confirmar → nos vemos a las seis."
+      ]
+    ],
+    "pattern": "Para proponer un plan en inglés británico, usa Shall we + verbo base? o How about + sustantivo / -ing? Responde con That sounds good o I'm afraid I can't. Confirma la hora y el lugar con Let's meet at…; let’s + verbo base es una propuesta compartida.",
+    "pairs": [
+      [
+        "Shall we go for a walk?",
+        "shal ui góu fo a uók",
+        "¿Damos un paseo?"
+      ],
+      [
+        "How about meeting at six?",
+        "háu abáut míting at siks",
+        "¿Qué tal si quedamos a las seis?"
+      ],
+      [
+        "Let's meet at the station.",
+        "lets mít at de stéishon",
+        "Quedemos en la estación."
+      ]
+    ],
+    "examples": [
+      [
+        "Are you free on Saturday?",
+        "ar iú frí on sátadei",
+        "¿Estás libre el sábado?"
+      ],
+      [
+        "Shall we have coffee together?",
+        "shal ui hav cófi tuguéda",
+        "¿Tomamos café juntas?"
+      ],
+      [
+        "That sounds good to me.",
+        "dat sáunds gud tu mi",
+        "Me parece bien."
+      ],
+      [
+        "I'm afraid I can't make it at six. How about seven?",
+        "aim afréid ai cant méik it at siks. háu abáut séven",
+        "Me temo que no puedo a las seis. ¿Qué tal a las siete?"
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Shall we ___ for a walk?",
+          "shal ui ... fo a uók",
+          "¿Damos un paseo?"
+        ],
+        "options": [
+          [
+            "going",
+            "góuing",
+            "yendo"
+          ],
+          [
+            "go",
+            "góu",
+            "ir"
+          ],
+          [
+            "went",
+            "uent",
+            "fui"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Shall we + verbo base."
+      },
+      {
+        "stem": [
+          "How about ___ at seven?",
+          "háu abáut ... at séven",
+          "¿Qué tal si quedamos a las siete?"
+        ],
+        "options": [
+          [
+            "meeting",
+            "míting",
+            "quedando"
+          ],
+          [
+            "meet",
+            "mít",
+            "quedar"
+          ],
+          [
+            "met",
+            "met",
+            "quedé"
+          ]
+        ],
+        "answer": 0,
+        "hint": "How about va seguido de -ing en este patrón."
+      },
+      {
+        "stem": [
+          "___ meet at the station.",
+          "... mít at de stéishon",
+          "Quedemos en la estación."
+        ],
+        "options": [
+          [
+            "Did",
+            "did",
+            "auxiliar pasado"
+          ],
+          [
+            "Does",
+            "daz",
+            "auxiliar presente"
+          ],
+          [
+            "Let's",
+            "lets",
+            "hagamos"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Let's + verbo base propone una acción compartida."
+      }
+    ],
+    "production": "Simula una conversación de seis intervenciones: propón una actividad, negocia la hora, sugiere un lugar y confirma el acuerdo.",
+    "takeaway": "Suggest → negotiate → confirm."
+  },
+  "B1.07.G07": {
+    "objective": [
+      "I can arrange and change appointments politely.",
+      "ai can arréindch an chéindch apóintments poláitli",
+      "Gestionar citas y compromisos con cortesía."
+    ],
+    "visual": [
+      [
+        "Book → make an appointment",
+        "buk — méik an apóintment",
+        "Reservar → concertar una cita"
+      ],
+      [
+        "Reschedule → change the time",
+        "rishédiul — chéindch de táim",
+        "Reprogramar → cambiar la hora"
+      ],
+      [
+        "Confirm → keep the appointment",
+        "conférm — kíp di apóintment",
+        "Confirmar → mantener la cita"
+      ]
+    ],
+    "pattern": "Make an appointment significa concertar una cita; reschedule significa cambiarla a otro momento y cancel, anularla. I'd like to… permite solicitar algo cortésmente. Could we…? sirve para negociar. Confirma la nueva fecha, la hora y el lugar. Commitment expresa un compromiso, no necesariamente una cita.",
+    "pairs": [
+      [
+        "I'd like to make an appointment.",
+        "aid láik tu méik an apóintment",
+        "Quisiera concertar una cita."
+      ],
+      [
+        "Could we reschedule?",
+        "kud ui rishédiul",
+        "¿Podríamos cambiar la cita?"
+      ],
+      [
+        "I'll be there on time.",
+        "ail bí der on táim",
+        "Estaré allí puntualmente."
+      ]
+    ],
+    "examples": [
+      [
+        "I'd like to book an appointment for Thursday.",
+        "aid láik tu buk an apóintment fo zérzdei",
+        "Quisiera reservar una cita para el jueves."
+      ],
+      [
+        "I'm afraid I have another commitment.",
+        "aim afréid ai hav anáda comítment",
+        "Me temo que tengo otro compromiso."
+      ],
+      [
+        "Could we move the meeting to Friday?",
+        "kud ui múv de míting tu fráidei",
+        "¿Podríamos cambiar la reunión al viernes?"
+      ],
+      [
+        "Friday at ten works for me.",
+        "fráidei at ten uérks fo mi",
+        "El viernes a las diez me viene bien."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "I'd like to ___ an appointment.",
+          "aid láik tu ... an apóintment",
+          "Quisiera concertar una cita."
+        ],
+        "options": [
+          [
+            "making",
+            "méiking",
+            "haciendo"
+          ],
+          [
+            "made",
+            "méid",
+            "hice"
+          ],
+          [
+            "make",
+            "méik",
+            "concertar"
+          ]
+        ],
+        "answer": 2,
+        "hint": "I'd like to + verbo base."
+      },
+      {
+        "stem": [
+          "Could we ___ the meeting to Friday?",
+          "kud ui ... de míting tu fráidei",
+          "¿Podríamos cambiar la reunión al viernes?"
+        ],
+        "options": [
+          [
+            "arrived",
+            "arráivd",
+            "llegó"
+          ],
+          [
+            "move",
+            "múv",
+            "cambiar"
+          ],
+          [
+            "moves",
+            "múvs",
+            "mueve"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Could we + verbo base."
+      },
+      {
+        "stem": [
+          "Friday at ten ___ for me.",
+          "fráidei at ten ... fo mi",
+          "El viernes a las diez me viene bien."
+        ],
+        "options": [
+          [
+            "works",
+            "uérks",
+            "funciona"
+          ],
+          [
+            "working",
+            "uérking",
+            "trabajando"
+          ],
+          [
+            "work",
+            "uérk",
+            "funcionar"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Friday at ten funciona como sujeto singular."
+      }
+    ],
+    "production": "Imagina que tenías una cita el jueves y no puedes acudir. Llama para cambiarla, propón otra hora y confirma el nuevo compromiso.",
+    "takeaway": "Book → reschedule → confirm."
+  },
+  "B1.07.C01": {
+    "objective": [
+      "I can describe tasks, priorities and deadlines.",
+      "ai can diskráib tasks, praióritiz an dédlains",
+      "Comunicar tareas, prioridades y fechas límite en inglés."
+    ],
+    "visual": [
+      [
+        "Task → work to do",
+        "task — uérk tu dú",
+        "Tarea → trabajo por hacer"
+      ],
+      [
+        "Priority → order of importance",
+        "praióriti — óda ov impótans",
+        "Prioridad → orden de importancia"
+      ],
+      [
+        "Deadline → latest completion time",
+        "dédlain — léitest complíshon táim",
+        "Fecha límite → momento máximo para completar"
+      ]
+    ],
+    "pattern": "A task es una actividad concreta; a deadline es la fecha o momento límite para completarla. Priority indica la importancia relativa. Due on Friday señala que vence el viernes; by Friday, que debe completarse como muy tarde ese día. Assigned to identifica a la persona responsable. Usa will y going to para comunicar decisiones y planes.",
+    "pairs": [
+      [
+        "High-priority task",
+        "hái praióriti task",
+        "Tarea de alta prioridad"
+      ],
+      [
+        "The report is due on Monday.",
+        "de ripót iz diú on mándei",
+        "El informe vence el lunes."
+      ],
+      [
+        "I'll finish it by Friday.",
+        "ail fínish it bai fráidei",
+        "Lo terminaré como muy tarde el viernes."
+      ]
+    ],
+    "examples": [
+      [
+        "We're going to review the inventory tomorrow.",
+        "uír góuing tu riviú di ínventri tumórou",
+        "Vamos a revisar el inventario mañana."
+      ],
+      [
+        "The deadline is next Wednesday.",
+        "de dédlain iz nekst uénzdei",
+        "La fecha límite es el próximo miércoles."
+      ],
+      [
+        "I'll document the results by Friday.",
+        "ail dókiument de risálts bai fráidei",
+        "Documentaré los resultados como muy tarde el viernes."
+      ],
+      [
+        "This task is assigned to the security team.",
+        "dis task iz asáind tu de sikiúriti tím",
+        "Esta tarea está asignada al equipo de seguridad."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "The latest time to finish a task is its ___.",
+          "de léitest táim tu fínish a task iz its ...",
+          "El momento límite para terminar una tarea es su fecha límite."
+        ],
+        "options": [
+          [
+            "deadline",
+            "dédlain",
+            "fecha límite"
+          ],
+          [
+            "inventory",
+            "ínventri",
+            "inventario"
+          ],
+          [
+            "location",
+            "loukéishon",
+            "ubicación"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Deadline significa fecha límite."
+      },
+      {
+        "stem": [
+          "I'll finish the review ___ Friday at the latest.",
+          "ail fínish de riviú ... fráidei at de léitest",
+          "Terminaré la revisión como muy tarde el viernes."
+        ],
+        "options": [
+          [
+            "until",
+            "antíl",
+            "hasta"
+          ],
+          [
+            "in",
+            "in",
+            "en"
+          ],
+          [
+            "by",
+            "bai",
+            "a más tardar"
+          ]
+        ],
+        "answer": 2,
+        "hint": "By establece el límite temporal."
+      },
+      {
+        "stem": [
+          "We're going to ___ the inventory.",
+          "uír góuing tu ... di ínventri",
+          "Vamos a revisar el inventario."
+        ],
+        "options": [
+          [
+            "reviewed",
+            "riviúd",
+            "revisó"
+          ],
+          [
+            "review",
+            "riviú",
+            "revisar"
+          ],
+          [
+            "reviewing",
+            "riviúing",
+            "revisando"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Going to + verbo base."
+      }
+    ],
+    "production": "Crea un tablero ficticio con tres tareas: revisar inventario, verificar documentación y preparar informe. Añade a cada una una prioridad y una fecha límite. Explica qué harás primero y cuándo terminarás.",
+    "takeaway": "Task → priority → deadline."
+  },
+  "B1.07.C02": {
+    "objective": [
+      "I can describe a planned maintenance activity.",
+      "ai can diskráib a pland méintenans actíviti",
+      "Explicar una actividad de mantenimiento planificada."
+    ],
+    "visual": [
+      [
+        "Before → prepare and schedule",
+        "bifó — pripéa an shédiul",
+        "Antes → preparar y programar"
+      ],
+      [
+        "During → maintenance window",
+        "diúring — méintenans uíndou",
+        "Durante → ventana de mantenimiento"
+      ],
+      [
+        "After → verify service status",
+        "áfta — vérifai sérvis stéitas",
+        "Después → comprobar el estado del servicio"
+      ]
+    ],
+    "pattern": "Maintenance es mantenimiento. A maintenance window es un periodo reservado para tareas de mantenimiento. Scheduled downtime indica una interrupción programada, que puede o no ser necesaria. Un plan sencillo describe cuándo se hará la tarea, qué servicio puede verse afectado y qué comprobaciones se harán después. No prometas disponibilidad o ausencia de impacto si no se ha verificado.",
+    "pairs": [
+      [
+        "Scheduled maintenance",
+        "shédiuld méintenans",
+        "Mantenimiento programado"
+      ],
+      [
+        "The service may be unavailable.",
+        "de sérvis méi bí anavéilabol",
+        "El servicio podría no estar disponible."
+      ],
+      [
+        "We'll check the service afterwards.",
+        "uil chek de sérvis áftauérds",
+        "Comprobaremos el servicio después."
+      ]
+    ],
+    "examples": [
+      [
+        "We're updating the test server on Saturday.",
+        "uír apdéiting de test sérva on sátadei",
+        "Actualizaremos el servidor de pruebas el sábado."
+      ],
+      [
+        "Maintenance will start at nine.",
+        "méintenans uil start at náin",
+        "El mantenimiento comenzará a las nueve."
+      ],
+      [
+        "The service might be unavailable for an hour.",
+        "de sérvis máit bí anavéilabol fo an áua",
+        "El servicio podría no estar disponible durante una hora."
+      ],
+      [
+        "We're going to verify the service status afterwards.",
+        "uír góuing tu vérifai de sérvis stéitas áftauérds",
+        "Vamos a comprobar después el estado del servicio."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "A maintenance ___ is a period reserved for maintenance work.",
+          "a méintenans ... iz a píariod rizérvd fo méintenans uérk",
+          "Una ventana de mantenimiento es un periodo reservado para trabajos de mantenimiento."
+        ],
+        "options": [
+          [
+            "password",
+            "pásuéd",
+            "contraseña"
+          ],
+          [
+            "folder",
+            "fóulda",
+            "carpeta"
+          ],
+          [
+            "window",
+            "uíndou",
+            "ventana"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Maintenance window es el periodo reservado."
+      },
+      {
+        "stem": [
+          "Maintenance will ___ at nine.",
+          "méintenans uil ... at náin",
+          "El mantenimiento comenzará a las nueve."
+        ],
+        "options": [
+          [
+            "start",
+            "start",
+            "comenzar"
+          ],
+          [
+            "started",
+            "stártid",
+            "comenzó"
+          ],
+          [
+            "starting",
+            "stárting",
+            "comenzando"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Will + verbo base."
+      },
+      {
+        "stem": [
+          "The service ___ be unavailable during maintenance. We aren't sure.",
+          "de sérvis ... bí anavéilabol diúring méintenans. ui arnt shúa",
+          "El servicio podría no estar disponible durante el mantenimiento. No estamos seguras."
+        ],
+        "options": [
+          [
+            "was",
+            "uoz",
+            "estaba"
+          ],
+          [
+            "might",
+            "máit",
+            "podría"
+          ],
+          [
+            "has",
+            "haz",
+            "auxiliar have"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Might expresa una posibilidad."
+      }
+    ],
+    "production": "Imagina una actualización programada en un entorno de laboratorio ficticio. Escribe una notificación breve con día, hora, posible impacto y comprobación posterior. No presupongas que todo saldrá bien.",
+    "takeaway": "Schedule → notify → maintain → verify."
+  },
+  "B1.07.C03": {
+    "objective": [
+      "I can outline a simple authorised security project.",
+      "ai can áutlain a símpl ózoraizd sikiúriti próyekt",
+      "Presentar un plan sencillo de un proyecto de seguridad autorizado."
+    ],
+    "visual": [
+      [
+        "Scope → agreed boundaries",
+        "scóup — agríid báundriz",
+        "Alcance → límites acordados"
+      ],
+      [
+        "Schedule → tasks and milestones",
+        "shédiul — tasks an máilstóuns",
+        "Calendario → tareas e hitos"
+      ],
+      [
+        "Deliverable → expected output",
+        "dilíverabol — ikspéktid áutput",
+        "Entregable → resultado esperado"
+      ]
+    ],
+    "pattern": "Scope define qué sistemas y actividades están incluidos y cuáles quedan fuera. A schedule organiza tareas y plazos; a milestone es un hito de avance; a deliverable es un resultado previsto, por ejemplo, un informe. Antes de iniciar una auditoría, hace falta acordar el alcance y contar con autorización. Practica la comunicación de un plan ficticio, sin realizar pruebas reales.",
+    "pairs": [
+      [
+        "We'll agree on the scope first.",
+        "uil agrí on de scóup ferst",
+        "Primero acordaremos el alcance."
+      ],
+      [
+        "We're going to review the documentation.",
+        "uír góuing tu riviú de dokiumentéishon",
+        "Vamos a revisar la documentación."
+      ],
+      [
+        "The final deliverable is a report.",
+        "de fáinal dilíverabol iz a ripót",
+        "El entregable final es un informe."
+      ]
+    ],
+    "examples": [
+      [
+        "On Monday, we're meeting the project team.",
+        "on mándei, uír míting de próyekt tím",
+        "El lunes tenemos una reunión con el equipo del proyecto."
+      ],
+      [
+        "We'll confirm the written authorisation before starting.",
+        "uil conférm de ríten ózoraizéishon bifó stárting",
+        "Confirmaremos la autorización escrita antes de comenzar."
+      ],
+      [
+        "We're going to prepare an asset inventory.",
+        "uír góuing tu pripéa an áset ínventri",
+        "Vamos a preparar un inventario de activos."
+      ],
+      [
+        "We'll present the report by the agreed deadline.",
+        "uil prizént de ripót bai di agríid dédlain",
+        "Presentaremos el informe como muy tarde en la fecha acordada."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "The agreed boundaries of a project are its ___.",
+          "di agríid báundriz ov a próyekt ar its ...",
+          "Los límites acordados de un proyecto son su alcance."
+        ],
+        "options": [
+          [
+            "weather",
+            "uéda",
+            "tiempo atmosférico"
+          ],
+          [
+            "scope",
+            "scóup",
+            "alcance"
+          ],
+          [
+            "password",
+            "pásuéd",
+            "contraseña"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Scope define los límites acordados."
+      },
+      {
+        "stem": [
+          "Before starting a security assessment, we'll confirm ___.",
+          "bifó stárting a sikiúriti asésment, uil conférm ...",
+          "Antes de comenzar una evaluación de seguridad, confirmaremos la autorización."
+        ],
+        "options": [
+          [
+            "the weather",
+            "de uéda",
+            "el tiempo atmosférico"
+          ],
+          [
+            "an unrelated account",
+            "an anriléitid acáunt",
+            "una cuenta no relacionada"
+          ],
+          [
+            "authorisation",
+            "ózoraizéishon",
+            "autorización"
+          ]
+        ],
+        "answer": 2,
+        "hint": "La evaluación requiere autorización."
+      },
+      {
+        "stem": [
+          "We're going to ___ the final report.",
+          "uír góuing tu ... de fáinal ripót",
+          "Vamos a preparar el informe final."
+        ],
+        "options": [
+          [
+            "prepare",
+            "pripéa",
+            "preparar"
+          ],
+          [
+            "prepared",
+            "pripéad",
+            "preparó"
+          ],
+          [
+            "preparing",
+            "pripéaring",
+            "preparando"
+          ]
+        ],
+        "answer": 0,
+        "hint": "Going to + verbo base."
+      }
+    ],
+    "production": "Imagina una auditoría autorizada de laboratorio. Haz un esquema con tres hitos: alcance y autorización, revisión de documentación e inventario, y entrega de informe. Comunica el calendario y la fecha límite en inglés, sin ejecutar ninguna prueba real.",
+    "takeaway": "Authorisation → scope → schedule → deliverable."
+  },
+  "B1.07.CP": {
+    "objective": [
+      "I can explain future plans and organise a security project.",
+      "ai can ekspléin fiúcha plans an órganaiz a sikiúriti próyekt",
+      "Presentar planes futuros y organizar un proyecto de seguridad ficticio."
+    ],
+    "visual": [
+      [
+        "Will → decision / prediction",
+        "uil — disíshon / pridíkshon",
+        "Will → decisión / predicción"
+      ],
+      [
+        "Going to → intention / evidence",
+        "góuing tu — inténshon / évidens",
+        "Going to → intención / indicios"
+      ],
+      [
+        "Present continuous → arrangement",
+        "présent contíniuas — arréinyment",
+        "Presente continuo → acuerdo o cita"
+      ]
+    ],
+    "pattern": "Selecciona el futuro según lo que quieres comunicar: will para decisiones, ofrecimientos o predicciones; going to para intenciones e indicios; present continuous para acuerdos organizados. Usa might para una posibilidad y at/on/in/by para situar las actividades. En seguridad, confirma alcance y autorización antes de iniciar cualquier evaluación.",
+    "pairs": [
+      [
+        "I'll help you.",
+        "ail help iú",
+        "Te ayudaré."
+      ],
+      [
+        "We're going to review the inventory.",
+        "uír góuing tu riviú di ínventri",
+        "Vamos a revisar el inventario."
+      ],
+      [
+        "We're meeting on Friday.",
+        "uír míting on fráidei",
+        "Hemos quedado el viernes."
+      ]
+    ],
+    "examples": [
+      [
+        "Shall we meet at nine?",
+        "shal ui mít at náin",
+        "¿Quedamos a las nueve?"
+      ],
+      [
+        "I'll confirm the appointment.",
+        "ail conférm di apóintment",
+        "Confirmaré la cita."
+      ],
+      [
+        "The service might be unavailable during maintenance.",
+        "de sérvis máit bí anavéilabol diúring méintenans",
+        "El servicio podría no estar disponible durante el mantenimiento."
+      ],
+      [
+        "We'll confirm the scope before starting.",
+        "uil conférm de scóup bifó stárting",
+        "Confirmaremos el alcance antes de comenzar."
+      ],
+      [
+        "The report is due on Friday.",
+        "de ripót iz diú on fráidei",
+        "El informe vence el viernes."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "The phone is ringing. I'll ___ it.",
+          "de fóun iz rínging. ail ... it",
+          "Está sonando el teléfono. Lo cogeré."
+        ],
+        "options": [
+          [
+            "answered",
+            "ánsad",
+            "contesté"
+          ],
+          [
+            "answer",
+            "ánsa",
+            "contestar"
+          ],
+          [
+            "answering",
+            "ánsaring",
+            "contestando"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Will + verbo base."
+      },
+      {
+        "stem": [
+          "We ___ going to study tomorrow.",
+          "ui ... góuing tu stádi tumórou",
+          "Vamos a estudiar mañana."
+        ],
+        "options": [
+          [
+            "are",
+            "ar",
+            "estamos"
+          ],
+          [
+            "am",
+            "am",
+            "estoy"
+          ],
+          [
+            "is",
+            "iz",
+            "está"
+          ]
+        ],
+        "answer": 0,
+        "hint": "We requiere are."
+      },
+      {
+        "stem": [
+          "I'm ___ the project team at nine tomorrow.",
+          "aim ... de próyekt tím at náin tumórou",
+          "He quedado con el equipo del proyecto mañana a las nueve."
+        ],
+        "options": [
+          [
+            "meet",
+            "mít",
+            "reunirse"
+          ],
+          [
+            "met",
+            "met",
+            "me reuní"
+          ],
+          [
+            "meeting",
+            "míting",
+            "reuniéndome"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Present continuous usa -ing."
+      },
+      {
+        "stem": [
+          "I'll submit the report ___ Friday at the latest.",
+          "ail sabmít de ripót ... fráidei at de léitest",
+          "Entregaré el informe como muy tarde el viernes."
+        ],
+        "options": [
+          [
+            "until",
+            "antíl",
+            "hasta"
+          ],
+          [
+            "by",
+            "bai",
+            "a más tardar"
+          ],
+          [
+            "at",
+            "at",
+            "a"
+          ]
+        ],
+        "answer": 1,
+        "hint": "By señala fecha límite."
+      },
+      {
+        "stem": [
+          "How about ___ at ten?",
+          "háu abáut ... at ten",
+          "¿Qué tal si quedamos a las diez?"
+        ],
+        "options": [
+          [
+            "meeting",
+            "míting",
+            "quedando"
+          ],
+          [
+            "meet",
+            "mít",
+            "quedar"
+          ],
+          [
+            "met",
+            "met",
+            "quedé"
+          ]
+        ],
+        "answer": 0,
+        "hint": "How about + -ing."
+      },
+      {
+        "stem": [
+          "What must be confirmed before a security assessment begins?",
+          "uot mast bí conférmd bifó a sikiúriti asésment bigíns",
+          "¿Qué debe confirmarse antes de iniciar una evaluación de seguridad?"
+        ],
+        "options": [
+          [
+            "A completed final report.",
+            "a complítid fáinal ripót",
+            "Un informe final completado."
+          ],
+          [
+            "A guarantee of no findings.",
+            "a garantí ov nóu fáindings",
+            "Una garantía de que no habrá hallazgos."
+          ],
+          [
+            "Agreed scope and authorisation.",
+            "agríid scóup an ózoraizéishon",
+            "Alcance acordado y autorización."
+          ]
+        ],
+        "answer": 2,
+        "hint": "El alcance y la autorización preceden al comienzo."
+      }
+    ],
+    "production": "Dibuja dos calendarios: uno personal y otro de un proyecto de seguridad ficticio y autorizado. En el primero, acuerda una cita, expresa una intención y formula una predicción. En el segundo, indica tres tareas, sus fechas límite y una comprobación final. Incluye una posibilidad con might y confirma que alcance y autorización se acuerdan antes de comenzar.",
+    "takeaway": "Intention → arrangement → tasks → deadlines."
   }
 };
