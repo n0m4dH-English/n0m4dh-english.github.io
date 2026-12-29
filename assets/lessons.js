@@ -18501,5 +18501,1694 @@ window.NHE_LESSONS = {
     ],
     "production": "Representa una conversación ficticia con una compañera de soporte: una aplicación de laboratorio no carga. Saluda, expresa una opinión razonada, discrepa con cortesía de una hipótesis no comprobada, pide una aclaración, describe lo esperado y lo observado y acuerda un siguiente paso. Cierra agradeciendo la ayuda.",
     "takeaway": "Listen → clarify → report → agree."
+  },
+  "B1.12.G01": {
+    "objective": [
+      "I can understand the main idea and details of a short article.",
+      "ai can anderstánd de méin aidía an dítéils ov a short ártikol",
+      "Comprender la idea principal y los detalles de un artículo breve."
+    ],
+    "visual": [
+      [
+        "Title → anticipate the topic",
+        "táitol — antísipeit de tópik",
+        "Título → anticipar el tema"
+      ],
+      [
+        "Skim → main idea",
+        "skim — méin aidía",
+        "Lectura rápida → idea principal"
+      ],
+      [
+        "Scan → specific details",
+        "skan — spesífik dítéils",
+        "Búsqueda → detalles concretos"
+      ]
+    ],
+    "pattern": "Lee primero los ejemplos seguidos como un pequeño artículo sobre una biblioteca. Skimming consiste en leer rápidamente para captar el tema general; scanning, en buscar información concreta. Después lee los detalles y utiliza el contexto para deducir palabras desconocidas. No necesitas traducir todas las palabras. Intenta leer el inglés antes de consultar las ayudas.",
+    "pairs": [
+      [
+        "Main idea.",
+        "méin aidía",
+        "Idea principal."
+      ],
+      [
+        "According to the article.",
+        "acóding tu di ártikol",
+        "Según el artículo."
+      ],
+      [
+        "Opening hours.",
+        "óupening áuas",
+        "Horario de apertura."
+      ]
+    ],
+    "examples": [
+      [
+        "The local library has started a free evening reading club.",
+        "de lóukal láibrari haz stártid a frí ívning ríding clab",
+        "La biblioteca local ha iniciado un club de lectura gratuito por las tardes."
+      ],
+      [
+        "The group meets every Thursday at six.",
+        "de grup míts évri zérsdei at siks",
+        "El grupo se reúne todos los jueves a las seis."
+      ],
+      [
+        "Members discuss one short story each week.",
+        "mémbas discás uan short stóri ích uík",
+        "Los miembros comentan un relato breve cada semana."
+      ],
+      [
+        "New members can register at the library desk.",
+        "niú mémbas can rédyista at de láibrari desk",
+        "Los nuevos miembros pueden inscribirse en el mostrador de la biblioteca."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "What is the article mainly about?",
+          "uot iz di ártikol méinli abáut",
+          "¿De qué trata principalmente el artículo?"
+        ],
+        "options": [
+          [
+            "A new reading club.",
+            "a niú ríding clab",
+            "Un nuevo club de lectura."
+          ],
+          [
+            "A bookshop.",
+            "a búkshop",
+            "Una librería."
+          ],
+          [
+            "A sports event.",
+            "a spóots ivént",
+            "Un evento deportivo."
+          ]
+        ],
+        "answer": 0,
+        "hint": "La primera frase presenta el tema."
+      },
+      {
+        "stem": [
+          "When does the group meet?",
+          "uen daz de grup mít",
+          "¿Cuándo se reúne el grupo?"
+        ],
+        "options": [
+          [
+            "On Friday.",
+            "on fráidei",
+            "El viernes."
+          ],
+          [
+            "On Thursday at six.",
+            "on zérsdei at siks",
+            "El jueves a las seis."
+          ],
+          [
+            "Every morning.",
+            "évri móoning",
+            "Todas las mañanas."
+          ]
+        ],
+        "answer": 1,
+        "hint": "Busca Thursday y six."
+      },
+      {
+        "stem": [
+          "Where can new members register?",
+          "uéa can niú mémbas rédyista",
+          "¿Dónde pueden inscribirse los nuevos miembros?"
+        ],
+        "options": [
+          [
+            "At school.",
+            "at skúl",
+            "En el colegio."
+          ],
+          [
+            "Online only.",
+            "onláin óunli",
+            "Solo por internet."
+          ],
+          [
+            "At the library desk.",
+            "at de láibrari desk",
+            "En el mostrador de la biblioteca."
+          ]
+        ],
+        "answer": 2,
+        "hint": "La última frase indica el lugar."
+      }
+    ],
+    "production": "Lee el texto sin mirar las traducciones. Explica en una frase de qué trata y en otras dos cuándo se reúne el grupo y cómo participar.",
+    "takeaway": "Skim → scan → understand."
+  },
+  "B1.12.G02": {
+    "objective": [
+      "I can follow a short everyday conversation and identify key details.",
+      "ai can fólou a short évridei converséishon an aidéntifai kí dítéils",
+      "Seguir una conversación cotidiana e identificar detalles importantes."
+    ],
+    "visual": [
+      [
+        "Listen → topic",
+        "lísen — tópik",
+        "Escuchar → tema"
+      ],
+      [
+        "Listen again → details",
+        "lísen agén — dítéils",
+        "Volver a escuchar → detalles"
+      ],
+      [
+        "Confirm → meaning",
+        "conférm — míning",
+        "Confirmar → significado"
+      ]
+    ],
+    "pattern": "Escucha los cuatro ejemplos en orden como un diálogo en una estación. En la primera escucha, identifica la situación; en la segunda, escucha horas, lugares y palabras que señalan cambios. Usa las frases de aclaración si algo no se entiende. El audio del navegador reproduce cada intervención por separado; intenta no leer el texto hasta después de escuchar.",
+    "pairs": [
+      [
+        "Which platform?",
+        "uich plátform",
+        "¿Qué andén?"
+      ],
+      [
+        "Could you repeat that?",
+        "cud iú ripít dat",
+        "¿Podrías repetirlo?"
+      ],
+      [
+        "Is that right?",
+        "iz dat ráit",
+        "¿Es correcto?"
+      ]
+    ],
+    "examples": [
+      [
+        "Excuse me, is the train to York leaving at ten?",
+        "ikskiús mí, iz de tréin tu ióok líving at ten",
+        "Disculpe, ¿sale el tren a York a las diez?"
+      ],
+      [
+        "No, it's delayed. It'll leave at half past ten.",
+        "nóu, its diléid. itl lív at haf past ten",
+        "No, lleva retraso. Saldrá a las diez y media."
+      ],
+      [
+        "Thanks. Which platform should I go to?",
+        "zanks. uich plátform shud ai góu tu",
+        "Gracias. ¿A qué andén debo ir?"
+      ],
+      [
+        "Platform three. Please check the departure board.",
+        "plátform zrí. plís chek de dipárcha bóod",
+        "Andén tres. Consulte el panel de salidas, por favor."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Where is the passenger going?",
+          "uéa iz de pásindya góuing",
+          "¿Adónde va la persona que viaja?"
+        ],
+        "options": [
+          [
+            "London.",
+            "lándon",
+            "Londres."
+          ],
+          [
+            "York.",
+            "ióok",
+            "York."
+          ],
+          [
+            "Bristol.",
+            "brístol",
+            "Bristol."
+          ]
+        ],
+        "answer": 1,
+        "hint": "La primera intervención nombra el destino."
+      },
+      {
+        "stem": [
+          "What is the new departure time?",
+          "uot iz de niú dipárcha táim",
+          "¿Cuál es la nueva hora de salida?"
+        ],
+        "options": [
+          [
+            "Ten o'clock.",
+            "ten oclók",
+            "Las diez."
+          ],
+          [
+            "Eleven o'clock.",
+            "iléven oclók",
+            "Las once."
+          ],
+          [
+            "Half past ten.",
+            "haf past ten",
+            "Las diez y media."
+          ]
+        ],
+        "answer": 2,
+        "hint": "Escucha half past ten."
+      },
+      {
+        "stem": [
+          "Which platform is mentioned?",
+          "uich plátform iz ménshond",
+          "¿Qué andén se menciona?"
+        ],
+        "options": [
+          [
+            "Platform three.",
+            "plátform zrí",
+            "Andén tres."
+          ],
+          [
+            "Platform two.",
+            "plátform tú",
+            "Andén dos."
+          ],
+          [
+            "Platform four.",
+            "plátform fóo",
+            "Andén cuatro."
+          ]
+        ],
+        "answer": 0,
+        "hint": "La última intervención indica el andén."
+      }
+    ],
+    "production": "Escucha el diálogo dos veces. Sin mirar, di el destino, la nueva hora y el andén. Después representa ambos papeles cambiando los datos.",
+    "takeaway": "Listen → identify → confirm."
+  },
+  "B1.12.G03": {
+    "objective": [
+      "I can write a clear, polite email for an everyday or professional situation.",
+      "ai can ráit a clía poláit ímeil fo an évridei oo proféshonal sichuéishon",
+      "Escribir un correo electrónico claro y cortés."
+    ],
+    "visual": [
+      [
+        "Subject → purpose",
+        "sábdyekt — pérpas",
+        "Asunto → propósito"
+      ],
+      [
+        "Greeting → message → request",
+        "gríting — mésich — rikuést",
+        "Saludo → mensaje → petición"
+      ],
+      [
+        "Closing → name",
+        "clóuzing — néim",
+        "Despedida → nombre"
+      ]
+    ],
+    "pattern": "Un correo claro tiene un asunto informativo, saludo, motivo, contexto breve, petición concreta y despedida. Hi + nombre es habitual entre colegas; Dear + nombre es más formal. Kind regards funciona en muchos contextos profesionales británicos. Evita traducciones literales como I wait your answer: usa I look forward to hearing from you cuando corresponda. Los ejemplos forman un correo breve.",
+    "pairs": [
+      [
+        "Subject: Meeting on Friday.",
+        "sábdyekt: míting on fráidei",
+        "Asunto: Reunión del viernes."
+      ],
+      [
+        "Could we arrange a meeting?",
+        "cud ui arréindy a míting",
+        "¿Podríamos organizar una reunión?"
+      ],
+      [
+        "Kind regards.",
+        "cáind rigárds",
+        "Un cordial saludo."
+      ]
+    ],
+    "examples": [
+      [
+        "Hi Alex, I hope you're well.",
+        "hai áleks, ai hóup ior uel",
+        "Hola, Alex. Espero que estés bien."
+      ],
+      [
+        "I'm writing to confirm our meeting on Friday.",
+        "aim ráiting tu conférm áua míting on fráidei",
+        "Te escribo para confirmar nuestra reunión del viernes."
+      ],
+      [
+        "Could you let me know if ten o'clock works for you?",
+        "cud iú let mí nóu if ten oclók uérks fo iú",
+        "¿Podrías decirme si las diez te vienen bien?"
+      ],
+      [
+        "Thanks for your help. Kind regards, Sam.",
+        "zanks fo io help. cáind rigárds, sam",
+        "Gracias por tu ayuda. Un cordial saludo, Sam."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Which subject is the most informative for the email?",
+          "uich sábdyekt iz de móust infórmativ fo di ímeil",
+          "¿Qué asunto es el más informativo para el correo?"
+        ],
+        "options": [
+          [
+            "Hello.",
+            "helóu",
+            "Hola."
+          ],
+          [
+            "Important.",
+            "impóotant",
+            "Importante."
+          ],
+          [
+            "Meeting on Friday.",
+            "míting on fráidei",
+            "Reunión del viernes."
+          ]
+        ],
+        "answer": 2,
+        "hint": "El asunto identifica el tema."
+      },
+      {
+        "stem": [
+          "I'm writing ___ confirm the meeting.",
+          "aim ráiting ... conférm de míting",
+          "Te escribo para confirmar la reunión."
+        ],
+        "options": [
+          [
+            "to",
+            "tu",
+            "para"
+          ],
+          [
+            "for",
+            "fo",
+            "para"
+          ],
+          [
+            "that",
+            "dat",
+            "que"
+          ]
+        ],
+        "answer": 0,
+        "hint": "I'm writing to + verbo base."
+      },
+      {
+        "stem": [
+          "Which is a suitable polite closing?",
+          "uich iz a sútabol poláit clóuzing",
+          "¿Cuál es una despedida cortés adecuada?"
+        ],
+        "options": [
+          [
+            "Answer now.",
+            "ánsa náu",
+            "Responde ahora."
+          ],
+          [
+            "Kind regards.",
+            "cáind rigárds",
+            "Un cordial saludo."
+          ],
+          [
+            "What?",
+            "uot",
+            "¿Qué?"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Kind regards es una despedida profesional."
+      }
+    ],
+    "production": "Escribe un correo de 60–80 palabras a una compañera para organizar una sesión de estudio. Incluye asunto, saludo, motivo, propuesta de hora, petición de confirmación y despedida.",
+    "takeaway": "Purpose → context → request → closing."
+  },
+  "B1.12.G04": {
+    "objective": [
+      "I can write about a past experience in a clear sequence.",
+      "ai can ráit abáut a past ikspíriens in a clía sícuens",
+      "Escribir sobre una experiencia pasada en una secuencia clara."
+    ],
+    "visual": [
+      [
+        "Context → when and where",
+        "cóntekst — uen an uéa",
+        "Contexto → cuándo y dónde"
+      ],
+      [
+        "Events → what happened",
+        "ivénts — uot hápend",
+        "Acontecimientos → qué ocurrió"
+      ],
+      [
+        "Reflection → what I learnt",
+        "riflékshon — uot ai lernt",
+        "Reflexión → qué aprendí"
+      ]
+    ],
+    "pattern": "Organiza una experiencia en tres partes: contexto, sucesos y reflexión. Usa past simple para acciones terminadas, past continuous para el contexto en desarrollo y present perfect cuando relacionas una experiencia con el presente sin precisar un momento pasado. First, then, after that y finally ordenan los acontecimientos.",
+    "pairs": [
+      [
+        "Last weekend.",
+        "last uíkend",
+        "El fin de semana pasado."
+      ],
+      [
+        "While I was studying.",
+        "uáil ai uoz stádiing",
+        "Mientras estudiaba."
+      ],
+      [
+        "I've learnt a lot.",
+        "aiv lernt a lot",
+        "He aprendido mucho."
+      ]
+    ],
+    "examples": [
+      [
+        "Last Saturday, I attended an English workshop.",
+        "last sátadei, ai aténdid an ínglish uérkshop",
+        "El sábado pasado asistí a un taller de inglés."
+      ],
+      [
+        "While we were practising, I made a few mistakes.",
+        "uáil ui uer práktising, ai méid a fiú mistéiks",
+        "Mientras practicábamos, cometí algunos errores."
+      ],
+      [
+        "Then I asked the teacher for help.",
+        "den ai askt de tícha fo help",
+        "Después pedí ayuda a la profesora."
+      ],
+      [
+        "I've become more confident since that day.",
+        "aiv bicám móo cónfident sins dat déi",
+        "He ganado confianza desde aquel día."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Which happened last Saturday?",
+          "uich hápend last sátadei",
+          "¿Qué ocurrió el sábado pasado?"
+        ],
+        "options": [
+          [
+            "The writer attended a workshop.",
+            "de ráita aténdid a uérkshop",
+            "La persona asistió a un taller."
+          ],
+          [
+            "The writer went on holiday.",
+            "de ráita uent on hólidei",
+            "La persona se fue de vacaciones."
+          ],
+          [
+            "The writer bought a book.",
+            "de ráita bót a buk",
+            "La persona compró un libro."
+          ]
+        ],
+        "answer": 0,
+        "hint": "La primera frase establece el contexto."
+      },
+      {
+        "stem": [
+          "While we ___, I made a few mistakes.",
+          "uáil ui ... ai méid a fiú mistéiks",
+          "Mientras practicábamos, cometí algunos errores."
+        ],
+        "options": [
+          [
+            "practise",
+            "práktis",
+            "practicamos"
+          ],
+          [
+            "were practising",
+            "uer práktising",
+            "estábamos practicando"
+          ],
+          [
+            "will practise",
+            "uil práktis",
+            "practicaremos"
+          ]
+        ],
+        "answer": 1,
+        "hint": "Past continuous para la acción en desarrollo."
+      },
+      {
+        "stem": [
+          "Which sentence connects the experience with the present?",
+          "uich séntens conékts di ikspíriens uiz de présent",
+          "¿Qué frase conecta la experiencia con el presente?"
+        ],
+        "options": [
+          [
+            "I attended a workshop.",
+            "ai aténdid a uérkshop",
+            "Asistí a un taller."
+          ],
+          [
+            "I asked a question.",
+            "ai askt a cuéschon",
+            "Hice una pregunta."
+          ],
+          [
+            "I've become more confident.",
+            "aiv bicám móo cónfident",
+            "He ganado confianza."
+          ]
+        ],
+        "answer": 2,
+        "hint": "Present perfect conecta pasado y presente."
+      }
+    ],
+    "production": "Escribe 70–90 palabras sobre una experiencia de aprendizaje. Indica cuándo ocurrió, qué estabas haciendo, qué sucedió y qué has aprendido desde entonces.",
+    "takeaway": "Context → events → reflection."
+  },
+  "B1.12.G05": {
+    "objective": [
+      "I can summarise information in my own words.",
+      "ai can sámaraiz informéishon in mai óun uérds",
+      "Resumir información con mis propias palabras."
+    ],
+    "visual": [
+      [
+        "Select → key ideas",
+        "silékt — kí aidías",
+        "Seleccionar → ideas clave"
+      ],
+      [
+        "Remove → minor details",
+        "rimúv — máina dítéils",
+        "Eliminar → detalles secundarios"
+      ],
+      [
+        "Rephrase → concise summary",
+        "rifréiz — consáis sámari",
+        "Reformular → resumen conciso"
+      ]
+    ],
+    "pattern": "Un resumen conserva el sentido del texto original, selecciona ideas principales y elimina detalles secundarios. Paraphrase significa reformular con otras palabras; summarise, resumir. No añadas opiniones ni conclusiones que el texto no sostiene. Lee las tres primeras frases como fuente y compara con la cuarta, que es un posible resumen.",
+    "pairs": [
+      [
+        "The text explains that…",
+        "de tekst ekspléins dat",
+        "El texto explica que…"
+      ],
+      [
+        "The main point is…",
+        "de méin póint iz",
+        "La idea principal es…"
+      ],
+      [
+        "In short…",
+        "in short",
+        "En resumen…"
+      ]
+    ],
+    "examples": [
+      [
+        "A community centre has opened a quiet study room.",
+        "a comiúniti sénta haz óupend a cuáiet stádi rúm",
+        "Un centro comunitario ha abierto una sala de estudio tranquila."
+      ],
+      [
+        "The room is available on weekdays from nine to five.",
+        "de rúm iz avéilabol on uíkdeis from náin tu fáiv",
+        "La sala está disponible los días laborables de nueve a cinco."
+      ],
+      [
+        "Visitors can use the desks and free Wi-Fi.",
+        "vísitas can iúz de desks an frí uáifai",
+        "Los visitantes pueden utilizar las mesas y el wifi gratuito."
+      ],
+      [
+        "The centre offers a quiet weekday space for studying.",
+        "de sénta ófas a cuáiet uíkdei spéis fo stádiing",
+        "El centro ofrece un espacio tranquilo de estudio los días laborables."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Which is the best short summary of the text?",
+          "uich iz de best short sámari ov de tekst",
+          "¿Cuál es el mejor resumen breve del texto?"
+        ],
+        "options": [
+          [
+            "The room is painted blue.",
+            "de rúm iz péintid blú",
+            "La sala está pintada de azul."
+          ],
+          [
+            "The centre offers a study space on weekdays.",
+            "de sénta ófas a stádi spéis on uíkdeis",
+            "El centro ofrece un espacio de estudio los días laborables."
+          ],
+          [
+            "The centre is closing.",
+            "de sénta iz clóuzing",
+            "El centro va a cerrar."
+          ]
+        ],
+        "answer": 1,
+        "hint": "La opción correcta conserva la idea principal sin inventar datos."
+      },
+      {
+        "stem": [
+          "What should a summary avoid?",
+          "uot shud a sámari avóid",
+          "¿Qué debe evitar un resumen?"
+        ],
+        "options": [
+          [
+            "Key ideas.",
+            "kí aidías",
+            "Ideas clave."
+          ],
+          [
+            "Clear language.",
+            "clía lánguidy",
+            "Lenguaje claro."
+          ],
+          [
+            "Invented information.",
+            "invéntid informéishon",
+            "Información inventada."
+          ]
+        ],
+        "answer": 2,
+        "hint": "Un resumen no incorpora datos nuevos."
+      },
+      {
+        "stem": [
+          "Which phrase introduces a summary?",
+          "uich fréiz introdiúsiz a sámari",
+          "¿Qué expresión introduce un resumen?"
+        ],
+        "options": [
+          [
+            "In short.",
+            "in short",
+            "En resumen."
+          ],
+          [
+            "By the way.",
+            "bai de uéi",
+            "Por cierto."
+          ],
+          [
+            "See you soon.",
+            "sí iú sún",
+            "Hasta pronto."
+          ]
+        ],
+        "answer": 0,
+        "hint": "In short introduce una síntesis."
+      }
+    ],
+    "production": "Resume las tres primeras frases del texto en una oración propia. Después añade un detalle verificable en una segunda oración.",
+    "takeaway": "Read → select → rephrase."
+  },
+  "B1.12.G06": {
+    "objective": [
+      "I can take part in an unprepared conversation and keep it going.",
+      "ai can téik part in an anpripéad converséishon an kíp it góuing",
+      "Participar en una conversación espontánea y mantenerla."
+    ],
+    "visual": [
+      [
+        "Open → ask a question",
+        "óupen — ask a cuéschon",
+        "Abrir → hacer una pregunta"
+      ],
+      [
+        "Respond → add a detail",
+        "rispónd — ad a dítéil",
+        "Responder → añadir un detalle"
+      ],
+      [
+        "Follow up → ask another question",
+        "fólou ap — ask anáda cuéschon",
+        "Continuar → hacer otra pregunta"
+      ]
+    ],
+    "pattern": "En una conversación espontánea, utiliza preguntas abiertas, respuestas que añadan un detalle y preguntas de seguimiento. Para ganar unos segundos, puedes decir Let me think o That's a good question. Si no encuentras una palabra, describe lo que significa con It's something that… No necesitas hablar sin pausas. Los ejemplos representan un diálogo breve.",
+    "pairs": [
+      [
+        "What have you been up to?",
+        "uot hav iú bin ap tu",
+        "¿Qué has estado haciendo últimamente?"
+      ],
+      [
+        "Let me think.",
+        "let mí zink",
+        "Déjame pensar."
+      ],
+      [
+        "What about you?",
+        "uot abáut iú",
+        "¿Y tú?"
+      ]
+    ],
+    "examples": [
+      [
+        "What do you enjoy doing in your free time?",
+        "uot du iú enyói dúing in io frí táim",
+        "¿Qué te gusta hacer en tu tiempo libre?"
+      ],
+      [
+        "I enjoy photography, especially outdoors.",
+        "ai enyói fotógrafi, ispéshali áutdóos",
+        "Me gusta la fotografía, especialmente al aire libre."
+      ],
+      [
+        "That sounds interesting. Where do you usually go?",
+        "dat sáunds íntresting. uéa du iú iúshuali góu",
+        "Suena interesante. ¿Adónde sueles ir?"
+      ],
+      [
+        "I usually go to the park. What about you?",
+        "ai iúshuali góu tu de park. uot abáut iú",
+        "Suelo ir al parque. ¿Y tú?"
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Which question encourages a longer answer?",
+          "uich cuéschon incáridyiz a lónga ánsa",
+          "¿Qué pregunta favorece una respuesta más larga?"
+        ],
+        "options": [
+          [
+            "Yes?",
+            "ies",
+            "¿Sí?"
+          ],
+          [
+            "Is it Monday?",
+            "iz it mándei",
+            "¿Es lunes?"
+          ],
+          [
+            "What do you enjoy doing?",
+            "uot du iú enyói dúing",
+            "¿Qué te gusta hacer?"
+          ]
+        ],
+        "answer": 2,
+        "hint": "What invita a desarrollar la respuesta."
+      },
+      {
+        "stem": [
+          "Which expression gives you time to think?",
+          "uich ikspréshon guivs iú táim tu zink",
+          "¿Qué expresión te da tiempo para pensar?"
+        ],
+        "options": [
+          [
+            "Let me think.",
+            "let mí zink",
+            "Déjame pensar."
+          ],
+          [
+            "Never mind.",
+            "néva máind",
+            "No importa."
+          ],
+          [
+            "See you later.",
+            "sí iú léita",
+            "Hasta luego."
+          ]
+        ],
+        "answer": 0,
+        "hint": "Let me think permite una pausa."
+      },
+      {
+        "stem": [
+          "Which phrase returns the question to the other person?",
+          "uich fréiz ritérns de cuéschon tu di áda pérson",
+          "¿Qué frase devuelve la pregunta a la otra persona?"
+        ],
+        "options": [
+          [
+            "I don't know.",
+            "ai dóunt nóu",
+            "No lo sé."
+          ],
+          [
+            "What about you?",
+            "uot abáut iú",
+            "¿Y tú?"
+          ],
+          [
+            "Of course not.",
+            "ov cóos not",
+            "Por supuesto que no."
+          ]
+        ],
+        "answer": 1,
+        "hint": "What about you mantiene el intercambio."
+      }
+    ],
+    "production": "Habla durante un minuto sin preparar frases completas sobre un interés personal. Añade dos preguntas de seguimiento. Si te bloqueas, utiliza Let me think y reformula.",
+    "takeaway": "Ask → respond → follow up."
+  },
+  "B1.12.G07": {
+    "objective": [
+      "I can give a short, structured presentation on a familiar topic.",
+      "ai can guiv a short strákchad prezentéishon on a famíliar tópik",
+      "Realizar una presentación breve y estructurada sobre un tema conocido."
+    ],
+    "visual": [
+      [
+        "Opening → introduce the topic",
+        "óupening — introdiús de tópik",
+        "Inicio → presentar el tema"
+      ],
+      [
+        "Body → two or three points",
+        "bódi — tú oo zrí póints",
+        "Desarrollo → dos o tres ideas"
+      ],
+      [
+        "Closing → conclusion",
+        "clóuzing — conclúshon",
+        "Cierre → conclusión"
+      ]
+    ],
+    "pattern": "Una presentación breve tiene apertura, ideas principales y conclusión. Anuncia el tema con Today I'd like to talk about…, ordena las ideas con First, Next y Finally, proporciona un ejemplo y concluye con To sum up. Usa notas con palabras clave en lugar de memorizar cada frase. Los ejemplos forman una minipresentación.",
+    "pairs": [
+      [
+        "Today I'd like to talk about…",
+        "tudéi aid láik tu tók abáut",
+        "Hoy me gustaría hablar de…"
+      ],
+      [
+        "For example…",
+        "fo igsámpl",
+        "Por ejemplo…"
+      ],
+      [
+        "To sum up…",
+        "tu sam ap",
+        "En resumen…"
+      ]
+    ],
+    "examples": [
+      [
+        "Today I'd like to talk about learning English.",
+        "tudéi aid láik tu tók abáut lérning ínglish",
+        "Hoy me gustaría hablar de aprender inglés."
+      ],
+      [
+        "First, short study sessions help me focus.",
+        "ferst, short stádi séshons help mí fóucas",
+        "En primer lugar, las sesiones breves me ayudan a concentrarme."
+      ],
+      [
+        "Next, I practise useful phrases in real situations.",
+        "nekst, ai práktis iúsful fréiziz in ríal sichuéishons",
+        "Después, practico frases útiles en situaciones reales."
+      ],
+      [
+        "To sum up, regular practice helps me improve.",
+        "tu sam ap, régiular práktis helps mí imprúv",
+        "En resumen, la práctica regular me ayuda a mejorar."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Which phrase introduces the topic?",
+          "uich fréiz introdiúsiz de tópik",
+          "¿Qué frase presenta el tema?"
+        ],
+        "options": [
+          [
+            "Today I'd like to talk about…",
+            "tudéi aid láik tu tók abáut",
+            "Hoy me gustaría hablar de…"
+          ],
+          [
+            "To sum up…",
+            "tu sam ap",
+            "En resumen…"
+          ],
+          [
+            "Thank you for listening.",
+            "zank iú fo lísening",
+            "Gracias por escuchar."
+          ]
+        ],
+        "answer": 0,
+        "hint": "La primera frase anticipa el tema."
+      },
+      {
+        "stem": [
+          "Which word introduces the following point?",
+          "uich uérd introdiúsiz de fólouing póint",
+          "¿Qué palabra introduce el punto siguiente?"
+        ],
+        "options": [
+          [
+            "Although.",
+            "oldóu",
+            "Aunque."
+          ],
+          [
+            "Next.",
+            "nekst",
+            "A continuación."
+          ],
+          [
+            "Yesterday.",
+            "yéstadei",
+            "Ayer."
+          ]
+        ],
+        "answer": 1,
+        "hint": "Next ordena las ideas."
+      },
+      {
+        "stem": [
+          "Which phrase signals a conclusion?",
+          "uich fréiz sígnals a conclúshon",
+          "¿Qué expresión indica una conclusión?"
+        ],
+        "options": [
+          [
+            "For example.",
+            "fo igsámpl",
+            "Por ejemplo."
+          ],
+          [
+            "First of all.",
+            "ferst ov ól",
+            "En primer lugar."
+          ],
+          [
+            "To sum up.",
+            "tu sam ap",
+            "En resumen."
+          ]
+        ],
+        "answer": 2,
+        "hint": "To sum up introduce el cierre."
+      }
+    ],
+    "production": "Prepara tres tarjetas con palabras clave sobre un tema que conozcas. Habla durante uno o dos minutos: presenta el tema, explica dos ideas, da un ejemplo y concluye.",
+    "takeaway": "Introduce → explain → conclude."
+  },
+  "B1.12.C01": {
+    "objective": [
+      "I can read simple technical documentation and identify its requirements.",
+      "ai can ríd símpl téknikal dokiumentéishon an aidéntifai its ricuáiaments",
+      "Leer documentación técnica sencilla e identificar sus requisitos."
+    ],
+    "visual": [
+      [
+        "Overview → purpose",
+        "óuvaviú — pérpas",
+        "Descripción general → finalidad"
+      ],
+      [
+        "Requirements → prerequisites",
+        "ricuáiaments — prirécuisits",
+        "Requisitos → condiciones previas"
+      ],
+      [
+        "Procedure → expected result",
+        "prosídya — ikspéktid rizált",
+        "Procedimiento → resultado esperado"
+      ]
+    ],
+    "pattern": "En una documentación técnica, busca primero la finalidad, la versión y los requisitos previos. Distingue must (obligatorio), should (recomendado) y may (posibilidad o permiso según contexto). Note y warning señalan observaciones o advertencias. Los ejemplos constituyen documentación inventada para consultar un inventario en modo solo lectura; lee primero las frases en inglés, sin ejecutar acciones.",
+    "pairs": [
+      [
+        "A read-only reference.",
+        "a ríd óunli réfrens",
+        "Una referencia de solo lectura."
+      ],
+      [
+        "A prerequisite.",
+        "a prirécuisit",
+        "Un requisito previo."
+      ],
+      [
+        "Expected result.",
+        "ikspéktid rizált",
+        "Resultado esperado."
+      ]
+    ],
+    "examples": [
+      [
+        "This guide explains how to view an asset inventory in a training application.",
+        "dis gaid ikspléins háu tu viú an áset ínventri in a tréining aplikéishon",
+        "Esta guía explica cómo consultar un inventario de activos en una aplicación de formación."
+      ],
+      [
+        "Users must have an authorised read-only account.",
+        "iúzas mast hav an ózoraizd ríd óunli acáunt",
+        "Los usuarios deben disponer de una cuenta autorizada de solo lectura."
+      ],
+      [
+        "The inventory lists asset names, types and owners.",
+        "di ínventri lists áset néims, táips an óunas",
+        "El inventario enumera nombres, tipos y responsables de activos."
+      ],
+      [
+        "Users should report missing records to the inventory owner.",
+        "iúzas shud ripót mísing récoods tu di ínventri óuna",
+        "Los usuarios deberían comunicar los registros que faltan al responsable del inventario."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "What is the guide about?",
+          "uot iz de gaid abáut",
+          "¿De qué trata la guía?"
+        ],
+        "options": [
+          [
+            "Creating user passwords.",
+            "criéiting iúza pásuéds",
+            "Crear contraseñas de usuarios."
+          ],
+          [
+            "Viewing an asset inventory.",
+            "viúing an áset ínventri",
+            "Consultar un inventario de activos."
+          ],
+          [
+            "Buying equipment.",
+            "báiing icuípment",
+            "Comprar equipos."
+          ]
+        ],
+        "answer": 1,
+        "hint": "La primera frase presenta el propósito."
+      },
+      {
+        "stem": [
+          "What is the required account type?",
+          "uot iz de ricuáiad acáunt táip",
+          "¿Qué tipo de cuenta se requiere?"
+        ],
+        "options": [
+          [
+            "An administrator account.",
+            "an admínistreita acáunt",
+            "Una cuenta de administrador."
+          ],
+          [
+            "An anonymous account.",
+            "an anónimas acáunt",
+            "Una cuenta anónima."
+          ],
+          [
+            "An authorised read-only account.",
+            "an ózoraizd ríd óunli acáunt",
+            "Una cuenta autorizada de solo lectura."
+          ]
+        ],
+        "answer": 2,
+        "hint": "Must indica un requisito obligatorio."
+      },
+      {
+        "stem": [
+          "What should users do if records are missing?",
+          "uot shud iúzas du if récoods ar mísing",
+          "¿Qué deberían hacer los usuarios si faltan registros?"
+        ],
+        "options": [
+          [
+            "Report them to the inventory owner.",
+            "ripót dem tu di ínventri óuna",
+            "Comunicárselo al responsable del inventario."
+          ],
+          [
+            "Delete the inventory.",
+            "dilít di ínventri",
+            "Eliminar el inventario."
+          ],
+          [
+            "Ignore the issue.",
+            "ignóo di íshu",
+            "Ignorar el problema."
+          ]
+        ],
+        "answer": 0,
+        "hint": "Should señala la recomendación de la última frase."
+      }
+    ],
+    "production": "Resume la documentación ficticia en cuatro líneas: objetivo, requisito obligatorio, información disponible y recomendación. Utiliza must y should.",
+    "takeaway": "Purpose → requirements → information."
+  },
+  "B1.12.C02": {
+    "objective": [
+      "I can understand the key information in a security advisory.",
+      "ai can anderstánd de kí informéishon in a sikiúriti adváizori",
+      "Comprender la información esencial de un aviso de seguridad."
+    ],
+    "visual": [
+      [
+        "Advisory → affected product",
+        "adváizori — aféktid pródact",
+        "Aviso → producto afectado"
+      ],
+      [
+        "Impact → possible consequences",
+        "ímpakt — pósabol cónsicuensis",
+        "Impacto → posibles consecuencias"
+      ],
+      [
+        "Remediation → recommended action",
+        "rimidiéishon — recomendid ákshon",
+        "Corrección → acción recomendada"
+      ]
+    ],
+    "pattern": "Un security advisory es un aviso que comunica un problema de seguridad y las acciones recomendadas. Identifica el producto y las versiones afectadas, el impacto potencial, las medidas recomendadas y la fuente. Affected significa afectado; fixed version, versión que incorpora la corrección. No confundas riesgo potencial con incidente confirmado. El texto de práctica es completamente ficticio y no corresponde a ningún producto ni aviso real.",
+    "pairs": [
+      [
+        "Affected versions.",
+        "aféktid vérshons",
+        "Versiones afectadas."
+      ],
+      [
+        "Potential data loss.",
+        "poténshal déita los",
+        "Posible pérdida de datos."
+      ],
+      [
+        "A fixed version.",
+        "a fikst vérshon",
+        "Una versión corregida."
+      ]
+    ],
+    "examples": [
+      [
+        "A fictional security advisory concerns versions 1.0 and 1.1 of SampleDesk, an imaginary training application.",
+        "a fíkshonal sikiúriti adváizori consérns vérshons uan póint zírou an uan póint uan ov sámpoldesk, an imádyinari tréining aplikéishon",
+        "Un aviso ficticio afecta a las versiones 1.0 y 1.1 de SampleDesk, una aplicación de formación imaginaria."
+      ],
+      [
+        "The issue may affect the availability of saved records.",
+        "di íshu méi afékt di availabíliti ov séivd récoods",
+        "El problema podría afectar a la disponibilidad de los registros guardados."
+      ],
+      [
+        "Version 1.2 contains a fix, according to the fictional notice.",
+        "vérshon uan póint tú contéins a fiks, acóding tu de fíkshonal nóutis",
+        "La versión 1.2 contiene una corrección, según el aviso ficticio."
+      ],
+      [
+        "The notice recommends checking the installed version and planning an authorised update.",
+        "de nóutis recoménds chéking di instóold vérshon an plánning an ózoraizd apdéit",
+        "El aviso recomienda comprobar la versión instalada y planificar una actualización autorizada."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "Which versions are affected in the fictional notice?",
+          "uich vérshons ar aféktid in de fíkshonal nóutis",
+          "¿Qué versiones están afectadas en el aviso ficticio?"
+        ],
+        "options": [
+          [
+            "Versions 1.0 and 1.1.",
+            "vérshons uan póint zírou an uan póint uan",
+            "Versiones 1.0 y 1.1."
+          ],
+          [
+            "Version 1.2 only.",
+            "vérshon uan póint tú óunli",
+            "Solo la versión 1.2."
+          ],
+          [
+            "All future versions.",
+            "ól fiúcha vérshons",
+            "Todas las versiones futuras."
+          ]
+        ],
+        "answer": 0,
+        "hint": "La primera frase especifica las versiones afectadas."
+      },
+      {
+        "stem": [
+          "What is the possible impact?",
+          "uot iz de pósabol ímpakt",
+          "¿Cuál es el posible impacto?"
+        ],
+        "options": [
+          [
+            "A new feature.",
+            "a niú fícha",
+            "Una nueva función."
+          ],
+          [
+            "Reduced availability of saved records.",
+            "ridiúst availabíliti ov séivd récoods",
+            "Menor disponibilidad de los registros guardados."
+          ],
+          [
+            "A confirmed data breach.",
+            "a conférmd déita brích",
+            "Una filtración de datos confirmada."
+          ]
+        ],
+        "answer": 1,
+        "hint": "May affect indica un impacto potencial, no un incidente confirmado."
+      },
+      {
+        "stem": [
+          "What does the notice recommend?",
+          "uot daz de nóutis recoménd",
+          "¿Qué recomienda el aviso?"
+        ],
+        "options": [
+          [
+            "Ignoring the notice.",
+            "ignóring de nóutis",
+            "Ignorar el aviso."
+          ],
+          [
+            "Deleting every record.",
+            "dilíting évri récood",
+            "Eliminar todos los registros."
+          ],
+          [
+            "Checking the version and planning an authorised update.",
+            "chéking de vérshon an plánning an ózoraizd apdéit",
+            "Comprobar la versión y planificar una actualización autorizada."
+          ]
+        ],
+        "answer": 2,
+        "hint": "La última frase recoge la recomendación."
+      }
+    ],
+    "production": "Resume el aviso ficticio en cuatro frases: producto y versiones, impacto posible, versión corregida y recomendación. Emplea may para no presentar el impacto como un hecho confirmado.",
+    "takeaway": "Affected product → potential impact → recommendation."
+  },
+  "B1.12.C03": {
+    "objective": [
+      "I can explain a security concept in clear everyday English.",
+      "ai can ekspléin a sikiúriti cónsept in clía évridei ínglish",
+      "Explicar un concepto de seguridad en inglés claro y cotidiano."
+    ],
+    "visual": [
+      [
+        "Define → what it is",
+        "difáin — uot it iz",
+        "Definir → qué es"
+      ],
+      [
+        "Purpose → why it matters",
+        "pérpas — uai it mátas",
+        "Finalidad → por qué importa"
+      ],
+      [
+        "Example → how it applies",
+        "igsámpl — háu it apláis",
+        "Ejemplo → cómo se aplica"
+      ]
+    ],
+    "pattern": "Para explicar un concepto técnico a una persona no especialista, define el término en una frase, explica su finalidad, aporta una analogía y menciona una limitación. Usa means, helps to, for example y does not mean. Los ejemplos explican el mínimo privilegio mediante una analogía cotidiana: una llave que solo abre la sala necesaria. No confundas una analogía con una descripción técnica exacta.",
+    "pairs": [
+      [
+        "Least privilege means…",
+        "líst prívilich míns",
+        "Mínimo privilegio significa…"
+      ],
+      [
+        "It helps to reduce risk.",
+        "it helps tu ridiús risk",
+        "Ayuda a reducir el riesgo."
+      ],
+      [
+        "For example…",
+        "fo igsámpl",
+        "Por ejemplo…"
+      ]
+    ],
+    "examples": [
+      [
+        "Least privilege means giving users only the access they need for their tasks.",
+        "líst prívilich míns guíving iúzas óunli di ákses déi níd fo dea tasks",
+        "Mínimo privilegio significa dar a los usuarios solo el acceso que necesitan para sus tareas."
+      ],
+      [
+        "It is like giving someone a key to one room rather than the whole building.",
+        "it iz láik guíving sámuan a kí tu uan rúm ráda dan de hóul bílding",
+        "Es como dar a alguien la llave de una habitación en lugar de la de todo el edificio."
+      ],
+      [
+        "For example, an auditor who only needs to read a report should not need permission to edit it.",
+        "fo igsámpl, an ódita hu óunli níds tu ríd a ripót shud not níd permíshon tu édit it",
+        "Por ejemplo, una auditora que solo necesita leer un informe no debería necesitar permiso para editarlo."
+      ],
+      [
+        "This principle helps to reduce exposure, but it does not eliminate every risk.",
+        "dis príncipol helps tu ridiús ikspóusha, bat it daz not ilímineit évri risk",
+        "Este principio ayuda a reducir la exposición, pero no elimina todos los riesgos."
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "What is the main idea of least privilege?",
+          "uot iz de méin aidía ov líst prívilich",
+          "¿Cuál es la idea principal del mínimo privilegio?"
+        ],
+        "options": [
+          [
+            "Grant everyone full access.",
+            "grant évriuan ful ákses",
+            "Conceder acceso completo a todo el mundo."
+          ],
+          [
+            "Remove all access in every case.",
+            "rimúv ól ákses in évri kéis",
+            "Eliminar todo acceso en todos los casos."
+          ],
+          [
+            "Grant only the access needed for the task.",
+            "grant óunli di ákses nídid fo de task",
+            "Conceder solo el acceso necesario para la tarea."
+          ]
+        ],
+        "answer": 2,
+        "hint": "Se ajusta el acceso a la necesidad."
+      },
+      {
+        "stem": [
+          "Which phrase introduces an analogy?",
+          "uich fréiz introdiúsiz an análoyi",
+          "¿Qué frase introduce una analogía?"
+        ],
+        "options": [
+          [
+            "It is like…",
+            "it iz láik",
+            "Es como…"
+          ],
+          [
+            "Yesterday…",
+            "yéstadei",
+            "Ayer…"
+          ],
+          [
+            "At last…",
+            "at last",
+            "Por fin…"
+          ]
+        ],
+        "answer": 0,
+        "hint": "It is like permite comparar con una situación familiar."
+      },
+      {
+        "stem": [
+          "Which sentence describes a limitation correctly?",
+          "uich séntens diskráibs a limitéishon coréktli",
+          "¿Qué frase describe correctamente una limitación?"
+        ],
+        "options": [
+          [
+            "It guarantees total security.",
+            "it garantís tóutal sikiúriti",
+            "Garantiza seguridad total."
+          ],
+          [
+            "It reduces exposure but cannot eliminate every risk.",
+            "it ridiúsiz ikspóusha bat cánot ilímineit évri risk",
+            "Reduce la exposición, pero no puede eliminar todos los riesgos."
+          ],
+          [
+            "It makes all other controls unnecessary.",
+            "it méiks ól áda contróuls anésesari",
+            "Hace innecesarios todos los demás controles."
+          ]
+        ],
+        "answer": 1,
+        "hint": "Describe el beneficio sin prometer seguridad absoluta."
+      }
+    ],
+    "production": "Elige un concepto ya estudiado (MFA, copia de seguridad o mínimo privilegio). Explícalo en inglés a alguien no especialista con una definición, una analogía y una limitación. Hazlo en cuatro o cinco frases.",
+    "takeaway": "Define → explain → illustrate → qualify."
+  },
+  "B1.12.CP": {
+    "objective": [
+      "I can understand, summarise and communicate information across everyday and technical contexts.",
+      "ai can anderstánd, sámaraiz an comiúniqueit informéishon acrós évridei an téknikal cónteksts",
+      "Comprender, resumir y comunicar información en contextos cotidianos y técnicos."
+    ],
+    "visual": [
+      [
+        "Input → reading and listening",
+        "ínput — ríding an lísening",
+        "Entrada → lectura y escucha"
+      ],
+      [
+        "Process → select and organise",
+        "próses — silékt an órganaiz",
+        "Proceso → seleccionar y organizar"
+      ],
+      [
+        "Output → writing and speaking",
+        "áutput — ráiting an spíking",
+        "Salida → escritura y expresión oral"
+      ]
+    ],
+    "pattern": "Este checkpoint integra el B1. Lee y escucha los ejemplos como un mensaje breve seguido de una respuesta. Identifica qué se sabe, qué se recomienda y qué queda pendiente. Resume con tus palabras, escribe un correo y explica el contenido oralmente. Utiliza tiempos verbales, modales, comparativos, condicionales y conectores según su función; no es necesario usarlos todos en cada frase. La práctica no es una certificación oficial del MCER.",
+    "pairs": [
+      [
+        "The main point is…",
+        "de méin póint iz",
+        "La idea principal es…"
+      ],
+      [
+        "Could you clarify…?",
+        "cud iú clárifai",
+        "¿Podrías aclarar…?"
+      ],
+      [
+        "To sum up…",
+        "tu sam ap",
+        "En resumen…"
+      ]
+    ],
+    "examples": [
+      [
+        "A training centre is opening a new computer room next Monday.",
+        "a tréining sénta iz óupening a niú compiúta rúm nekst mándei",
+        "Un centro de formación abre una nueva sala de informática el próximo lunes."
+      ],
+      [
+        "The room has sixteen computers and is intended for supervised lessons.",
+        "de rúm haz sikstín compiútas an iz inténdid fo súpavaizd lésons",
+        "La sala tiene dieciséis ordenadores y está destinada a clases supervisadas."
+      ],
+      [
+        "Students must use their own authorised accounts.",
+        "stiúdents mast iúz dea óun ózoraizd acáunts",
+        "El alumnado debe utilizar sus propias cuentas autorizadas."
+      ],
+      [
+        "The team has not yet confirmed the backup test results.",
+        "de tím haz not yet conférmd de bácap test rizálts",
+        "El equipo todavía no ha confirmado los resultados de las pruebas de copia de seguridad."
+      ],
+      [
+        "Thanks for the information. Could you clarify when the results will be available?",
+        "zanks fo di informéishon. cud iú clárifai uen de rizálts uil bí avéilabol",
+        "Gracias por la información. ¿Podrías aclarar cuándo estarán disponibles los resultados?"
+      ]
+    ],
+    "questions": [
+      {
+        "stem": [
+          "When does the new room open?",
+          "uen daz de niú rúm óupen",
+          "¿Cuándo abre la nueva sala?"
+        ],
+        "options": [
+          [
+            "Next Monday.",
+            "nekst mándei",
+            "El próximo lunes."
+          ],
+          [
+            "Next Friday.",
+            "nekst fráidei",
+            "El próximo viernes."
+          ],
+          [
+            "Yesterday.",
+            "yéstadei",
+            "Ayer."
+          ]
+        ],
+        "answer": 0,
+        "hint": "La primera frase indica next Monday."
+      },
+      {
+        "stem": [
+          "Which sentence summarises the purpose correctly?",
+          "uich séntens sámaraiziz de pérpas coréktli",
+          "¿Qué frase resume correctamente la finalidad?"
+        ],
+        "options": [
+          [
+            "The room is a public internet café.",
+            "de rúm iz a páblik íntanet cáfei",
+            "La sala es un cibercafé público."
+          ],
+          [
+            "The room is for supervised computer lessons.",
+            "de rúm iz fo súpavaizd compiúta lésons",
+            "La sala es para clases de informática supervisadas."
+          ],
+          [
+            "The room is for storage only.",
+            "de rúm iz fo stórich óunli",
+            "La sala es solo para almacenamiento."
+          ]
+        ],
+        "answer": 1,
+        "hint": "La segunda frase explica la finalidad."
+      },
+      {
+        "stem": [
+          "Students ___ use their own authorised accounts.",
+          "stiúdents ... iúz dea óun ózoraizd acáunts",
+          "El alumnado debe utilizar sus propias cuentas autorizadas."
+        ],
+        "options": [
+          [
+            "might",
+            "máit",
+            "podría"
+          ],
+          [
+            "mustn't",
+            "másent",
+            "no debe"
+          ],
+          [
+            "must",
+            "mast",
+            "debe"
+          ]
+        ],
+        "answer": 2,
+        "hint": "Must expresa una obligación."
+      },
+      {
+        "stem": [
+          "What is still unconfirmed?",
+          "uot iz stil anconférmd",
+          "¿Qué queda sin confirmar?"
+        ],
+        "options": [
+          [
+            "The backup test results.",
+            "de bácap test rizálts",
+            "Los resultados de las pruebas de copia de seguridad."
+          ],
+          [
+            "The number of computers.",
+            "de námba ov compiútas",
+            "La cantidad de ordenadores."
+          ],
+          [
+            "The opening day.",
+            "di óupening déi",
+            "El día de apertura."
+          ]
+        ],
+        "answer": 0,
+        "hint": "Not yet confirmed señala información pendiente."
+      },
+      {
+        "stem": [
+          "Which question politely asks for clarification?",
+          "uich cuéschon poláitli asks fo clarifikéishon",
+          "¿Qué pregunta solicita una aclaración de forma cortés?"
+        ],
+        "options": [
+          [
+            "You are wrong, aren't you?",
+            "iú ar rong, arnt iú",
+            "Te equivocas, ¿verdad?"
+          ],
+          [
+            "Could you clarify when the results will be available?",
+            "cud iú clárifai uen de rizálts uil bí avéilabol",
+            "¿Podrías aclarar cuándo estarán disponibles los resultados?"
+          ],
+          [
+            "Give me the results now.",
+            "guiv mí de rizálts náu",
+            "Dame los resultados ahora."
+          ]
+        ],
+        "answer": 1,
+        "hint": "Could you clarify es una petición cortés."
+      },
+      {
+        "stem": [
+          "Which sentence avoids an unsupported conclusion?",
+          "uich séntens avóids an ansapóotid conclúshon",
+          "¿Qué frase evita una conclusión no respaldada?"
+        ],
+        "options": [
+          [
+            "All backups work perfectly.",
+            "ól bácaps uérk pérfektli",
+            "Todas las copias funcionan perfectamente."
+          ],
+          [
+            "The system has no security risks.",
+            "de sístem haz nóu sikiúriti risks",
+            "El sistema no tiene riesgos de seguridad."
+          ],
+          [
+            "We cannot confirm recovery until we have the test results.",
+            "ui cánot conférm ricáveri antíl ui hav de test rizálts",
+            "No podemos confirmar la recuperación hasta disponer de los resultados de las pruebas."
+          ]
+        ],
+        "answer": 2,
+        "hint": "Se distingue lo confirmado de lo pendiente."
+      }
+    ],
+    "production": "Proyecto final B1: (1) Lee el mensaje y escucha las cinco frases sin mirar. (2) Resume en tres frases la finalidad, la norma y lo pendiente. (3) Escribe un correo de 60–80 palabras solicitando confirmación de los resultados y sugiriendo un siguiente paso. (4) Presenta oralmente la situación durante uno o dos minutos, usando notas de palabras clave. Revisa si puedes comunicar el mensaje sin traducir literalmente cada palabra.",
+    "takeaway": "Understand → summarise → write → speak."
   }
 };
