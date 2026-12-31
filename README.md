@@ -1,4 +1,4 @@
-# NHE — Curso de Inglés B1 to C1
+# NHE — Curso de Inglés A1 to C1
 
 n0m4dH English · General & Cybersecurity English.
 
@@ -27,8 +27,12 @@ n0m4dH English · General & Cybersecurity English.
 - Module 11 — Opinions & Social Interaction: 10 microunidades y checkpoint disponibles.
 - Module 11: contenido validado por la usuaria.
 - Module 12 — Integration & Communication: 10 microunidades y checkpoint disponibles.
-- B1: 120/120 microunidades y 12 checkpoints publicados; módulo 12 pendiente de validación.
+- B1: 120/120 microunidades y 12 checkpoints publicados; módulo 12 validado.
 - B1+, B2, B2+ y C1: planificados.
+- A1 y A2: 8 módulos y 32 microunidades por nivel; primer módulo de cada nivel publicado (4 unidades), los demás pendientes.
+- Itinerarios independientes General y Cybersecurity (técnico desde B1). Checkpoints originales B1 conservados como integración opcional.
+- Repaso del módulo inmediatamente anterior, al terminar cada módulo desde el 02, por itinerario y nivel. El progreso original se conserva.
+- Examen de nivel orientativo A1–C1: seis preguntas por bloque, umbral 5/6. No es una certificación ni evalúa todas las competencias.
 
 ## Sitio estático
 Abrir `index.html` o publicar la raíz de la rama `main` mediante GitHub Pages. No requiere dependencias ni compilación.
@@ -40,6 +44,8 @@ Abrir `index.html` o publicar la raíz de la rama `main` mediante GitHub Pages. 
 - `favicon.png`: emblema NHE aprobado.
 - `assets/social-card.jpg`: portada social de 1200 × 630 px, con emblema y paleta NHE; metadatos Open Graph y Twitter Card en `index.html`.
 
+- `assets/beginner.js`: índice A1/A2, primeros módulos y banco de preguntas de nivel.
+
 ## Paleta
 #0D1321 · #1D2D44 · #3E5C76 · #748CAB · #F0EBD8.
 
@@ -50,4 +56,4 @@ El progreso se guarda localmente si el navegador lo permite. El audio depende de
 
 ### Complementary vocabulary modules
 
-Idioms & Fixed Expressions and Phrasal Verbs each start with 9 illustrated expressions in 3 short groups (everyday, work and cybersecurity). Includes approximate Spanish pronunciation, British English browser audio, examples, grammar/register notes, recall mode and independent local progress (`nhe-expression-progress-v1`). The B1 curriculum and its 120-unit denominator are unchanged.
+Idioms & Fixed Expressions and Phrasal Verbs each start with 9 illustrated expressions in 3 short groups (everyday, work and cybersecurity). Includes approximate Spanish pronunciation, British English browser audio, examples, grammar/register notes, recall mode and independent local progress (`nhe-expression-progress-v1`). The original B1 content and progress IDs are unchanged.
