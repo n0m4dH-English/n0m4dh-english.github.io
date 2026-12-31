@@ -25,3 +25,17 @@
 
 /* Personal progress: only started study, with calm habit metrics. */
 .progress-empty{max-width:740px}.progress-level-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.progress-level{align-content:start}.progress-level .actions{margin-top:4px}.progress-details{border-top:1px solid var(--line);padding-top:12px}.progress-details summary{cursor:pointer;color:var(--cream);font-weight:600}.progress-details .unit-list{margin-top:12px}.habit-week{margin-top:16px}.habit-stats .stat strong{font-size:clamp(22px,3vw,34px)}.habit-bars{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;align-items:end}.habit-day{display:grid;gap:3px;text-align:center;min-width:0;font-variant-numeric:tabular-nums}.habit-column{height:84px;display:flex;align-items:flex-end;background:var(--base);border:1px solid var(--line);border-radius:8px;overflow:hidden}.habit-column span{width:100%;display:block;background:var(--soft)}.habit-duration{font-size:.75rem;min-height:1.6em;overflow-wrap:anywhere}.habit-day small{color:var(--muted);font-size:.73rem}.habit-note{font-size:.84rem;line-height:1.6}@media(max-width:650px){.progress-level-grid{grid-template-columns:1fr}.habit-bars{gap:4px}.habit-duration{font-size:.68rem}.habit-column{height:64px}.habit-day small{font-size:.66rem}}
+
+/* Light theme — the existing NHE palette, inverted with warm reading surfaces. */
+:root[data-theme="light"]{color-scheme:light;--base:#F0EBD8;--panel:#FFFCF4;--blue:#3E5C76;--soft:#3E5C76;--cream:#1D2D44;--muted:#40566E;--line:#748CAB}
+:root[data-theme="light"] .hero{background:linear-gradient(125deg,#FFFCF4,#E7EAF0)}
+:root[data-theme="light"] .progressbar{background:#E4E6E6;border-color:#A6B0B5}
+:root[data-theme="light"] .habit-column{background:#E4E6E6}
+:root[data-theme="light"] .pill.c{background:#3E5C76;border-color:#3E5C76;color:#FFFCF4}
+:root[data-theme="light"] .btn.primary,:root[data-theme="light"] .pill.live,:root[data-theme="light"] .pill.g,:root[data-theme="light"] .pattern b,:root[data-theme="light"] .level-map .current{color:#FFFCF4}
+:root[data-theme="light"] .options button[aria-pressed=true]{color:#FFFCF4;background:#3E5C76;border-color:#3E5C76}
+:root[data-theme="light"] .feedback.correct{color:#235440}
+:root[data-theme="light"] .person.listener{color:#748CAB}
+:root[data-theme="light"] button:hover:not(:disabled),:root[data-theme="light"] a.btn:hover{filter:brightness(.94)}
+/* Theme control keeps its own focus and does not affect the route. */
+.topbar nav{align-items:center}.theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:36px;padding:7px 10px;white-space:nowrap;line-height:1.2;background:var(--panel);color:var(--cream);font-size:13px;font-weight:650;border:1px solid var(--line);border-radius:9px}.theme-symbol{font-size:17px;line-height:1}.theme-toggle:focus-visible{outline:2px solid var(--cream);outline-offset:3px}@media(max-width:850px){.topbar nav{gap:10px 16px}.theme-toggle{min-height:34px}}@media(max-width:420px){.topbar nav{gap:8px 13px}.theme-toggle{font-size:12px;padding:6px 8px}}
