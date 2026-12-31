@@ -57,3 +57,6 @@ El progreso se guarda localmente si el navegador lo permite. El audio depende de
 ### Complementary vocabulary modules
 
 Idioms & Fixed Expressions and Phrasal Verbs each start with 9 illustrated expressions in 3 short groups (everyday, work and cybersecurity). Includes approximate Spanish pronunciation, British English browser audio, examples, grammar/register notes, recall mode and independent local progress (`nhe-expression-progress-v1`). The original B1 content and progress IDs are unchanged.
+
+### Mi progreso y hábitos
+El panel solo muestra los niveles, módulos complementarios, repasos, checkpoints y resultados de examen que se han comenzado realmente o completado. El registro local `nhe-habit-v1` contabiliza tiempo estimado de estudio en páginas de contenido visibles y enfocadas (umbral de 10 segundos o interacción explícita; pausa tras 90 segundos de inactividad). No incluye navegación, pestañas ocultas ni reconstrucción del histórico. Los datos no se envían a ningún servidor; los avances anteriores mantienen su formato original.
