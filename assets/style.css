@@ -19,3 +19,6 @@
 
 /* Home itinerary illustrations: reuse the original level photography. */
 .itinerary-intro{display:grid;grid-template-columns:minmax(0,1fr) clamp(112px,28%,160px);gap:18px;align-items:center}.itinerary-text{display:grid;gap:12px;min-width:0}.itinerary-text h2{overflow-wrap:normal}.itinerary-picture{width:100%;aspect-ratio:1;border-radius:12px;background-color:var(--blue);background-image:url("level-photos.webp");background-size:400% 300%;background-repeat:no-repeat}.itinerary-picture.general{background-position:100% 0%}.itinerary-picture.cyber{background-position:33.333333% 100%}@media(max-width:550px){.itinerary-intro{grid-template-columns:minmax(0,1fr) 92px;gap:12px}.itinerary-text h2{font-size:clamp(20px,5.3vw,26px)}.itinerary-text p{font-size:.9rem}}
+
+/* Complementary module cards share the home itinerary layout. */
+.itinerary-picture.extra-cover{background-image:url("expression-covers.webp");background-size:200% 100%}.itinerary-picture.extra-cover.idioms{background-position:0 0}.itinerary-picture.extra-cover.phrasal{background-position:100% 0}
