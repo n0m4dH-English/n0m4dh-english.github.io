@@ -1,6 +1,6 @@
-# NHE — Curso de Inglés A1 to C1
+# NHL — Languages
 
-n0m4dH English · General & Cybersecurity English.
+Plataforma multilingüe n0m4dH Languages. Inglés disponible; japonés en preparación.
 
 ## Estado
 - Plantilla didáctica y web inicial: validadas por la usuaria.
@@ -41,10 +41,19 @@ Abrir `index.html` o publicar la raíz de la rama `main` mediante GitHub Pages. 
 - `assets/app.js`: navegación, motor de lecciones, progreso local y síntesis de voz.
 - `assets/lessons.js`: contenidos de los módulos 01–12 y sus checkpoints (G01 se conserva como piloto original).
 - `assets/style.css`: paleta y diseño adaptable.
-- `favicon.png`: emblema NHE aprobado.
-- `assets/social-card.jpg`: portada social de 1200 × 630 px, con emblema y paleta NHE; metadatos Open Graph y Twitter Card en `index.html`.
+- `assets/nhl-logo.png`: nuevo emblema NHL, utilizado también como favicon.
+- `assets/nhl-social.png`: portada social NHL; metadatos Open Graph y Twitter Card en `index.html`.
 
 - `assets/beginner.js`: índice A1/A2, primeros módulos y banco de preguntas de nivel.
+
+## Arquitectura multilingüe y navegación
+- `assets/languages.js`: registro de idiomas con identificador estable, nombre, disponibilidad, locale de voz, niveles, itinerarios y espacio de progreso.
+- `#languages`: explorador general; `#language/en`: índice desplegable de inglés; `#language/ja`: reservado para japonés, sin contenido publicado.
+- Las URLs anteriores de niveles, módulos, unidades, repasos y expresiones se conservan; las de módulos abren su nivel y módulo dentro del índice.
+- `nhl-last-study-v1`: última actividad por idioma; Inicio permite retomar la actividad directamente. No cambia los datos de hábitos.
+- Navegación móvil inferior, selector de tema y controles de unidad persistentes durante la lectura.
+- Las claves `nhe-*-v1` y los objetos de datos NHE internos se conservan exclusivamente por compatibilidad con el curso inglés y el progreso almacenado. Las nuevas lenguas usarán un espacio independiente. El cambio de dominio de GitHub Pages no transfiere automáticamente localStorage del dominio antiguo.
+- Perfil es local; no hay autenticación hasta integrar Core.
 
 ## Paleta
 #0D1321 · #1D2D44 · #3E5C76 · #748CAB · #F0EBD8.
