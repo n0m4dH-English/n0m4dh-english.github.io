@@ -42,7 +42,7 @@ Abrir `index.html` o publicar la raíz de la rama `main` mediante GitHub Pages. 
 - `assets/lessons.js`: contenidos de los módulos 01–12 y sus checkpoints (G01 se conserva como piloto original).
 - `assets/style.css`: paleta y diseño adaptable.
 - `assets/nhl-logo.png`: nuevo emblema NHL, utilizado también como favicon.
-- `assets/nhl-social.png`: portada social NHL; metadatos Open Graph y Twitter Card en `index.html`.
+- `assets/nhl-social-v2.png`: portada social NHL con emblema canónico; metadatos Open Graph y Twitter Card en `index.html`.
 
 - `assets/beginner.js`: índice A1/A2, primeros módulos y banco de preguntas de nivel.
 
