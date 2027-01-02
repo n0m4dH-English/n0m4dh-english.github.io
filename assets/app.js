@@ -1,6 +1,6 @@
 (function app(){
 "use strict";
-const modules=[...window.NHE_CURRICULUM,...window.NHE_BEGINNER_INDEX,...(window.NHL_B1PLUS_INDEX||[])], main=document.querySelector("main"), key="nhe-progress-v1", pilot="B1.01.G01";
+const modules=[...window.NHE_CURRICULUM,...window.NHE_BEGINNER_INDEX,...(window.NHL_B1PLUS_INDEX||[]),...(window.NHL_B2_INDEX||[])], main=document.querySelector("main"), key="nhe-progress-v1", pilot="B1.01.G01";
 const pad=n=>String(n).padStart(2,"0");
 const levelOf=i=>modules[i]?.[5]||"B1";
 const moduleNo=i=>modules.slice(0,i+1).filter((m,j)=>levelOf(j)===levelOf(i)).length;
@@ -20,7 +20,7 @@ const levelUnits=(l,t)=>units.filter(u=>levelOf(u.module)===l&&u.track===t);
 const moduleIndices=(l,t)=>modules.map((m,i)=>i).filter(i=>levelOf(i)===l&&moduleUnits(i,t).length);
 const previousModule=(i,t)=>{const a=moduleIndices(levelOf(i),t);return a[a.indexOf(i)-1]};
 const nextModule=(i,t)=>{const a=moduleIndices(levelOf(i),t);return a[a.indexOf(i)+1]};
-const studySequence=["A1","A2","B1","B1+"].flatMap(l=>availableUnits.filter(u=>levelOf(u.module)===l&&u.track==="G")).concat(availableUnits.filter(u=>u.track==="C"));
+const studySequence=["A1","A2","B1","B1+","B2"].flatMap(l=>availableUnits.filter(u=>levelOf(u.module)===l&&u.track==="G")).concat(availableUnits.filter(u=>u.track==="C"));
 let storageOK=true,done=new Set(),completedCheckpoints=new Set();
 const allDone=()=>done.size===availableUnits.length&&completedCheckpoints.size===checkpoints.length;
 const resume=(t="G",l="B1")=>{const a=availableUnits.filter(u=>u.track===t&&levelOf(u.module)===l);return (a.find(u=>!done.has(u.id))||a[0])?.id;};
@@ -94,7 +94,7 @@ function completedReviews(t,l){return moduleIndices(l,t).filter(i=>previousModul
 let reviewDone=new Set(),placementResult=null;
 try{reviewDone=new Set(JSON.parse(localStorage.getItem("nhe-review-v1")||"[]"));}catch{}
 try{placementResult=JSON.parse(localStorage.getItem("nhe-placement-v1")||"null");}catch{}
-function reviewQuestions(i,t){const p=previousModule(i,t);if(p===undefined)return [];return moduleUnits(p,t).filter(u=>isAvailable(u.id)).flatMap(u=>{if(u.id===pilot)return questions.map(q=>({stem:q.q,options:q.options,answer:q.options.indexOf(q.a),hint:q.hint,unit:u})).slice(0,1);const d=lessonData[u.id];return (d?.questions||[]).slice(0,1).map(q=>({stem:q.stem[0],support:u.id.startsWith("B1+.")?[q.stem[2],q.stem[1]]:null,options:q.options.map(x=>x[0]),answer:q.answer,hint:q.hint,unit:u}));});}
+function reviewQuestions(i,t){const p=previousModule(i,t);if(p===undefined)return [];return moduleUnits(p,t).filter(u=>isAvailable(u.id)).flatMap(u=>{if(u.id===pilot)return questions.map(q=>({stem:q.q,options:q.options,answer:q.options.indexOf(q.a),hint:q.hint,unit:u})).slice(0,1);const d=lessonData[u.id];return (d?.questions||[]).slice(0,1).map(q=>({stem:q.stem[0],support:/^(B1\+|B2)\./.test(u.id)?[q.stem[2],q.stem[1]]:null,options:q.options.map(x=>x[0]),answer:q.answer,hint:q.hint,unit:u}));});}
 function reviewKey(i,t){return levelOf(i)+"."+modLabel(i)+"."+t+".review";}
 function reviewLink(i,t){return reviewQuestions(i,t).length?'<div class="actions"><a class="btn primary" href="#review/'+(i+1)+'/'+t+'">'+(reviewDone.has(reviewKey(i,t))?"Repetir repaso":"Iniciar repaso")+' →</a></div>':'<p>El repaso estará disponible cuando se publique el módulo anterior.</p>';}
 function reviewPage(i,t){t=t==="C"?"C":"G";if(!modules[i]||!moduleUnits(i,t).length)return notFound();const p=previousModule(i,t),qs=reviewQuestions(i,t);if(p===undefined||!qs.length)return notFound();let ans={};const next=nextModule(i,t);main.innerHTML=crumbs([["Inicio","#home"],[labelTrack(t),currHref(t,levelOf(i))],["Module "+modLabel(i),modHref(i,t)],["Repaso"]])+'<div class="page-head"><div class="eyebrow">'+levelOf(i)+' · '+labelTrack(t)+'</div><h1>Repaso del módulo '+modLabel(p)+'</h1><p>'+esc(modules[p][0])+' · Una pregunta por microunidad disponible. Recuerda antes de consultar la unidad.</p></div><section class="lesson-block"><div class="card-foot"><span>Respuestas correctas</span><strong id="review-score">0/'+qs.length+'</strong></div>'+qs.map((q,j)=>'<div class="question"><strong lang="en">'+(j+1)+'. '+esc(q.stem)+'</strong>'+(q.support?guide(q.stem,q.support):"")+'<div class="options" role="group" aria-label="Pregunta '+(j+1)+'">'+q.options.map((x,k)=>'<button data-review-q="'+j+'" data-choice="'+k+'" aria-pressed="false" lang="en">'+esc(x)+'</button>').join("")+'</div><p class="feedback" role="status" id="review-f-'+j+'"></p><a class="btn" href="#unit/'+q.unit.id+'">Consultar '+esc(q.unit.name)+'</a></div>').join("")+'<button class="btn primary" id="review-save" disabled>Completar repaso</button><p id="review-status" role="status">'+(reviewDone.has(reviewKey(i,t))?"Ya completaste este repaso. Puedes repetirlo.":"")+'</p></section><div class="bottom-nav"><a class="btn" href="'+modHref(i,t)+'">← Volver al módulo</a><a class="btn" href="'+(next!==undefined?modHref(next,t):currHref(t,levelOf(i)))+'">'+(next!==undefined?"Siguiente módulo":"Volver al itinerario")+' →</a></div>';

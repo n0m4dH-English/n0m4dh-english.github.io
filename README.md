@@ -29,7 +29,8 @@ Plataforma multilingüe n0m4dH Languages. Inglés disponible; japonés en prepar
 - Module 12 — Integration & Communication: 10 microunidades y checkpoint disponibles.
 - B1: 120/120 microunidades y 12 checkpoints publicados; módulo 12 validado.
 - B1+: 8 módulos puente B1→B2; 48 microunidades publicadas (32 generales, 16 de inglés técnico defensivo y profesional), 14 repasos entre módulos. Pendiente de validación curricular por la usuaria.
-- B2, B2+ y C1: planificados.
+- B2: 8 módulos y 48 microunidades publicadas (32 generales, 16 de inglés técnico defensivo y profesional), 160 preguntas autocorregibles, 16 textos breves de comprensión integrados y 14 repasos entre módulos. Pendiente de validación curricular por la usuaria.
+- B2+ y C1: planificados.
 - A1 y A2: 8 módulos y 32 microunidades por nivel; primer módulo de cada nivel publicado (4 unidades), los demás pendientes.
 - Itinerarios independientes General y Cybersecurity (técnico desde B1). Checkpoints originales B1 conservados como integración opcional.
 - Repaso del módulo inmediatamente anterior, al terminar cada módulo desde el 02, por itinerario y nivel. El progreso original se conserva.
@@ -47,6 +48,8 @@ Abrir `index.html` o publicar la raíz de la rama `main` mediante GitHub Pages. 
 
 - `assets/beginner.js`: índice A1/A2, primeros módulos y banco de preguntas de nivel.
 - `assets/b1plus.js`: currículo completo B1+, microunidades con pronunciación, ejemplos, autoevaluación y producción. Los IDs B1/A1/A2 permanecen estables.
+
+- `assets/b2.js`: currículo B2, textos originales con pronunciación figurada y traducción, ejemplos, comprensión, autoevaluación y producción. Los IDs previos y claves de progreso no cambian.
 
 ## Arquitectura multilingüe y navegación
 - `assets/languages.js`: registro de idiomas con identificador estable, nombre, disponibilidad, locale de voz, niveles, itinerarios y espacio de progreso.
