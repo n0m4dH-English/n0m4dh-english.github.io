@@ -28,7 +28,8 @@ Plataforma multilingüe n0m4dH Languages. Inglés disponible; japonés en prepar
 - Module 11: contenido validado por la usuaria.
 - Module 12 — Integration & Communication: 10 microunidades y checkpoint disponibles.
 - B1: 120/120 microunidades y 12 checkpoints publicados; módulo 12 validado.
-- B1+, B2, B2+ y C1: planificados.
+- B1+: 8 módulos puente B1→B2; 48 microunidades publicadas (32 generales, 16 de inglés técnico defensivo y profesional), 14 repasos entre módulos. Pendiente de validación curricular por la usuaria.
+- B2, B2+ y C1: planificados.
 - A1 y A2: 8 módulos y 32 microunidades por nivel; primer módulo de cada nivel publicado (4 unidades), los demás pendientes.
 - Itinerarios independientes General y Cybersecurity (técnico desde B1). Checkpoints originales B1 conservados como integración opcional.
 - Repaso del módulo inmediatamente anterior, al terminar cada módulo desde el 02, por itinerario y nivel. El progreso original se conserva.
@@ -45,6 +46,7 @@ Abrir `index.html` o publicar la raíz de la rama `main` mediante GitHub Pages. 
 - `assets/nhl-social-v2.png`: portada social NHL con emblema canónico; metadatos Open Graph y Twitter Card en `index.html`.
 
 - `assets/beginner.js`: índice A1/A2, primeros módulos y banco de preguntas de nivel.
+- `assets/b1plus.js`: currículo completo B1+, microunidades con pronunciación, ejemplos, autoevaluación y producción. Los IDs B1/A1/A2 permanecen estables.
 
 ## Arquitectura multilingüe y navegación
 - `assets/languages.js`: registro de idiomas con identificador estable, nombre, disponibilidad, locale de voz, niveles, itinerarios y espacio de progreso.
@@ -54,6 +56,7 @@ Abrir `index.html` o publicar la raíz de la rama `main` mediante GitHub Pages. 
 - Navegación móvil inferior, selector de tema y controles de unidad persistentes durante la lectura.
 - Las claves `nhe-*-v1` y los objetos de datos NHE internos se conservan exclusivamente por compatibilidad con el curso inglés y el progreso almacenado. Las nuevas lenguas usarán un espacio independiente. El cambio de dominio de GitHub Pages no transfiere automáticamente localStorage del dominio antiguo.
 - Perfil es local; no hay autenticación hasta integrar Core.
+- Navegación móvil y escritorio y portada de redes validadas por la usuaria. Valencià permanece como aplicación independiente, fuera de NHL.
 
 ## Paleta
 #0D1321 · #1D2D44 · #3E5C76 · #748CAB · #F0EBD8.
